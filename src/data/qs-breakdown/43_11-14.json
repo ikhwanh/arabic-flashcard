@@ -1,0 +1,468 @@
+{
+  "meta": {
+    "surah": 43,
+    "surahName": "Az-Zukhruf",
+    "from": 11,
+    "to": 14,
+    "title": "Az-Zukhruf 11–14",
+    "description": "Tanda-tanda kekuasaan Allah lewat hujan yang menghidupkan bumi, pasangan-pasangan makhluk, dan kendaraan, disertai doa ketika menaikinya."
+  },
+  "verses": [
+    {
+      "ayah": 11,
+      "arabic": "وَٱلَّذِى نَزَّلَ مِنَ ٱلسَّمَآءِ مَآءًۢ بِقَدَرٍۢ فَأَنشَرْنَا بِهِۦ بَلْدَةًۭ مَّيْتًۭا ۚ كَذَٰلِكَ تُخْرَجُونَ",
+      "translation": "Dan Yang menurunkan air dari langit menurut kadar (yang diperlukan) lalu Kami hidupkan dengan air itu negeri yang mati, seperti itulah kamu akan dikeluarkan (dari dalam kubur).",
+      "literalTranslation": "Dan (Dia) Yang menurunkan air dari langit menurut kadar (yang diperlukan), lalu dengan air itu Kami hidupkan negeri yang mati. Seperti itulah kamu akan dikeluarkan (dari kubur).",
+      "words": [
+        {
+          "arabic": "وَٱلَّذِى",
+          "transliteration": "wal-ladzii",
+          "meaning": "dan (Dia) Yang",
+          "type": "ism",
+          "notes": "Wa (dan) + alladzii, kata sambung 'yang'."
+        },
+        {
+          "arabic": "نَزَّلَ",
+          "transliteration": "nazzala",
+          "meaning": "menurunkan",
+          "type": "fi'l",
+          "root": "ن ز ل",
+          "forms": {
+            "past": "نَزَّلَ",
+            "present": "يُنَزِّلُ",
+            "future": "سَيُنَزِّلُ",
+            "command": "نَزِّلْ"
+          },
+          "notes": "Kata kerja bentuk lampau."
+        },
+        {
+          "arabic": "مِنَ",
+          "transliteration": "mina",
+          "meaning": "dari",
+          "type": "harf"
+        },
+        {
+          "arabic": "ٱلسَّمَآءِ",
+          "transliteration": "as-samaa'i",
+          "meaning": "langit",
+          "type": "ism",
+          "root": "س م و"
+        },
+        {
+          "arabic": "مَآءًۢ",
+          "transliteration": "maa'an",
+          "meaning": "air",
+          "type": "ism",
+          "root": "م و ه"
+        },
+        {
+          "arabic": "بِقَدَرٍۢ",
+          "transliteration": "bi qadarin",
+          "meaning": "menurut kadar (ukuran)",
+          "type": "ism",
+          "root": "ق د ر",
+          "notes": "Bi (dengan/menurut) + qadar (ukuran)."
+        },
+        {
+          "arabic": "فَأَنشَرْنَا",
+          "transliteration": "fa ansyarnaa",
+          "meaning": "lalu Kami hidupkan",
+          "type": "fi'l",
+          "root": "ن ش ر",
+          "forms": {
+            "past": "أَنْشَرَ",
+            "present": "يُنْشِرُ",
+            "future": "سَيُنْشِرُ",
+            "command": "أَنْشِرْ"
+          },
+          "notes": "Fa (lalu) + ansyara (menghidupkan) + akhiran -naa (Kami)."
+        },
+        {
+          "arabic": "بِهِۦ",
+          "transliteration": "bihi",
+          "meaning": "dengannya (air itu)",
+          "type": "harf",
+          "notes": "'Bi' (dengan) + akhiran -hi (nya)."
+        },
+        {
+          "arabic": "بَلْدَةًۭ",
+          "transliteration": "baldatan",
+          "meaning": "negeri",
+          "type": "ism",
+          "root": "ب ل د"
+        },
+        {
+          "arabic": "مَّيْتًۭا",
+          "transliteration": "maitan",
+          "meaning": "yang mati",
+          "type": "ism",
+          "root": "م و ت",
+          "notes": "Maksudnya tanah yang kering dan tandus."
+        },
+        {
+          "arabic": "كَذَٰلِكَ",
+          "transliteration": "kadzaalika",
+          "meaning": "seperti itulah",
+          "type": "ism",
+          "notes": "Ka (seperti) + dzaalika (itu)."
+        },
+        {
+          "arabic": "تُخْرَجُونَ",
+          "transliteration": "tukhrajuun",
+          "meaning": "kamu akan dikeluarkan",
+          "type": "fi'l",
+          "root": "خ ر ج",
+          "forms": {
+            "past": "أُخْرِجَ",
+            "present": "يُخْرَجُ",
+            "future": "سَيُخْرَجُ"
+          },
+          "notes": "Kata kerja pasif; maksudnya dibangkitkan dari kubur."
+        }
+      ]
+    },
+    {
+      "ayah": 12,
+      "arabic": "وَٱلَّذِى خَلَقَ ٱلْأَزْوَٰجَ كُلَّهَا وَجَعَلَ لَكُم مِّنَ ٱلْفُلْكِ وَٱلْأَنْعَٰمِ مَا تَرْكَبُونَ",
+      "translation": "Dan Yang menciptakan semua yang berpasang-pasangan dan menjadikan untukmu kapal dan binatang ternak yang kamu tunggangi.",
+      "literalTranslation": "Dan (Dia) Yang menciptakan pasangan-pasangan semuanya, dan menjadikan untukmu dari kapal dan binatang ternak apa yang kamu tunggangi,",
+      "words": [
+        {
+          "arabic": "وَٱلَّذِى",
+          "transliteration": "wal-ladzii",
+          "meaning": "dan (Dia) Yang",
+          "type": "ism",
+          "notes": "Wa (dan) + alladzii, kata sambung 'yang'."
+        },
+        {
+          "arabic": "خَلَقَ",
+          "transliteration": "khalaqa",
+          "meaning": "menciptakan",
+          "type": "fi'l",
+          "root": "خ ل ق",
+          "forms": {
+            "past": "خَلَقَ",
+            "present": "يَخْلُقُ",
+            "future": "سَيَخْلُقُ",
+            "command": "اُخْلُقْ"
+          }
+        },
+        {
+          "arabic": "ٱلْأَزْوَٰجَ",
+          "transliteration": "al-azwaaja",
+          "meaning": "pasangan-pasangan",
+          "type": "ism",
+          "root": "ز و ج",
+          "notes": "Bentuk jamak dari zauj (pasangan)."
+        },
+        {
+          "arabic": "كُلَّهَا",
+          "transliteration": "kullahaa",
+          "meaning": "semuanya",
+          "type": "ism",
+          "root": "ك ل ل",
+          "notes": "Kull (semua) + akhiran -haa (nya)."
+        },
+        {
+          "arabic": "وَجَعَلَ",
+          "transliteration": "wa ja'ala",
+          "meaning": "dan menjadikan",
+          "type": "fi'l",
+          "root": "ج ع ل",
+          "forms": {
+            "past": "جَعَلَ",
+            "present": "يَجْعَلُ",
+            "future": "سَيَجْعَلُ",
+            "command": "اِجْعَلْ"
+          }
+        },
+        {
+          "arabic": "لَكُم",
+          "transliteration": "lakum",
+          "meaning": "untuk kamu",
+          "type": "harf",
+          "notes": "Li (untuk) + akhiran -kum (kamu semua)."
+        },
+        {
+          "arabic": "مِّنَ",
+          "transliteration": "mina",
+          "meaning": "dari",
+          "type": "harf"
+        },
+        {
+          "arabic": "ٱلْفُلْكِ",
+          "transliteration": "al-fulki",
+          "meaning": "kapal",
+          "type": "ism",
+          "root": "ف ل ك"
+        },
+        {
+          "arabic": "وَٱلْأَنْعَٰمِ",
+          "transliteration": "wal-an'aami",
+          "meaning": "dan binatang ternak",
+          "type": "ism",
+          "root": "ن ع م"
+        },
+        {
+          "arabic": "مَا",
+          "transliteration": "maa",
+          "meaning": "apa yang",
+          "type": "ism",
+          "notes": "Maa di sini berarti 'apa yang'."
+        },
+        {
+          "arabic": "تَرْكَبُونَ",
+          "transliteration": "tarkabuun",
+          "meaning": "kamu tunggangi",
+          "type": "fi'l",
+          "root": "ر ك ب",
+          "forms": {
+            "past": "رَكِبَ",
+            "present": "يَرْكَبُ",
+            "future": "سَيَرْكَبُ",
+            "command": "اِرْكَبْ"
+          },
+          "notes": "Akhiran -uuna menunjukkan 'kamu semua'."
+        }
+      ]
+    },
+    {
+      "ayah": 13,
+      "arabic": "لِتَسْتَوُۥا۟ عَلَىٰ ظُهُورِهِۦ ثُمَّ تَذْكُرُوا۟ نِعْمَةَ رَبِّكُمْ إِذَا ٱسْتَوَيْتُمْ عَلَيْهِ وَتَقُولُوا۟ سُبْحَٰنَ ٱلَّذِى سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقْرِنِينَ",
+      "translation": "Supaya kamu duduk di atas punggungnya kemudian kamu ingat nikmat Tuhanmu apabila kamu telah duduk di atasnya; dan supaya kamu mengucapkan: \"Maha Suci Tuhan yang telah menundukkan semua ini bagi kami padahal kami sebelumnya tidak mampu menguasainya,",
+      "literalTranslation": "agar kamu duduk mantap di atas punggungnya, kemudian kamu mengingat nikmat Tuhanmu apabila kamu telah duduk mantap di atasnya, dan kamu mengucapkan, \"Maha Suci (Tuhan) yang telah menundukkan ini untuk kami, padahal kami (dahulu) tidak mampu menguasainya,",
+      "words": [
+        {
+          "arabic": "لِتَسْتَوُۥا۟",
+          "transliteration": "litastawuu",
+          "meaning": "agar kamu duduk mantap",
+          "type": "fi'l",
+          "root": "س و ي",
+          "forms": {
+            "past": "اِسْتَوَى",
+            "present": "يَسْتَوِي",
+            "future": "سَيَسْتَوِي",
+            "command": "اِسْتَوِ"
+          },
+          "notes": "Li (agar) + tastawuu (kamu duduk mantap)."
+        },
+        {
+          "arabic": "عَلَىٰ",
+          "transliteration": "'alaa",
+          "meaning": "di atas",
+          "type": "harf"
+        },
+        {
+          "arabic": "ظُهُورِهِۦ",
+          "transliteration": "zhuhuurihi",
+          "meaning": "punggung-punggungnya",
+          "type": "ism",
+          "root": "ظ ه ر",
+          "notes": "Jamak dari zhahr (punggung) + akhiran -hi (nya)."
+        },
+        {
+          "arabic": "ثُمَّ",
+          "transliteration": "tsumma",
+          "meaning": "kemudian",
+          "type": "harf"
+        },
+        {
+          "arabic": "تَذْكُرُوا۟",
+          "transliteration": "tadzkuruu",
+          "meaning": "kamu mengingat",
+          "type": "fi'l",
+          "root": "ذ ك ر",
+          "forms": {
+            "past": "ذَكَرَ",
+            "present": "يَذْكُرُ",
+            "future": "سَيَذْكُرُ",
+            "command": "اُذْكُرْ"
+          },
+          "notes": "Masih terikat dengan li (agar) di awal ayat."
+        },
+        {
+          "arabic": "نِعْمَةَ",
+          "transliteration": "ni'mata",
+          "meaning": "nikmat",
+          "type": "ism",
+          "root": "ن ع م"
+        },
+        {
+          "arabic": "رَبِّكُمْ",
+          "transliteration": "rabbikum",
+          "meaning": "Tuhanmu",
+          "type": "ism",
+          "root": "ر ب ب",
+          "notes": "Rabb (Tuhan) + akhiran -kum (kamu semua)."
+        },
+        {
+          "arabic": "إِذَا",
+          "transliteration": "idzaa",
+          "meaning": "apabila",
+          "type": "ism",
+          "notes": "Kata keterangan waktu."
+        },
+        {
+          "arabic": "ٱسْتَوَيْتُمْ",
+          "transliteration": "istawaitum",
+          "meaning": "kamu telah duduk mantap",
+          "type": "fi'l",
+          "root": "س و ي",
+          "forms": {
+            "past": "اِسْتَوَى",
+            "present": "يَسْتَوِي",
+            "future": "سَيَسْتَوِي",
+            "command": "اِسْتَوِ"
+          },
+          "notes": "Bentuk lampau; akhiran -tum berarti 'kamu semua'."
+        },
+        {
+          "arabic": "عَلَيْهِ",
+          "transliteration": "'alaihi",
+          "meaning": "di atasnya",
+          "type": "harf",
+          "notes": "Akhiran -hi berarti 'nya'."
+        },
+        {
+          "arabic": "وَتَقُولُوا۟",
+          "transliteration": "wa taquuluu",
+          "meaning": "dan kamu mengucapkan",
+          "type": "fi'l",
+          "root": "ق و ل",
+          "forms": {
+            "past": "قَالَ",
+            "present": "يَقُولُ",
+            "future": "سَيَقُولُ",
+            "command": "قُلْ"
+          }
+        },
+        {
+          "arabic": "سُبْحَٰنَ",
+          "transliteration": "subhaana",
+          "meaning": "Maha Suci",
+          "type": "ism",
+          "root": "س ب ح"
+        },
+        {
+          "arabic": "ٱلَّذِى",
+          "transliteration": "alladzii",
+          "meaning": "(Tuhan) yang",
+          "type": "ism",
+          "notes": "Kata sambung 'yang' untuk satu pihak."
+        },
+        {
+          "arabic": "سَخَّرَ",
+          "transliteration": "sakhkhara",
+          "meaning": "telah menundukkan",
+          "type": "fi'l",
+          "root": "س خ ر",
+          "forms": {
+            "past": "سَخَّرَ",
+            "present": "يُسَخِّرُ",
+            "future": "سَيُسَخِّرُ",
+            "command": "سَخِّرْ"
+          },
+          "notes": "Kata kerja bentuk lampau."
+        },
+        {
+          "arabic": "لَنَا",
+          "transliteration": "lanaa",
+          "meaning": "untuk kami",
+          "type": "harf",
+          "notes": "Li (untuk) + akhiran -naa (kami)."
+        },
+        {
+          "arabic": "هَٰذَا",
+          "transliteration": "haadzaa",
+          "meaning": "ini",
+          "type": "ism"
+        },
+        {
+          "arabic": "وَمَا",
+          "transliteration": "wa maa",
+          "meaning": "padahal tidak",
+          "type": "harf",
+          "notes": "Maa di sini berarti 'tidak'."
+        },
+        {
+          "arabic": "كُنَّا",
+          "transliteration": "kunnaa",
+          "meaning": "kami (dahulu)",
+          "type": "fi'l",
+          "root": "ك و ن",
+          "forms": {
+            "past": "كَانَ",
+            "present": "يَكُونُ",
+            "future": "سَيَكُونُ",
+            "command": "كُنْ"
+          }
+        },
+        {
+          "arabic": "لَهُۥ",
+          "transliteration": "lahuu",
+          "meaning": "terhadapnya",
+          "type": "harf",
+          "notes": "Li + akhiran -hu (nya)."
+        },
+        {
+          "arabic": "مُقْرِنِينَ",
+          "transliteration": "muqriniin",
+          "meaning": "orang-orang yang mampu menguasai",
+          "type": "ism",
+          "root": "ق ر ن"
+        }
+      ],
+      "segments": [
+        {
+          "translation": "agar kamu duduk mantap di atas punggungnya, kemudian kamu mengingat nikmat Tuhanmu",
+          "wordCount": 7
+        },
+        {
+          "translation": "apabila kamu telah duduk mantap di atasnya, dan kamu mengucapkan,",
+          "wordCount": 4
+        },
+        {
+          "translation": "\"Maha Suci (Tuhan) yang telah menundukkan ini untuk kami, padahal kami (dahulu) tidak mampu menguasainya,",
+          "wordCount": 9
+        }
+      ]
+    },
+    {
+      "ayah": 14,
+      "arabic": "وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+      "translation": "dan sesungguhnya kami akan kembali kepada Tuhan kami\".",
+      "literalTranslation": "dan sesungguhnya kami benar-benar akan kembali kepada Tuhan kami.\"",
+      "words": [
+        {
+          "arabic": "وَإِنَّآ",
+          "transliteration": "wa innaa",
+          "meaning": "dan sesungguhnya kami",
+          "type": "harf",
+          "notes": "Wa (dan) + inna (sesungguhnya) + akhiran -naa (kami)."
+        },
+        {
+          "arabic": "إِلَىٰ",
+          "transliteration": "ilaa",
+          "meaning": "kepada",
+          "type": "harf"
+        },
+        {
+          "arabic": "رَبِّنَا",
+          "transliteration": "rabbinaa",
+          "meaning": "Tuhan kami",
+          "type": "ism",
+          "root": "ر ب ب",
+          "notes": "Rabb (Tuhan) + akhiran -naa (kami)."
+        },
+        {
+          "arabic": "لَمُنقَلِبُونَ",
+          "transliteration": "lamunqalibuun",
+          "meaning": "benar-benar akan kembali",
+          "type": "ism",
+          "root": "ق ل ب",
+          "notes": "La- sebagai penguat (benar-benar); munqalibuun berarti orang-orang yang kembali."
+        }
+      ]
+    }
+  ]
+}
