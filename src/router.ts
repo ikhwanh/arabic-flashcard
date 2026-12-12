@@ -1,4 +1,5 @@
 import { createRouter, createWebHistory } from 'vue-router'
+import { setLastOpened } from './lib/last-opened'
 
 export type NavTab = 'breakdown' | 'reading' | 'dzikir' | 'prayer' | 'calendar'
 
@@ -18,7 +19,15 @@ if (/^#[a-z]/.test(window.location.hash)) {
 
 export const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
-  scrollBehavior: () => ({ top: 0 }),
+  scrollBehavior(to, from, savedPosition) {
+    // Returning from a passage centers its card, even on a history pop:
+    // the search query is not restored, so a saved offset may point elsewhere.
+    const card = to.path === '/qs' && from.path.startsWith('/qs/')
+      ? document.getElementById(`qs-card-${String(from.params.id)}`)
+      : null
+    if (card) return { el: card, top: Math.max(0, (window.innerHeight - card.offsetHeight) / 2) }
+    return savedPosition ?? { top: 0 }
+  },
   routes: [
     { path: '/', redirect: '/qs' },
     { path: '/qs', component: () => import('./pages/BreakdownIndex.vue'), meta: { tab: 'breakdown', header: true } },
@@ -42,4 +51,8 @@ export const router = createRouter({
     { path: '/credits', component: () => import('./pages/CreditsPage.vue'), meta: { header: true } },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],
+})
+
+router.afterEach(to => {
+  if (to.path.startsWith('/qs/') && typeof to.params.id === 'string') setLastOpened(to.params.id)
 })

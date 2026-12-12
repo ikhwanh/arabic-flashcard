@@ -4,14 +4,31 @@ import { useRouter } from 'vue-router'
 import { qsMetas } from '../data/qs-breakdown'
 import IndexCard from '../components/IndexCard.vue'
 import { getBookmarks, getBookmarksOnly, setBookmarksOnly, toggleBookmark } from '../lib/bookmarks'
+import { getLastOpened } from '../lib/last-opened'
 import { getQsQuizScore, getQsScore } from '../lib/progress'
 
 const router = useRouter()
 
 const bookmarks = ref(getBookmarks())
 const bookmarksOnly = ref(getBookmarksOnly())
+const query = ref('')
 
-const shown = computed(() => bookmarksOnly.value ? qsMetas.filter(m => bookmarks.value.has(m.id)) : qsMetas)
+const lastId = getLastOpened()
+const lastMeta = qsMetas.find(m => m.id === lastId)
+
+// Punctuation and spaces are dropped so "az zukhruf" and "11-14" match "Az-Zukhruf 11–14".
+const normalize = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '')
+const searchText = new Map(qsMetas.map(m => [
+  m.id,
+  [String(m.surah), m.surahName, m.title, m.description].map(normalize).join(' '),
+]))
+
+const terms = computed(() => query.value.split(/\s+/).map(normalize).filter(Boolean))
+
+const shown = computed(() => qsMetas.filter(m =>
+  (!bookmarksOnly.value || bookmarks.value.has(m.id))
+  && terms.value.every(t => searchText.get(m.id)!.includes(t)),
+))
 
 function toggleBookmarksOnly() {
   bookmarksOnly.value = !bookmarksOnly.value
@@ -25,7 +42,19 @@ function bookmarkLabel(id: string, heading: string) {
 
 <template>
   <div class="nav-page">
-    <div v-if="qsMetas.length > 0" class="qs-index-filter">
+    <button v-if="lastMeta" class="qs-continue" @click="router.push(`/qs/${lastMeta.id}`)">
+      <span class="qs-continue-label">Continue</span>
+      <span class="qs-continue-title">{{ lastMeta.title }}</span>
+      <span aria-hidden="true">→</span>
+    </button>
+    <div v-if="qsMetas.length > 0" class="qs-index-toolbar">
+      <input
+        v-model="query"
+        class="qs-search"
+        type="search"
+        placeholder="Surah or topic"
+        aria-label="Search surah or topic"
+      />
       <button
         class="btn-qs-filter"
         :class="{ active: bookmarksOnly }"
@@ -40,10 +69,13 @@ function bookmarkLabel(id: string, heading: string) {
     </div>
     <div class="qs-index-grid">
       <p v-if="qsMetas.length === 0" class="nav-empty">No breakdowns yet. Generate one with the qs-breakdown command.</p>
+      <p v-else-if="shown.length === 0 && terms.length > 0" class="nav-empty">No passages match “{{ query.trim() }}”.</p>
       <p v-else-if="shown.length === 0" class="nav-empty">No bookmarked passages yet. Tap the bookmark on a card to save it.</p>
       <IndexCard
         v-for="m in shown"
+        :id="`qs-card-${m.id}`"
         :key="m.id"
+        :class="{ 'qs-index-card-last': m.id === lastId }"
         :to="`/qs/${m.id}`"
         :heading="`QS ${m.surah} · ${m.surahName}`"
         :title="m.title"

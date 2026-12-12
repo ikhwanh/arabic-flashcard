@@ -28,7 +28,7 @@ There is no test runner or linter; `vue-tsc` (run as part of `build`) is the onl
 ## Architecture
 
 **Path-based routing.** [src/router.ts](src/router.ts) uses vue-router with `createWebHistory(import.meta.env.BASE_URL)`. GitHub Pages has no SPA fallback, so `npm run build` copies `dist/index.html` to `dist/404.html` to serve deep links. Old hash URLs (`#qs/<id>`) are rewritten to their path equivalent at the top of `router.ts`, before the router reads the URL. Unknown paths (including the removed flashcard `/deck/…` and `/test/…` routes) redirect to `/`, which redirects to `/qs`. Routes (page components in [src/pages/](src/pages/)):
-- `/qs` → Surah Breakdown index (`BreakdownIndex.vue`); passages can be bookmarked per card, with a "Bookmarked only" filter
+- `/qs` → Surah Breakdown index (`BreakdownIndex.vue`). It has a "Continue" link to the last opened passage and a search box that matches surah number, name, title and description. Passages can be bookmarked per card, with a "Bookmarked only" filter
 - `/qs/:id` → word-by-word verse reader (`QsBreakdownPage.vue`)
 - `/qs/:id/quiz` → per-passage meaning quiz; each answer reveals the word's detail card (`QsQuizPage.vue`)
 - `/qs/:id/game/:ayah?` → word-ordering game for the passage or one ayah (`QsGamePage.vue`)
@@ -40,6 +40,8 @@ There is no test runner or linter; `vue-tsc` (run as part of `build`) is the onl
 - `/calendar` → **Calendar** tab: Hijri month grid with Gregorian dates, Islamic days and sunnah fasting days (`HijriCalendarPage.vue`)
 - `/settings` → theme, Hijri date adjustment, reset all progress (`SettingsPage.vue`)
 - `/credits` → recitation audio attribution (`CreditsPage.vue`), linked from the footer, Settings and the breakdown reader
+
+`scrollBehavior` centers the passage's card when you return to `/qs` from any `/qs/:id…` page, whether by the reader's Back button or by browser history. Otherwise it restores the saved position on history navigation and scrolls to the top on a new one. A `router.afterEach` records the last opened passage.
 
 [src/App.vue](src/App.vue) is the shell: header with five tabs — **Bedah Surah** (`/qs`), **Yasin** (`/read`), **Dzikir** (`/dzikir`), **Jadwal Shalat** (`/prayer-times`), **Kalender Hijriah** (`/calendar`) — plus the settings button and footer. Route `meta: { tab, header }` decides the active tab and whether the header shows (readers hide it). The active tab comes from the route, not internal state, so each reader's back button returns to the right tab. `<RouterView :key="route.fullPath">` remounts the page on every navigation, including param-only changes.
 
@@ -82,6 +84,7 @@ Shared code:
 - [src/lib/](src/lib/):
   - `progress.ts` — every localStorage score key, plus reset
   - `bookmarks.ts` — bookmarked breakdown passages and the "Bookmarked only" filter (localStorage; not cleared by "Reset all progress")
+  - `last-opened.ts` — the last opened breakdown passage, for the index's "Continue" link (localStorage `qs_last_opened`; not cleared by "Reset all progress")
   - `quiz.ts` — breakdown quiz question building
   - `qs-rounds.ts` — game rounds and `isVersePlayable`
   - `arabic.ts` — tokenizing a line into words, waqaf marks and ayah separators
