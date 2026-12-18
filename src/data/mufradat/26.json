@@ -1,0 +1,125 @@
+{
+  "entries": [
+    {
+      "root": "ه د ي",
+      "asl": "Maju di depan untuk menunjukkan jalan; juga mengirim hadiah dengan lembut.",
+      "explanation": "Ibnu Faris menyebut dua asal: maju di depan untuk membimbing, dan mengirim sesuatu dengan lembut (hadiah). Ar-Raghib mempertemukan keduanya: hidaayah adalah petunjuk yang diberikan dengan lembut. Dari sini hadiyyah (hadiah) dan hawaadi al-wahsy, yaitu binatang liar yang berjalan paling depan dan menuntun yang lain. Ia menambahkan bahwa hadaitu dikhususkan untuk menunjukkan jalan, sedangkan ahdaitu untuk memberi hadiah.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الهاء والدال والحرف المعتل: أصلان [أحدهما] التقدم للإرشاد، والآخر بعثة لطف.",
+          "translation": "Ha, dal dan huruf 'illah memiliki dua asal: pertama, maju di depan untuk membimbing; kedua, mengirim sesuatu dengan lembut."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الهداية دلالة بلطف، ومنه: الهدية، وهوادي الوحش. أي: متقدماتها الهادية لغيرها",
+          "translation": "Al-hidaayah adalah petunjuk dengan lembut. Dari sini al-hadiyyah, dan hawaadi al-wahsy, yaitu binatang liar paling depan yang menuntun yang lain."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "يَهْدِي",
+          "transliteration": "yahdii",
+          "type": "fi'l",
+          "pattern": "يَفْعِلُ",
+          "meaning": "membimbing",
+          "branch": "Menunjukkan jalan dengan lembut.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "يَهْدِى ٱللَّهُ لِنُورِهِۦ مَن يَشَآءُ",
+            "translation": "Allah memberi petunjuk kepada cahaya-Nya bagi siapa yang Dia kehendaki"
+          }
+        },
+        {
+          "arabic": "اهْدِنَا",
+          "transliteration": "ihdinaa",
+          "type": "fi'l",
+          "pattern": "اِفْعِلْ",
+          "meaning": "tunjukilah kami",
+          "branch": "Memohon bimbingan di jalan.",
+          "example": {
+            "surah": 1,
+            "ayah": 6,
+            "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+            "translation": "Tunjukilah kami jalan yang lurus"
+          }
+        },
+        {
+          "arabic": "هُدًى",
+          "transliteration": "hudan",
+          "type": "ism",
+          "pattern": "فُعَل",
+          "meaning": "petunjuk",
+          "branch": "Bimbingan itu sendiri.",
+          "example": {
+            "surah": 2,
+            "ayah": 2,
+            "arabic": "فِيهِ ۛ هُدًۭى لِّلْمُتَّقِينَ",
+            "translation": "di dalamnya, petunjuk bagi mereka yang bertakwa"
+          }
+        },
+        {
+          "arabic": "هَدِيَّة",
+          "transliteration": "hadiyyah",
+          "type": "ism",
+          "pattern": "فَعِيلَة",
+          "meaning": "hadiah",
+          "branch": "Asal kedua: sesuatu yang dikirim dengan lembut.",
+          "example": {
+            "surah": 27,
+            "ayah": 35,
+            "arabic": "وَإِنِّى مُرْسِلَةٌ إِلَيْهِم بِهَدِيَّةٍۢ",
+            "translation": "Dan sungguh, aku akan mengirim utusan kepada mereka dengan (membawa) hadiah"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ه ش م",
+      "asl": "Mematahkan sesuatu.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang menunjukkan mematahkan sesuatu, yang berongga maupun tidak. Haasyimah adalah luka yang mematahkan tulang kepala. Ia juga mencatat kesepakatan bahwa Hasyim (kakek Nabi) dinamai demikian karena ia meremukkan roti untuk kaumnya. Ar-Raghib menjelaskan hasym sebagai mematahkan sesuatu yang lunak seperti tumbuhan. Hasyiim adalah tumbuhan kering yang patah-patah dan mudah diterbangkan angin.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الهاء والشين والميم أصل يدل على كسر الشيء الأجوف وغير الأجوف",
+          "translation": "Ha, syin dan mim adalah asal yang menunjukkan mematahkan sesuatu yang berongga maupun tidak berongga."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الهشم: كسر الشيء الرخو كالنبات.",
+          "translation": "Al-hasym adalah mematahkan sesuatu yang lunak, seperti tumbuhan."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "هَشِيم",
+          "transliteration": "hasyiim",
+          "type": "ism",
+          "pattern": "فَعِيل",
+          "meaning": "(tumbuhan) kering yang patah-patah",
+          "branch": "Tumbuhan yang telah kering dan remuk.",
+          "example": {
+            "surah": 18,
+            "ayah": 45,
+            "arabic": "فَأَصْبَحَ هَشِيمًۭا تَذْرُوهُ ٱلرِّيَٰحُ",
+            "translation": "kemudian (tumbuhan itu) menjadi kering yang diterbangkan oleh angin"
+          }
+        },
+        {
+          "arabic": "كَهَشِيمِ الْمُحْتَظِرِ",
+          "transliteration": "kahasyiimil-muhtazhir",
+          "type": "ism",
+          "meaning": "seperti ranting-ranting kering",
+          "branch": "Kaum yang hancur seperti ranting kering yang remuk.",
+          "example": {
+            "surah": 54,
+            "ayah": 31,
+            "arabic": "فَكَانُوا۟ كَهَشِيمِ ٱلْمُحْتَظِرِ",
+            "translation": "maka jadilah mereka seperti batang-batang kering yang lapuk (yang dikumpulkan) oleh pembuat kandang"
+          }
+        }
+      ]
+    }
+  ]
+}

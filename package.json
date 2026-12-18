@@ -1,7 +1,7 @@
 {
   "name": "arabic-flashcard",
   "private": true,
-  "version": "6.1.0",
+  "version": "6.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,7 +10,9 @@
     "generate-qs-manifest": "node scripts/generate-qs-manifest.js",
     "fetch-qs-audio": "node scripts/fetch-qs-audio.js",
     "generate-reading-manifest": "node scripts/generate-reading-manifest.js",
-    "generate-dzikir-manifest": "node scripts/generate-dzikir-manifest.js"
+    "generate-dzikir-manifest": "node scripts/generate-dzikir-manifest.js",
+    "generate-mufradat-manifest": "node scripts/generate-mufradat-manifest.js",
+    "check-mufradat": "node scripts/check-mufradat.js"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.10",

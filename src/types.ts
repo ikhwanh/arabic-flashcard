@@ -137,3 +137,46 @@ export interface DzikirMeta {
   description: string
   itemCount: number
 }
+
+// ── Mufradat types (Quranic vocabulary by root, ishtiqaq perspective) ─────────
+
+export type MufradatBook = 'maqayis' | 'mufradat'
+
+export interface MufradatQuote {
+  book: MufradatBook       // maqayis = Ibn Faris, mufradat = Ar-Raghib
+  arabic: string           // verbatim from the OpenITI text
+  translation: string      // Indonesian
+}
+
+export interface MufradatExample {
+  surah: number
+  ayah: number
+  arabic: string           // a verbatim slice of the Uthmani ayah
+  translation: string      // Indonesian, for just that slice
+}
+
+export interface MufradatDerivative {
+  arabic: string
+  transliteration: string
+  type: WordType
+  pattern?: string         // wazn, e.g. فَعَّلَ
+  meaning: string          // Indonesian
+  branch: string           // Indonesian: how this word grows out of the asl
+  example?: MufradatExample
+}
+
+export interface MufradatEntry {
+  root: string             // spaced letters, e.g. "ض ر ب"
+  asl: string              // Indonesian: the core meaning every derivative shares
+  explanation: string      // Indonesian: how the meanings branch from the asl
+  quotes?: MufradatQuote[]
+  derivatives: MufradatDerivative[]
+}
+
+export interface MufradatMeta {
+  root: string
+  file: string             // e.g. "02" (hijaiyah order of the first root letter)
+  asl: string
+  words: string[]          // derivatives' arabic, for search
+  glosses: string          // derivatives' meanings, for search
+}

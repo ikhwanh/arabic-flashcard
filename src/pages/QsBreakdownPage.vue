@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { RouterLink, useRouter } from 'vue-router'
 import { loadBreakdown } from '../data/qs-breakdown'
+import { mufradatPath } from '../data/mufradat/roots'
 import ArabicLine from '../components/ArabicLine.vue'
 import ErrorPage from '../components/ErrorPage.vue'
 import WordDetail from '../components/WordDetail.vue'
@@ -18,6 +19,8 @@ const bd = ref<QsBreakdown | null>()
 const tipVisible = ref(true)
 const active = ref<{ vi: number; wi: number } | null>(null)
 const { current: audio, toggle: toggleAudio } = useAyahAudio()
+
+const activeWord = computed(() => active.value && bd.value?.verses[active.value.vi].words[active.value.wi])
 
 loadBreakdown(props.id).then(b => { bd.value = b })
 
@@ -101,7 +104,7 @@ function tapWord(vi: number, wi: number) {
     </div>
 
     <WordSheet :open="active !== null" @close="active = null">
-      <WordDetail v-if="active" :word="bd.verses[active.vi].words[active.wi]" />
+      <WordDetail v-if="activeWord" :word="activeWord" :root-to="activeWord.root && mufradatPath(activeWord.root)" />
     </WordSheet>
   </template>
 </template>

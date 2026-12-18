@@ -1,0 +1,212 @@
+{
+  "entries": [
+    {
+      "root": "ط ع م",
+      "asl": "Mencicipi sesuatu.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang berlaku luas dan dapat dikiaskan, yaitu mencicipi sesuatu. Tha'aam adalah yang dimakan; sebagian ahli bahasa mengatakan tha'aam khusus untuk gandum. Ar-Raghib menjelaskan tha'm sebagai menyantap makanan, dan apa yang disantap disebut tha'm dan tha'aam. Ith'aam adalah memberi makan orang lain.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الطاء والعين والميم أصل مطرد منقاس في تذوق الشيء. يقال: طعمت الشيء طعما. والطعام هو المأكول.",
+          "translation": "Tha, 'ain dan mim adalah asal yang berlaku luas dan dapat dikiaskan untuk mencicipi sesuatu. Dikatakan: aku mencicipi sesuatu. Ath-tha'aam adalah yang dimakan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الطعم: تناول الغذاء، ويسمى ما يتناول منه طعم وطعام.",
+          "translation": "Ath-tha'm adalah menyantap makanan, dan apa yang disantap disebut tha'm dan tha'aam."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "يُطْعِمُنِي",
+          "transliteration": "yuth'imunii",
+          "type": "fi'l",
+          "pattern": "يُفْعِلُ",
+          "meaning": "memberiku makan",
+          "branch": "Membuat orang lain mencicipi makanan.",
+          "example": {
+            "surah": 26,
+            "ayah": 79,
+            "arabic": "وَٱلَّذِى هُوَ يُطْعِمُنِى وَيَسْقِينِ",
+            "translation": "dan Yang memberi aku makan dan minum"
+          }
+        },
+        {
+          "arabic": "يُطْعِمُونَ الطَّعَامَ",
+          "transliteration": "yuth'imuunath-tho'aam",
+          "type": "fi'l",
+          "meaning": "mereka memberikan makanan",
+          "branch": "Memberi makan sebagai amal kebaikan.",
+          "example": {
+            "surah": 76,
+            "ayah": 8,
+            "arabic": "وَيُطْعِمُونَ ٱلطَّعَامَ عَلَىٰ حُبِّهِۦ مِسْكِينًۭا",
+            "translation": "Dan mereka memberikan makanan yang disukainya kepada orang miskin"
+          }
+        },
+        {
+          "arabic": "طَعِمْتُمْ",
+          "transliteration": "tho'imtum",
+          "type": "fi'l",
+          "pattern": "فَعِلْتُمْ",
+          "meaning": "kalian selesai makan",
+          "branch": "Makna dasar: menyantap makanan.",
+          "example": {
+            "surah": 33,
+            "ayah": 53,
+            "arabic": "فَإِذَا طَعِمْتُمْ فَٱنتَشِرُوا۟",
+            "translation": "dan apabila kalian selesai makan, keluarlah"
+          }
+        },
+        {
+          "arabic": "طَعَام",
+          "transliteration": "tho'aam",
+          "type": "ism",
+          "pattern": "فَعَال",
+          "meaning": "makanan",
+          "branch": "Yang dimakan.",
+          "example": {
+            "surah": 2,
+            "ayah": 184,
+            "arabic": "وَعَلَى ٱلَّذِينَ يُطِيقُونَهُۥ فِدْيَةٌۭ طَعَامُ مِسْكِينٍۢ",
+            "translation": "Dan bagi orang yang berat menjalankannya, wajib membayar fidyah, yaitu memberi makan seorang miskin"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ط م ع",
+      "asl": "Harapan yang kuat di dalam hati.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang sahih yang menunjukkan harapan yang kuat di dalam hati terhadap sesuatu. Ar-Raghib menjelaskan thama' sebagai condongnya jiwa kepada sesuatu karena menginginkannya. Thama' bisa tercela jika kepada dunia, tetapi Al-Qur'an juga memakainya untuk harapan kepada ampunan Allah, berpasangan dengan khauf (takut).",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الطاء والميم والعين أصل واحد صحيح يدل على رجاء في القلب قوي للشيء.",
+          "translation": "Tha, mim dan 'ain adalah satu asal yang sahih yang menunjukkan harapan yang kuat di dalam hati terhadap sesuatu."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الطمع: نزوع النفس إلى الشيء شهوة له",
+          "translation": "Ath-thama' adalah condongnya jiwa kepada sesuatu karena menginginkannya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "أَطْمَعُ",
+          "transliteration": "athma'u",
+          "type": "fi'l",
+          "pattern": "أَفْعَلُ",
+          "meaning": "aku sangat berharap",
+          "branch": "Harapan kuat akan ampunan Allah.",
+          "example": {
+            "surah": 26,
+            "ayah": 82,
+            "arabic": "وَٱلَّذِىٓ أَطْمَعُ أَن يَغْفِرَ لِى خَطِيٓـَٔتِى",
+            "translation": "dan Yang sangat kuinginkan akan mengampuni kesalahanku"
+          }
+        },
+        {
+          "arabic": "طَمَعًا",
+          "transliteration": "thoma'an",
+          "type": "ism",
+          "pattern": "فَعَل",
+          "meaning": "(dengan) penuh harap",
+          "branch": "Harapan yang berpasangan dengan rasa takut.",
+          "example": {
+            "surah": 32,
+            "ayah": 16,
+            "arabic": "يَدْعُونَ رَبَّهُمْ خَوْفًۭا وَطَمَعًۭا",
+            "translation": "mereka berdoa kepada Tuhannya dengan rasa takut dan penuh harap"
+          }
+        },
+        {
+          "arabic": "خَوْفًا وَطَمَعًا",
+          "transliteration": "khoufan wa thoma'aa",
+          "type": "ism",
+          "meaning": "menimbulkan takut dan harapan",
+          "branch": "Kilat yang membuat orang takut sekaligus berharap hujan.",
+          "example": {
+            "surah": 30,
+            "ayah": 24,
+            "arabic": "يُرِيكُمُ ٱلْبَرْقَ خَوْفًۭا وَطَمَعًۭا",
+            "translation": "Dia memperlihatkan kilat kepada kalian untuk (menimbulkan) ketakutan dan harapan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ط ي ب",
+      "asl": "Sesuatu yang terasa enak bagi indra dan menyenangkan jiwa; lawan dari yang buruk (khabits).",
+      "explanation": "Ibnu Faris mendefinisikan akar ini sebagai lawan dari khabits. Ar-Raghib menjelaskan bahwa thayyib pada dasarnya adalah apa yang dinikmati indra dan jiwa. Dalam syariat, makanan yang thayyib adalah yang diperoleh dari jalan dan tempat yang dibolehkan, sehingga baik sekarang maupun nanti. Dari makna ini lahir kata-kata tentang rezeki yang halal, kata-kata yang baik, dan kebahagiaan (thuba).",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الطاء والياء والباء أصل واحد صحيح يدل على خلاف الخبيث.",
+          "translation": "Tha, ya dan ba adalah satu asal yang sahih, menunjukkan lawan dari yang buruk."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "وأصل الطيب: ما تستلذه الحواس، وما تستلذه النفس",
+          "translation": "Asal makna ath-thayyib adalah apa yang dinikmati indra dan apa yang dinikmati jiwa."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "طَيِّب",
+          "transliteration": "thoyyib",
+          "type": "ism",
+          "pattern": "فَيْعِل",
+          "meaning": "baik, bagus, menyenangkan",
+          "branch": "Sifat dari sesuatu yang enak dirasakan dan menyenangkan jiwa.",
+          "example": {
+            "surah": 14,
+            "ayah": 24,
+            "arabic": "كَلِمَةًۭ طَيِّبَةًۭ كَشَجَرَةٍۢ طَيِّبَةٍ",
+            "translation": "kalimat yang baik seperti pohon yang baik"
+          }
+        },
+        {
+          "arabic": "طَابَ",
+          "transliteration": "thooba",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "terasa baik, disenangi",
+          "branch": "Sesuatu menjadi enak dan disukai oleh jiwa.",
+          "example": {
+            "surah": 4,
+            "ayah": 3,
+            "arabic": "فَٱنكِحُوا۟ مَا طَابَ لَكُم مِّنَ ٱلنِّسَآءِ",
+            "translation": "maka nikahilah perempuan-perempuan yang kalian senangi"
+          }
+        },
+        {
+          "arabic": "طَيِّبَات",
+          "transliteration": "thoyyibaat",
+          "type": "ism",
+          "meaning": "hal-hal yang baik, rezeki yang halal",
+          "branch": "Segala yang baik untuk dinikmati, diperoleh dari jalan yang dibolehkan.",
+          "example": {
+            "surah": 2,
+            "ayah": 172,
+            "arabic": "كُلُوا۟ مِن طَيِّبَٰتِ مَا رَزَقْنَٰكُمْ",
+            "translation": "makanlah dari rezeki yang baik-baik yang Kami berikan kepada kalian"
+          }
+        },
+        {
+          "arabic": "طُوبَىٰ",
+          "transliteration": "thuubaa",
+          "type": "ism",
+          "pattern": "فُعْلَى",
+          "meaning": "kebahagiaan, kehidupan yang baik",
+          "branch": "Puncak dari segala yang baik. Ar-Raghib menyebut dua pendapat: nama sebuah pohon di surga, atau isyarat kepada segala kenikmatan surga yang kekal.",
+          "example": {
+            "surah": 13,
+            "ayah": 29,
+            "arabic": "طُوبَىٰ لَهُمْ وَحُسْنُ مَـَٔابٍۢ",
+            "translation": "bagi mereka kebahagiaan dan tempat kembali yang baik"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,10 @@
  * twice, piled up beside the meem; this copy strips those marks from the glyph
  * and adds anchors to GPOS lookup 32. Re-apply both patches if the font is ever
  * updated.
+ *
+ * The font also has blank glyphs for the Arabic comma, semicolon and question
+ * mark (U+060C, U+061B, U+061F), which the Mufradat quotes use, so unicode-range
+ * leaves them out and the browser draws them with a fallback font.
  */
 @font-face {
   font-family: 'LPMQ Isep Misbah';
@@ -15,6 +19,7 @@
   font-weight: 400;
   font-display: swap;
   src: url('./assets/fonts/LPMQIsepMisbah.woff2') format('woff2');
+  unicode-range: U+0000-060B, U+060D-061A, U+061C-061E, U+0620-10FFFF;
 }
 
 :root {
@@ -98,7 +103,15 @@ body {
 .qs-form-arabic,
 .dzikir-hadith-arabic,
 .hcal-month-arabic,
-.hcal-detail-arabic {
+.hcal-detail-arabic,
+.mfr-group-letter,
+.mfr-letter-jump,
+.mfr-card-root,
+.mfr-root,
+.mfr-word,
+.mfr-pattern,
+.mfr-quote-arabic,
+.mfr-example-arabic {
   font-family: var(--font-arabic);
 }
 
@@ -941,6 +954,8 @@ body {
 .qs-type-harf { background: #d97706; }
 .qs-detail-root { font-size: 0.85rem; color: var(--text-muted); direction: rtl; }
 .qs-detail-notes { margin: 0; font-size: 0.88rem; color: var(--text-muted); line-height: 1.5; }
+.qs-detail-root-link { font-size: 0.85rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+.qs-detail-root-link:hover { text-decoration: underline; }
 
 .qs-forms {
   display: flex;
@@ -1729,3 +1744,149 @@ body {
   .prayer-table td { padding: 0.3rem 0.15rem; }
   .prayer-table th { font-size: 0.68rem; }
 }
+
+/* ── Mufradat (root dictionary) ─────────────────────────────────────────────── */
+.mfr-intro { margin: 0 0 1rem; color: var(--text-muted); font-size: 0.92rem; line-height: 1.5; }
+
+.mfr-letters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-bottom: 1.25rem;
+  direction: rtl;
+}
+.mfr-letter-jump {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.2rem;
+  height: 2.2rem;
+  padding: 0;
+  font-size: 1.15rem;
+  line-height: 1;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.mfr-letter-jump:hover { color: var(--accent); border-color: var(--accent); }
+
+.mfr-group { margin-bottom: 1.5rem; scroll-margin-top: 4rem; }
+.mfr-group-letter {
+  margin: 0 0 0.6rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--accent);
+  direction: rtl;
+}
+.mfr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+  direction: rtl;
+}
+.mfr-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 0.9rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  color: var(--text);
+  text-decoration: none;
+  direction: ltr;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.mfr-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
+.mfr-card-root { font-size: 1.6rem; line-height: 1.6; direction: rtl; }
+.mfr-card-asl { font-size: 0.88rem; color: var(--text-muted); line-height: 1.4; }
+.mfr-card-count { margin-top: auto; font-size: 0.78rem; color: var(--text-muted); }
+
+.mfr-all-link { font-size: 0.9rem; font-weight: 600; color: var(--accent); text-decoration: none; }
+.mfr-all-link:hover { text-decoration: underline; }
+
+.mfr-asl {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  background: color-mix(in srgb, var(--accent) 8%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--border));
+  border-radius: 14px;
+}
+.mfr-root { font-size: 2.6rem; line-height: 1.5; text-align: center; color: var(--text); direction: rtl; }
+.mfr-asl-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.mfr-asl-text { margin: 0; font-size: 1.1rem; font-weight: 700; color: var(--text); line-height: 1.45; }
+.mfr-explanation { margin: 0; font-size: 0.95rem; color: var(--text); line-height: 1.65; }
+
+.mfr-quotes { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem; }
+.mfr-quote {
+  margin: 0;
+  padding: 0.9rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.mfr-quote-book { font-size: 0.8rem; font-weight: 700; color: var(--text-muted); }
+.mfr-quote-arabic { margin: 0.4rem 0; font-size: 1.3rem; line-height: 2; color: var(--text); text-align: right; }
+.mfr-quote-translation { margin: 0; font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; }
+
+.mfr-section-title { margin: 0 0 0.75rem; font-size: 1rem; font-weight: 700; }
+
+/* The derivatives hang off one vertical stem, each joined to it by a short branch. */
+.mfr-tree {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0 0 0 1.25rem;
+  border-left: 2px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+.mfr-branch {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem 1.1rem;
+  margin-bottom: 0.85rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.mfr-branch::before {
+  content: '';
+  position: absolute;
+  top: 1.6rem;
+  left: calc(-1.25rem - 2px);
+  width: 1.25rem;
+  border-top: 2px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+.mfr-branch-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem; }
+.mfr-word { font-size: 1.7rem; line-height: 1.6; color: var(--text); direction: rtl; }
+.mfr-pattern {
+  font-size: 1rem;
+  padding: 0 0.5rem;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  direction: rtl;
+}
+.mfr-branch-text { margin: 0; font-size: 0.9rem; color: var(--text-muted); line-height: 1.55; }
+.mfr-example {
+  padding: 0.7rem 0.9rem;
+  background: var(--bg);
+  border-radius: 10px;
+}
+.mfr-example-arabic { margin: 0 0 0.3rem; font-size: 1.4rem; line-height: 2; color: var(--text); text-align: right; }
+.mfr-example-translation { margin: 0 0 0.3rem; font-size: 0.9rem; color: var(--text); line-height: 1.5; }
+.mfr-example-ref { font-size: 0.8rem; color: var(--text-muted); }
+.mfr-example-ref a { color: var(--accent); }

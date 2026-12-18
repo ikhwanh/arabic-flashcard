@@ -1,0 +1,226 @@
+{
+  "entries": [
+    {
+      "root": "ض ر ب",
+      "asl": "Menjatuhkan atau mengenakan sesuatu pada sesuatu yang lain.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang kemudian dipinjam untuk banyak makna. Gambaran dasarnya adalah tangan atau tongkat yang dijatuhkan pada sesuatu. Dari situ lahir makna bepergian, karena kaki dihentakkan berulang-ulang ke bumi. Membuat perumpamaan diambil dari mencetak uang dengan palu: dua hal yang serupa seakan dicetak dengan satu cetakan. Kehinaan yang \"ditimpakan\" digambarkan seperti kemah yang dipancangkan dan menaungi orang di bawahnya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الضاد والراء والباء أصل واحد، ثم يستعار ويحمل عليه.",
+          "translation": "Dhad, ra dan ba adalah satu asal, lalu dipinjam dan dibawa ke makna-makna lain."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الضرب: إيقاع شيء على شيء",
+          "translation": "Adh-dharb adalah menjatuhkan sesuatu pada sesuatu."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "ضَرَبَ",
+          "transliteration": "dhoroba",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "memukul",
+          "branch": "Makna dasar: tangan atau alat dijatuhkan pada sesuatu.",
+          "example": {
+            "surah": 2,
+            "ayah": 60,
+            "arabic": "فَقُلْنَا ٱضْرِب بِّعَصَاكَ ٱلْحَجَرَ",
+            "translation": "lalu Kami berfirman, \"Pukullah batu itu dengan tongkatmu.\""
+          }
+        },
+        {
+          "arabic": "ضَرَبَ مَثَلًا",
+          "transliteration": "dhoroba matsalan",
+          "type": "fi'l",
+          "meaning": "membuat perumpamaan",
+          "branch": "Seperti uang dicetak dengan pukulan palu, perumpamaan \"dicetak\" serupa dengan hal yang digambarkannya.",
+          "example": {
+            "surah": 14,
+            "ayah": 24,
+            "arabic": "أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًۭا",
+            "translation": "Tidakkah engkau perhatikan bagaimana Allah membuat perumpamaan"
+          }
+        },
+        {
+          "arabic": "ضَرَبَ فِي الْأَرْضِ",
+          "transliteration": "dhoroba fil-ardhi",
+          "type": "fi'l",
+          "meaning": "bepergian, melakukan perjalanan",
+          "branch": "Orang yang berjalan jauh menghentakkan kakinya ke bumi berulang-ulang.",
+          "example": {
+            "surah": 4,
+            "ayah": 101,
+            "arabic": "وَإِذَا ضَرَبْتُمْ فِى ٱلْأَرْضِ",
+            "translation": "Dan apabila kalian bepergian di muka bumi"
+          }
+        },
+        {
+          "arabic": "ضُرِبَتْ عَلَيْهِمُ",
+          "transliteration": "dhuribat 'alaihimu",
+          "type": "fi'l",
+          "pattern": "فُعِلَ",
+          "meaning": "ditimpakan atas mereka",
+          "branch": "Kemah didirikan dengan memukul pasaknya. Kehinaan itu menaungi mereka seperti kemah yang dipancangkan di atas penghuninya.",
+          "example": {
+            "surah": 2,
+            "ayah": 61,
+            "arabic": "وَضُرِبَتْ عَلَيْهِمُ ٱلذِّلَّةُ وَٱلْمَسْكَنَةُ",
+            "translation": "dan ditimpakan atas mereka kehinaan dan kemiskinan"
+          }
+        },
+        {
+          "arabic": "ضَرْب",
+          "transliteration": "dharb",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "pukulan, tebasan",
+          "branch": "Bentuk masdar: perbuatan memukul itu sendiri.",
+          "example": {
+            "surah": 47,
+            "ayah": 4,
+            "arabic": "فَضَرْبَ ٱلرِّقَابِ",
+            "translation": "maka tebaslah batang leher mereka"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ض ل ل",
+      "asl": "Hilangnya sesuatu dan perginya ke tempat yang bukan semestinya.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih dengan satu makna, yaitu hilangnya sesuatu dan perginya ke tempat yang bukan haknya. Setiap orang yang menyimpang dari tujuan disebut dhaall. Ar-Raghib menjelaskan dhalaal sebagai menyimpang dari jalan yang lurus, dan lawannya adalah hidayah. Idhlaal adalah membuat orang lain sesat; ketika disandarkan kepada Allah, artinya Allah membiarkan orang yang memilih kesesatan tetap dalam kesesatannya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الضاد واللام أصل صحيح يدل على معنى واحد، وهو ضياع الشيء وذهابه في غير حقه.",
+          "translation": "Dhad dan lam adalah asal yang sahih yang menunjukkan satu makna, yaitu hilangnya sesuatu dan perginya ke tempat yang bukan haknya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الضلال: العدول عن الطريق المستقيم، ويضاده الهداية",
+          "translation": "Adh-dhalaal adalah menyimpang dari jalan yang lurus, dan lawannya adalah hidayah."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "ضَالِّين",
+          "transliteration": "dhoolliin",
+          "type": "ism",
+          "pattern": "فَاعِلِين",
+          "meaning": "orang-orang yang sesat",
+          "branch": "Makna dasar: yang menyimpang dari jalan.",
+          "example": {
+            "surah": 1,
+            "ayah": 7,
+            "arabic": "غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ",
+            "translation": "bukan (jalan) mereka yang dimurkai, dan bukan (pula jalan) mereka yang sesat"
+          }
+        },
+        {
+          "arabic": "الضَّالِّينَ",
+          "transliteration": "adh-dhoolliin",
+          "type": "ism",
+          "meaning": "kaum yang sesat",
+          "branch": "Kesadaran bahwa tanpa petunjuk Allah manusia akan tersesat.",
+          "example": {
+            "surah": 6,
+            "ayah": 77,
+            "arabic": "لَأَكُونَنَّ مِنَ ٱلْقَوْمِ ٱلضَّآلِّينَ",
+            "translation": "pastilah aku termasuk orang-orang yang sesat"
+          }
+        },
+        {
+          "arabic": "يُضِلُّ",
+          "transliteration": "yudhillu",
+          "type": "fi'l",
+          "pattern": "يُفْعِلُ",
+          "meaning": "membiarkan sesat",
+          "branch": "Allah membiarkan orang zalim dalam kesesatan yang dipilihnya.",
+          "example": {
+            "surah": 14,
+            "ayah": 27,
+            "arabic": "وَيُضِلُّ ٱللَّهُ ٱلظَّٰلِمِينَ",
+            "translation": "dan Allah menyesatkan orang-orang yang zalim"
+          }
+        },
+        {
+          "arabic": "أَضَلَّ",
+          "transliteration": "adholla",
+          "type": "fi'l",
+          "pattern": "أَفْعَلَ",
+          "meaning": "menyesatkan",
+          "branch": "Membuat orang lain menyimpang dari jalan.",
+          "example": {
+            "surah": 36,
+            "ayah": 62,
+            "arabic": "وَلَقَدْ أَضَلَّ مِنكُمْ جِبِلًّۭا كَثِيرًا",
+            "translation": "Dan sungguh, ia (setan) telah menyesatkan sebagian besar di antara kalian"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ض و ء",
+      "asl": "Cahaya.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan cahaya: dhau' dan dhiyaa' semakna dengan nuur. Ar-Raghib menjelaskan dhau' sebagai apa yang memancar dari benda-benda yang bercahaya. Al-Qur'an membedakan matahari sebagai dhiyaa' dan bulan sebagai nuur: dhiyaa' adalah cahaya yang memancar dari sumbernya sendiri, sedangkan nuur cahaya yang dipantulkan.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الضاد والواو والهمزة أصل صحيح، يدل على نور.",
+          "translation": "Dhad, waw dan hamzah adalah asal yang sahih yang menunjukkan cahaya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الضوء: ما انتشر من الأجسام النيرة",
+          "translation": "Adh-dhau' adalah apa yang memancar dari benda-benda yang bercahaya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "يُضِيءُ",
+          "transliteration": "yudhii'u",
+          "type": "fi'l",
+          "pattern": "يُفْعِلُ",
+          "meaning": "menerangi",
+          "branch": "Makna dasar: memancarkan cahaya.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "يَكَادُ زَيْتُهَا يُضِىٓءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌۭ",
+            "translation": "yang minyaknya (saja) hampir-hampir menerangi, walaupun tidak disentuh api"
+          }
+        },
+        {
+          "arabic": "أَضَاءَتْ",
+          "transliteration": "adhoo-at",
+          "type": "fi'l",
+          "pattern": "أَفْعَلَتْ",
+          "meaning": "menerangi",
+          "branch": "Api yang menerangi sekelilingnya.",
+          "example": {
+            "surah": 2,
+            "ayah": 17,
+            "arabic": "فَلَمَّآ أَضَآءَتْ مَا حَوْلَهُۥ",
+            "translation": "setelah (api itu) menerangi sekelilingnya"
+          }
+        },
+        {
+          "arabic": "ضِيَاء",
+          "transliteration": "dhiyaa'",
+          "type": "ism",
+          "pattern": "فِعَال",
+          "meaning": "sinar",
+          "branch": "Cahaya yang memancar dari sumbernya sendiri.",
+          "example": {
+            "surah": 10,
+            "ayah": 5,
+            "arabic": "هُوَ ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءًۭ وَٱلْقَمَرَ نُورًۭا",
+            "translation": "Dialah yang menjadikan matahari bersinar dan bulan bercahaya"
+          }
+        }
+      ]
+    }
+  ]
+}

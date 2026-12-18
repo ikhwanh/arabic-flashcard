@@ -1,0 +1,369 @@
+{
+  "entries": [
+    {
+      "root": "ز ج ج",
+      "asl": "Tipis dan halus pada sesuatu.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang menunjukkan ketipisan pada sesuatu, seperti zujj, besi tipis di ujung bawah tombak. Ar-Raghib menjelaskan zujaaj sebagai batu yang bening tembus pandang, tunggalnya zujaajah. Kaca disebut demikian karena tipis dan bening. Dalam ayat cahaya, pelita berada di dalam kaca yang bening sehingga cahayanya bersinar seperti bintang.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الزاء والجيم أصل يدل على رقة في شيء، من ذلك زج الرمح والسهم",
+          "translation": "Zai dan jim adalah asal yang menunjukkan ketipisan pada sesuatu, di antaranya zujj (besi ujung bawah) tombak dan anak panah."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الزجاج: حجر شفاف، الواحدة زجاجة",
+          "translation": "Az-zujaaj adalah batu yang bening tembus pandang, tunggalnya zujaajah."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "زُجَاجَة",
+          "transliteration": "zujaajah",
+          "type": "ism",
+          "pattern": "فُعَالَة",
+          "meaning": "kaca",
+          "branch": "Benda yang tipis dan bening.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "ٱلْمِصْبَاحُ فِى زُجَاجَةٍ ۖ ٱلزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌۭ",
+            "translation": "pelita itu di dalam kaca, (dan) kaca itu bagaikan bintang"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ز ك و",
+      "asl": "Tumbuh dan bertambah.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang menunjukkan tumbuh dan bertambah. Sebagian ulama berkata zakat disebut demikian karena dengannya diharapkan harta tumbuh dan bertambah; yang lain mengatakan karena ia menyucikan. Ar-Raghib menjelaskan bahwa asal zakah adalah pertumbuhan yang lahir dari berkah Allah, dalam urusan dunia maupun akhirat. Tazkiyah adalah menyucikan jiwa sehingga ia tumbuh dalam kebaikan.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الزاء والكاف والحرف المعتل أصل يدل على نماء وزيادة.",
+          "translation": "Zai, kaf dan huruf 'illah adalah asal yang menunjukkan tumbuh dan bertambah."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "أصل الزكاة: النمو الحاصل عن بركة الله تعالى، ويعتبر ذلك بالأمور الدنيوية والأخروية.",
+          "translation": "Asal makna az-zakaah adalah pertumbuhan yang lahir dari berkah Allah Ta'ala, dan ia dilihat dalam urusan duniawi maupun ukhrawi."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "زَكَاة",
+          "transliteration": "zakaah",
+          "type": "ism",
+          "pattern": "فَعَلَة",
+          "meaning": "zakat",
+          "branch": "Harta yang dikeluarkan sehingga harta tumbuh dan bersih.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ",
+            "translation": "mendirikan shalat dan menunaikan zakat"
+          }
+        },
+        {
+          "arabic": "زَكَّىٰهَا",
+          "transliteration": "zakkaahaa",
+          "type": "fi'l",
+          "pattern": "فَعَّلَ",
+          "meaning": "menyucikannya",
+          "branch": "Membuat jiwa tumbuh dalam kebaikan dengan menyucikannya.",
+          "example": {
+            "surah": 91,
+            "ayah": 9,
+            "arabic": "قَدْ أَفْلَحَ مَن زَكَّىٰهَا",
+            "translation": "sungguh beruntung orang yang menyucikannya (jiwa itu)"
+          }
+        },
+        {
+          "arabic": "زَكَىٰ",
+          "transliteration": "zakaa",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "bersih, suci",
+          "branch": "Jiwa yang tumbuh bersih dari dosa.",
+          "example": {
+            "surah": 24,
+            "ayah": 21,
+            "arabic": "مَا زَكَىٰ مِنكُم مِّنْ أَحَدٍ أَبَدًۭا",
+            "translation": "niscaya tidak seorang pun di antara kalian bersih (dari perbuatan keji) selama-lamanya"
+          }
+        },
+        {
+          "arabic": "أَزْكَىٰ",
+          "transliteration": "azkaa",
+          "type": "ism",
+          "pattern": "أَفْعَل",
+          "meaning": "yang lebih baik, lebih bersih",
+          "branch": "Bentuk perbandingan: yang paling bersih dan baik.",
+          "example": {
+            "surah": 18,
+            "ayah": 19,
+            "arabic": "فَلْيَنظُرْ أَيُّهَآ أَزْكَىٰ طَعَامًۭا",
+            "translation": "lalu lihatlah manakah makanan yang lebih baik"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ز و ج",
+      "asl": "Berpasangannya sesuatu dengan sesuatu yang lain.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang menunjukkan berpasangannya sesuatu dengan sesuatu. Suami adalah zauj istri, dan istri adalah zauj suaminya, dan itu yang paling fasih. Ar-Raghib menjelaskan bahwa zauj dipakai untuk masing-masing dari dua pasangan, jantan dan betina, pada hewan yang berpasangan, dan juga untuk setiap dua hal yang berpasangan, seperti sepasang sandal. Semua yang diciptakan Allah berpasang-pasangan, sebagai tanda bahwa hanya Dia yang Esa.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الزاء والواو والجيم أصل يدل على مقارنة شيء لشيء.",
+          "translation": "Zai, waw dan jim adalah asal yang menunjukkan berpasangannya sesuatu dengan sesuatu."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "يقال لكل واحد من القرينين من الذكر والأنثى في الحيوانات المتزاوجة زوج، ولكل قرينين فيها وفي غيرها زوج",
+          "translation": "Setiap satu dari dua pasangan, jantan dan betina, pada hewan yang berpasangan disebut zauj, dan setiap dua hal yang berpasangan, pada hewan dan lainnya, juga disebut zauj."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "أَزْوَاج",
+          "transliteration": "azwaaj",
+          "type": "ism",
+          "meaning": "pasangan-pasangan",
+          "branch": "Jamak zauj: segala makhluk yang berpasangan.",
+          "example": {
+            "surah": 43,
+            "ayah": 12,
+            "arabic": "وَٱلَّذِى خَلَقَ ٱلْأَزْوَٰجَ كُلَّهَا",
+            "translation": "Dan Yang menciptakan semua berpasang-pasangan"
+          }
+        },
+        {
+          "arabic": "زَوْج",
+          "transliteration": "zauj",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "istri, pasangan",
+          "branch": "Pasangan hidup manusia.",
+          "example": {
+            "surah": 2,
+            "ayah": 35,
+            "arabic": "ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ",
+            "translation": "tinggallah engkau dan istrimu di surga"
+          }
+        },
+        {
+          "arabic": "زَوَّجْنَاكَهَا",
+          "transliteration": "zawwajnaakahaa",
+          "type": "fi'l",
+          "pattern": "فَعَّلْنَا",
+          "meaning": "Kami nikahkan engkau dengannya",
+          "branch": "Menjadikan dua orang berpasangan dengan pernikahan.",
+          "example": {
+            "surah": 33,
+            "ayah": 37,
+            "arabic": "قَضَىٰ زَيْدٌۭ مِّنْهَا وَطَرًۭا زَوَّجْنَٰكَهَا",
+            "translation": "Maka ketika Zaid telah mengakhiri keperluan terhadap istrinya, Kami nikahkan engkau dengan dia"
+          }
+        },
+        {
+          "arabic": "زُوِّجَتْ",
+          "transliteration": "zuwwijat",
+          "type": "fi'l",
+          "pattern": "فُعِّلَتْ",
+          "meaning": "dipasangkan",
+          "branch": "Jiwa-jiwa dipertemukan dengan yang sejenisnya.",
+          "example": {
+            "surah": 81,
+            "ayah": 7,
+            "arabic": "وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ",
+            "translation": "dan apabila jiwa-jiwa dipertemukan (dengan tubuh)"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ز ي ت",
+      "asl": "Minyak zaitun.",
+      "explanation": "Ibnu Faris menyebut akar ini hanya satu kata, yaitu zait (minyak), yang sudah dikenal. Zattuhu berarti aku meminyakinya dengan zait. Ar-Raghib menjelaskan bahwa zaituun adalah pohonnya, dengan bentuk satuan zaituunah seperti syajar dan syajarah, dan zait adalah perasan buah zaitun. Dalam ayat cahaya, minyaknya begitu jernih hingga hampir menyala sendiri.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الزاء والياء والتاء كلمة واحدة، وهي الزيت، معروف.",
+          "translation": "Zai, ya dan ta adalah satu kata, yaitu az-zait, yang sudah dikenal."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "والزيت: عصارة الزيتون",
+          "translation": "Az-zait adalah perasan buah zaitun."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "زَيْتُونَة",
+          "transliteration": "zaituunah",
+          "type": "ism",
+          "pattern": "فَيْعُولَة",
+          "meaning": "pohon zaitun",
+          "branch": "Pohon yang buahnya menghasilkan minyak.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "مِن شَجَرَةٍۢ مُّبَٰرَكَةٍۢ زَيْتُونَةٍۢ لَّا شَرْقِيَّةٍۢ وَلَا غَرْبِيَّةٍۢ",
+            "translation": "dari pohon yang diberkahi, (yaitu) pohon zaitun yang tumbuh tidak di timur dan tidak di barat"
+          }
+        },
+        {
+          "arabic": "زَيْت",
+          "transliteration": "zait",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "minyak",
+          "branch": "Makna dasar: perasan buah zaitun.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "يَكَادُ زَيْتُهَا يُضِىٓءُ",
+            "translation": "yang minyaknya hampir menerangi"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ز ي د",
+      "asl": "Kelebihan, tambahan.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang menunjukkan kelebihan: zaada asy-syai' yaziidu berarti sesuatu bertambah, dan pelakunya zaa'id. Ar-Raghib mendefinisikan ziyaadah sebagai bergabungnya sesuatu yang lain kepada apa yang sudah ada pada sesuatu itu. Tambahan bisa terpuji, seperti tambahan karunia Allah, dan bisa tercela, seperti penyakit hati yang bertambah.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الزاء والياء والدال أصل يدل على الفضل. يقولون زاد الشيء يزيد، فهو زائد.",
+          "translation": "Zai, ya dan dal adalah asal yang menunjukkan kelebihan. Mereka berkata: sesuatu itu bertambah, maka ia zaa'id."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الزيادة: أن ينضم إلى ما عليه الشيء في نفسه شيء آخر",
+          "translation": "Az-ziyaadah adalah bergabungnya sesuatu yang lain kepada apa yang sudah ada pada sesuatu itu."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "يَزِيدَهُمْ",
+          "transliteration": "yaziidahum",
+          "type": "fi'l",
+          "pattern": "يَفْعِلَ",
+          "meaning": "menambah mereka",
+          "branch": "Makna dasar: memberi tambahan karunia.",
+          "example": {
+            "surah": 24,
+            "ayah": 38,
+            "arabic": "وَيَزِيدَهُم مِّن فَضْلِهِۦ",
+            "translation": "dan menambah karunia-Nya kepada mereka"
+          }
+        },
+        {
+          "arabic": "زَادَهُمُ",
+          "transliteration": "zaadahum",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "menambah mereka",
+          "branch": "Tambahan yang tercela: penyakit yang bertambah.",
+          "example": {
+            "surah": 2,
+            "ayah": 10,
+            "arabic": "فِى قُلُوبِهِم مَّرَضٌۭ فَزَادَهُمُ ٱللَّهُ مَرَضًۭا",
+            "translation": "Dalam hati mereka ada penyakit, lalu Allah menambah penyakitnya"
+          }
+        },
+        {
+          "arabic": "زِيَادَة",
+          "transliteration": "ziyaadah",
+          "type": "ism",
+          "pattern": "فِعَالَة",
+          "meaning": "tambahan",
+          "branch": "Masdar: tambahan di atas balasan yang terbaik.",
+          "example": {
+            "surah": 10,
+            "ayah": 26,
+            "arabic": "لِّلَّذِينَ أَحْسَنُوا۟ ٱلْحُسْنَىٰ وَزِيَادَةٌۭ",
+            "translation": "Bagi orang-orang yang berbuat baik ada (pahala) yang terbaik dan tambahannya"
+          }
+        },
+        {
+          "arabic": "مَزِيد",
+          "transliteration": "maziid",
+          "type": "ism",
+          "pattern": "مَفْعِل",
+          "meaning": "tambahan",
+          "branch": "Nikmat tambahan di sisi Allah.",
+          "example": {
+            "surah": 50,
+            "ayah": 35,
+            "arabic": "وَلَدَيْنَا مَزِيدٌۭ",
+            "translation": "dan pada Kami ada tambahannya"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ز ي ن",
+      "asl": "Indahnya sesuatu dan memperindahnya.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan indahnya sesuatu dan membuatnya indah: zain adalah lawan dari syain (cela). Ar-Raghib menjelaskan bahwa perhiasan yang sejati adalah yang tidak membuat manusia tercela dalam keadaan apa pun, di dunia maupun di akhirat. Yang menghiasinya pada satu keadaan tetapi tidak pada keadaan lain, dari satu sisi justru cela. Karena itu Al-Qur'an menyebut setan \"menghiasi\" perbuatan buruk agar tampak indah.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الزاء والياء والنون أصل صحيح يدل على حسن الشيء وتحسينه. فالزين نقيض الشين.",
+          "translation": "Zai, ya dan nun adalah asal yang sahih, yang menunjukkan indahnya sesuatu dan memperindahnya. Az-zain adalah lawan dari cela."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الزينة الحقيقية: ما لا يشين الإنسان في شيء من أحواله لا في الدنيا، ولا في الآخرة",
+          "translation": "Perhiasan yang sejati adalah yang tidak membuat manusia tercela dalam keadaan apa pun, tidak di dunia dan tidak di akhirat."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "زِينَة",
+          "transliteration": "ziinah",
+          "type": "ism",
+          "pattern": "فِعْلَة",
+          "meaning": "perhiasan",
+          "branch": "Makna dasar: sesuatu yang membuat indah.",
+          "example": {
+            "surah": 18,
+            "ayah": 46,
+            "arabic": "ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا",
+            "translation": "Harta dan anak-anak adalah perhiasan kehidupan dunia"
+          }
+        },
+        {
+          "arabic": "زَيَّنَّا",
+          "transliteration": "zayyannaa",
+          "type": "fi'l",
+          "pattern": "فَعَّلْنَا",
+          "meaning": "Kami hiasi",
+          "branch": "Membuat sesuatu menjadi indah.",
+          "example": {
+            "surah": 37,
+            "ayah": 6,
+            "arabic": "إِنَّا زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِزِينَةٍ ٱلْكَوَاكِبِ",
+            "translation": "Sesungguhnya Kami telah menghiasi langit dunia dengan hiasan bintang-bintang"
+          }
+        },
+        {
+          "arabic": "زَيَّنَ",
+          "transliteration": "zayyana",
+          "type": "fi'l",
+          "pattern": "فَعَّلَ",
+          "meaning": "menjadikan tampak indah",
+          "branch": "Perhiasan palsu: yang buruk dibuat tampak baik.",
+          "example": {
+            "surah": 6,
+            "ayah": 43,
+            "arabic": "وَزَيَّنَ لَهُمُ ٱلشَّيْطَٰنُ مَا كَانُوا۟",
+            "translation": "dan setan menjadikan tampak indah bagi mereka apa yang selalu mereka kerjakan"
+          }
+        }
+      ]
+    }
+  ]
+}

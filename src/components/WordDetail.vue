@@ -1,7 +1,11 @@
 <script setup lang="ts">
+import { RouterLink } from 'vue-router'
 import type { QsWord, ReadingWord, VerbForms, WordType } from '../types'
 
-defineProps<{ word: ReadingWord & Partial<Pick<QsWord, 'type' | 'root' | 'forms' | 'notes'>> }>()
+defineProps<{
+  word: ReadingWord & Partial<Pick<QsWord, 'type' | 'root' | 'forms' | 'notes'>>
+  rootTo?: string
+}>()
 
 const TYPE_LABEL: Record<WordType, string> = {
   ism:    'kata benda (ism)',
@@ -35,6 +39,7 @@ function formKeys(forms: VerbForms) {
     <div v-if="word.type" class="qs-detail-tags">
       <span class="qs-type-badge" :class="typeClass(word.type)">{{ TYPE_LABEL[word.type] }}</span>
       <span v-if="word.root" class="qs-detail-root">Akar: {{ word.root }}</span>
+      <RouterLink v-if="rootTo" class="qs-detail-root-link" :to="rootTo">Root meaning →</RouterLink>
     </div>
     <div v-if="word.forms && formKeys(word.forms).length" class="qs-forms" dir="rtl">
       <span v-for="k in formKeys(word.forms)" :key="k" class="qs-form">

@@ -1,0 +1,637 @@
+{
+  "entries": [
+    {
+      "root": "ق د ر",
+      "asl": "Kadar, batas dan ukuran akhir sesuatu.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan kadar sesuatu, hakikatnya dan batas akhirnya: qadr adalah ukuran segala sesuatu. Qadartu asy-syai' berarti aku mengukurnya. Qudrah (kuasa) juga dari sini: orang yang mampu adalah yang sampai pada ukuran yang cukup untuk berbuat. Ar-Raghib menjelaskan bahwa jika qudrah disifatkan pada manusia, ia adalah keadaan yang membuatnya mampu berbuat sesuatu; jika disifatkan pada Allah, ia adalah ketiadaan lemah bagi-Nya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والدال والراء أصل صحيح يدل على مبلغ الشيء وكنهه ونهايته. فالقدر: مبلغ كل شيء.",
+          "translation": "Qaf, dal dan ra adalah asal yang sahih yang menunjukkan kadar sesuatu, hakikatnya dan batas akhirnya. Al-qadr adalah ukuran segala sesuatu."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "القدرة إذا وصف بها الإنسان فاسم لهيئة له بها يتمكن من فعل شيء ما، وإذا وصف الله تعالى بها فهي نفي العجز عنه",
+          "translation": "Al-qudrah jika disifatkan pada manusia adalah nama bagi keadaan yang membuatnya mampu melakukan sesuatu, dan jika disifatkan pada Allah Ta'ala adalah penafian kelemahan dari-Nya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "قَدَر",
+          "transliteration": "qodar",
+          "type": "ism",
+          "pattern": "فَعَل",
+          "meaning": "ukuran",
+          "branch": "Makna dasar: ukuran yang tepat.",
+          "example": {
+            "surah": 54,
+            "ayah": 49,
+            "arabic": "إِنَّا كُلَّ شَىْءٍ خَلَقْنَٰهُ بِقَدَرٍۢ",
+            "translation": "Sungguh, Kami menciptakan segala sesuatu menurut ukuran"
+          }
+        },
+        {
+          "arabic": "قَدْر",
+          "transliteration": "qodr",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "kemuliaan, ketetapan",
+          "branch": "Malam ketika ukuran segala urusan ditetapkan.",
+          "example": {
+            "surah": 97,
+            "ayah": 1,
+            "arabic": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+            "translation": "Sesungguhnya Kami telah menurunkannya (Al-Qur'an) pada malam qadar"
+          }
+        },
+        {
+          "arabic": "قَدِير",
+          "transliteration": "qodiir",
+          "type": "ism",
+          "pattern": "فَعِيل",
+          "meaning": "Mahakuasa",
+          "branch": "Yang tidak ada kelemahan pada-Nya.",
+          "example": {
+            "surah": 2,
+            "ayah": 20,
+            "arabic": "ٱللَّهَ عَلَىٰ كُلِّ شَىْءٍۢ قَدِيرٌۭ",
+            "translation": "Sungguh, Allah Mahakuasa atas segala sesuatu"
+          }
+        },
+        {
+          "arabic": "مُقْتَدِر",
+          "transliteration": "muqtadir",
+          "type": "ism",
+          "pattern": "مُفْتَعِل",
+          "meaning": "Mahakuasa",
+          "branch": "Bentuk yang menekankan kuasa penuh.",
+          "example": {
+            "surah": 18,
+            "ayah": 45,
+            "arabic": "وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ مُّقْتَدِرًا",
+            "translation": "Dan Allah Mahakuasa atas segala sesuatu"
+          }
+        },
+        {
+          "arabic": "قَدَّرَهُ",
+          "transliteration": "qoddarohu",
+          "type": "fi'l",
+          "pattern": "فَعَّلَ",
+          "meaning": "menetapkan ukurannya",
+          "branch": "Memberi ukuran yang tepat.",
+          "example": {
+            "surah": 10,
+            "ayah": 5,
+            "arabic": "وَٱلْقَمَرَ نُورًۭا وَقَدَّرَهُۥ مَنَازِلَ",
+            "translation": "dan bulan bercahaya, dan Dialah yang menetapkan tempat-tempat orbitnya"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق ر أ",
+      "asl": "Mengumpulkan dan menghimpun.",
+      "explanation": "Ibnu Faris memasukkan bentuk berhamzah (qara'a) ke dalam bab qaf-ra-huruf 'illah, yang menunjukkan mengumpulkan dan berkumpul, dan menyebut keduanya sama maknanya. Dari situ ia menyebut pendapat bahwa Al-Qur'an dinamai demikian karena ia menghimpun hukum, kisah dan lainnya. Ar-Raghib menjelaskan qiraa'ah sebagai menghimpun huruf dan kata satu dengan yang lain dalam bacaan yang tertata.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والراء والحرف المعتل أصل صحيح يدل على جمع واجتماع.",
+          "translation": "Qaf, ra dan huruf 'illah adalah asal yang sahih yang menunjukkan mengumpulkan dan berkumpul."
+        },
+        {
+          "book": "maqayis",
+          "arabic": "قالوا: ومنه القرآن، كأنه سمي بذلك لجمعه ما فيه من الأحكام والقصص وغير ذلك.",
+          "translation": "Mereka berkata: di antaranya Al-Qur'an, seakan ia dinamai demikian karena menghimpun hukum, kisah dan yang lainnya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "والقراءة: ضم الحروف والكلمات بعضها إلى بعض في الترتيل",
+          "translation": "Al-qiraa'ah adalah menghimpun huruf-huruf dan kata-kata satu dengan yang lain dalam bacaan yang tertata."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "اقْرَأْ",
+          "transliteration": "iqro'",
+          "type": "fi'l",
+          "pattern": "اِفْعَلْ",
+          "meaning": "bacalah",
+          "branch": "Menghimpun huruf dan kata dalam bacaan.",
+          "example": {
+            "surah": 96,
+            "ayah": 1,
+            "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ",
+            "translation": "Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan"
+          }
+        },
+        {
+          "arabic": "قُرْآن",
+          "transliteration": "qur'aan",
+          "type": "ism",
+          "pattern": "فُعْلَان",
+          "meaning": "Al-Qur'an; bacaan",
+          "branch": "Kitab yang menghimpun hukum, kisah dan perumpamaan.",
+          "example": {
+            "surah": 39,
+            "ayah": 27,
+            "arabic": "ضَرَبْنَا لِلنَّاسِ فِى هَٰذَا ٱلْقُرْءَانِ مِن كُلِّ مَثَلٍۢ",
+            "translation": "Kami telah membuat dalam Al-Qur'an ini segala macam perumpamaan bagi manusia"
+          }
+        },
+        {
+          "arabic": "قُرْآنَهُ",
+          "transliteration": "qur'aanahu",
+          "type": "ism",
+          "meaning": "membacakannya",
+          "branch": "Masdar: bacaan, berpasangan dengan menghimpun.",
+          "example": {
+            "surah": 75,
+            "ayah": 17,
+            "arabic": "إِنَّ عَلَيْنَا جَمْعَهُۥ وَقُرْءَانَهُۥ",
+            "translation": "Sesungguhnya Kamilah yang mengumpulkannya (di dadamu) dan membacakannya"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق ر ر",
+      "asl": "Diam menetap di suatu tempat; juga dingin.",
+      "explanation": "Ibnu Faris menyebut dua asal yang sahih: dingin (qurr) dan menetap. Ar-Raghib menyatukan keduanya: qarra berarti tetap di tempat dengan diam membeku, dan asalnya dari qurr (dingin), karena dingin membuat sesuatu diam sedangkan panas membuatnya bergerak. Qurratu a'yun (penyejuk mata) ditafsirkan dengan dua makna ini: mata yang menjadi sejuk karena gembira, atau mata yang tenang menetap dan tidak lagi melirik kepada yang lain. Iqrar (mengakui) berarti menetapkan sesuatu atas diri sendiri.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والراء أصلان صحيحان، يدل أحدهما على برد، والآخر على تمكن.",
+          "translation": "Qaf dan ra memiliki dua asal yang sahih: yang satu menunjukkan dingin, yang lain menunjukkan menetap dengan kokoh."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "قر في مكانه يقر قرارا، إذا ثبت ثبوتا جامدا، وأصله من القر، وهو البرد، وهو يقتضي السكون، والحر يقتضي الحركة",
+          "translation": "Qarra fi makanihi berarti tetap di tempatnya dengan diam membeku. Asalnya dari al-qurr, yaitu dingin, yang menuntut diam, sedangkan panas menuntut gerak."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "قَرَار",
+          "transliteration": "qoroor",
+          "type": "ism",
+          "pattern": "فَعَال",
+          "meaning": "tempat menetap, ketetapan",
+          "branch": "Keadaan atau tempat untuk diam menetap.",
+          "example": {
+            "surah": 14,
+            "ayah": 26,
+            "arabic": "مَا لَهَا مِن قَرَارٍۢ",
+            "translation": "ia tidak dapat tetap tegak sedikit pun"
+          }
+        },
+        {
+          "arabic": "مُسْتَقَرّ",
+          "transliteration": "mustaqorr",
+          "type": "ism",
+          "pattern": "مُسْتَفْعَل",
+          "meaning": "tempat kediaman",
+          "branch": "Tempat seseorang menetap.",
+          "example": {
+            "surah": 2,
+            "ayah": 36,
+            "arabic": "وَلَكُمْ فِى ٱلْأَرْضِ مُسْتَقَرٌّۭ وَمَتَٰعٌ إِلَىٰ حِينٍۢ",
+            "translation": "dan bagi kalian ada tempat kediaman di bumi dan kesenangan sampai waktu yang ditentukan"
+          }
+        },
+        {
+          "arabic": "قَرْنَ",
+          "transliteration": "qorna",
+          "type": "fi'l",
+          "meaning": "tetaplah kalian (perempuan)",
+          "branch": "Perintah untuk menetap. Ar-Raghib menyebut asalnya iqrarna, lalu salah satu ra dibuang untuk meringankan.",
+          "example": {
+            "surah": 33,
+            "ayah": 33,
+            "arabic": "وَقَرْنَ فِى بُيُوتِكُنَّ",
+            "translation": "dan tetaplah kalian di rumah-rumah kalian"
+          }
+        },
+        {
+          "arabic": "قُرَّة",
+          "transliteration": "qurroh",
+          "type": "ism",
+          "pattern": "فُعْلَة",
+          "meaning": "penyejuk (mata), penyenang hati",
+          "branch": "Mata yang sejuk karena gembira, atau mata yang tenang karena telah mendapat yang dicintainya.",
+          "example": {
+            "surah": 25,
+            "ayah": 74,
+            "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَٰجِنَا وَذُرِّيَّٰتِنَا قُرَّةَ أَعْيُنٍۢ",
+            "translation": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyejuk mata"
+          }
+        },
+        {
+          "arabic": "أَقَرَّ",
+          "transliteration": "aqorro",
+          "type": "fi'l",
+          "pattern": "أَفْعَلَ",
+          "meaning": "mengakui",
+          "branch": "Menetapkan suatu kebenaran atas diri sendiri.",
+          "example": {
+            "surah": 3,
+            "ayah": 81,
+            "arabic": "قَالُوٓا۟ أَقْرَرْنَا",
+            "translation": "Mereka menjawab, \"Kami mengakui.\""
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق ر ن",
+      "asl": "Menggabungkan sesuatu dengan sesuatu yang lain.",
+      "explanation": "Ibnu Faris menyebut dua asal yang sahih: menggabungkan sesuatu dengan sesuatu, dan sesuatu yang menonjol dengan kuat, seperti tanduk (qarn). Dari asal pertama, qiraan adalah tali yang mengikat dua hal. Ar-Raghib menjelaskan iqtiraan seperti izdiwaaj: berkumpulnya dua hal atau lebih dalam suatu makna. Qarn (generasi) adalah orang-orang yang hidup bersama pada satu masa. Muqrin adalah orang yang mampu mengikat dan menguasai sesuatu.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والراء والنون أصلان صحيحان، أحدهما يدل على جمع شيء إلى شيء، والآخر شيء ينتأ بقوة وشدة.",
+          "translation": "Qaf, ra dan nun memiliki dua asal yang sahih: yang satu menunjukkan menggabungkan sesuatu dengan sesuatu, dan yang lain sesuatu yang menonjol dengan kuat dan keras."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الاقتران كالازدواج في كونه اجتماع شيئين، أو أشياء في معنى من المعاني.",
+          "translation": "Al-iqtiraan seperti al-izdiwaaj, yaitu berkumpulnya dua hal atau beberapa hal dalam suatu makna."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "مُقْرِنِين",
+          "transliteration": "muqriniin",
+          "type": "ism",
+          "pattern": "مُفْعِلِين",
+          "meaning": "orang-orang yang mampu menguasai",
+          "branch": "Yang mampu mengikat dan mengendalikan sesuatu.",
+          "example": {
+            "surah": 43,
+            "ayah": 13,
+            "arabic": "هَٰذَا وَمَا كُنَّا لَهُۥ مُقْرِنِينَ",
+            "translation": "padahal kami sebelumnya tidak mampu menguasainya"
+          }
+        },
+        {
+          "arabic": "قَرْن",
+          "transliteration": "qorn",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "generasi",
+          "branch": "Orang-orang yang hidup bersama pada satu masa.",
+          "example": {
+            "surah": 6,
+            "ayah": 6,
+            "arabic": "أَهْلَكْنَا مِن قَبْلِهِم مِّن قَرْنٍۢ",
+            "translation": "betapa banyak generasi sebelum mereka yang telah Kami binasakan"
+          }
+        },
+        {
+          "arabic": "قُرَنَاء",
+          "transliteration": "quronaa'",
+          "type": "ism",
+          "pattern": "فُعَلَاء",
+          "meaning": "teman-teman yang menyertai",
+          "branch": "Yang selalu dibersamakan dengan seseorang.",
+          "example": {
+            "surah": 41,
+            "ayah": 25,
+            "arabic": "وَقَيَّضْنَا لَهُمْ قُرَنَآءَ فَزَيَّنُوا۟",
+            "translation": "Dan Kami tetapkan bagi mereka teman-teman (setan) yang memandang bagus"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق ع د",
+      "asl": "Duduk.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang berlaku luas dan tidak pernah menyimpang, yaitu semakna dengan duduk (juluus), meskipun qu'uud dipakai di tempat yang tidak memakai juluus. Ar-Raghib menjelaskan bahwa qu'uud adalah lawan dari qiyaam (berdiri). Qaa'idah (fondasi) adalah bagian bangunan yang \"duduk\" di bawah, dan maq'ad adalah tempat duduk.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والعين والدال أصل مطرد منقاس لا يخلف، وهو يضاهي الجلوس",
+          "translation": "Qaf, 'ain dan dal adalah asal yang berlaku luas, dapat dikiaskan dan tidak pernah menyimpang, dan ia semakna dengan duduk."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "القعود يقابل به القيام",
+          "translation": "Al-qu'uud adalah lawan dari berdiri."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "قُعُود",
+          "transliteration": "qu'uud",
+          "type": "ism",
+          "pattern": "فُعُول",
+          "meaning": "duduk",
+          "branch": "Makna dasar: lawan dari berdiri.",
+          "example": {
+            "surah": 3,
+            "ayah": 191,
+            "arabic": "ٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا",
+            "translation": "(yaitu) orang-orang yang mengingat Allah sambil berdiri, duduk"
+          }
+        },
+        {
+          "arabic": "قَوَاعِد",
+          "transliteration": "qowaa'id",
+          "type": "ism",
+          "meaning": "fondasi",
+          "branch": "Bagian bangunan yang \"duduk\" di bawah.",
+          "example": {
+            "surah": 2,
+            "ayah": 127,
+            "arabic": "وَإِذْ يَرْفَعُ إِبْرَٰهِۦمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ",
+            "translation": "Dan (ingatlah) ketika Ibrahim meninggikan pondasi Baitullah"
+          }
+        },
+        {
+          "arabic": "مَقْعَد",
+          "transliteration": "maq'ad",
+          "type": "ism",
+          "pattern": "مَفْعَل",
+          "meaning": "tempat duduk",
+          "branch": "Tempat untuk duduk.",
+          "example": {
+            "surah": 54,
+            "ayah": 55,
+            "arabic": "فِى مَقْعَدِ صِدْقٍ عِندَ مَلِيكٍۢ مُّقْتَدِرٍۭ",
+            "translation": "di tempat yang disenangi di sisi Tuhan Yang Mahakuasa"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق ل ب",
+      "asl": "Bagian inti sesuatu; juga membalikkan dari satu arah ke arah lain.",
+      "explanation": "Ibnu Faris menyebut dua asal yang sahih: yang murni dan termulia dari sesuatu, dan memalingkan sesuatu dari satu arah ke arah lain. Hati (qalb) disebut demikian karena ia bagian yang paling murni dan mulia. Ar-Raghib memulai dari asal kedua: qalb asy-syai' adalah memalingkan sesuatu dari satu sisi ke sisi lain, seperti membalik pakaian. Ia mengaitkan hati dengan makna ini karena hati sering berbolak-balik.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف واللام والباء أصلان صحيحان: أحدهما يدل على خالص شيء وشريفه، والآخر على رد شيء من جهة إلى جهة.",
+          "translation": "Qaf, lam dan ba memiliki dua asal yang sahih: yang satu menunjukkan bagian murni dan mulia dari sesuatu, dan yang lain memalingkan sesuatu dari satu arah ke arah lain."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "قلب الشيء: تصريفه وصرفه عن وجه إلى وجه، كقلب الثوب",
+          "translation": "Qalb asy-syai' adalah membalik dan memalingkannya dari satu sisi ke sisi lain, seperti membalik pakaian."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "قَلْب",
+          "transliteration": "qolb",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "hati",
+          "branch": "Asal pertama: bagian paling inti dari manusia.",
+          "example": {
+            "surah": 26,
+            "ayah": 89,
+            "arabic": "إِلَّا مَنْ أَتَى ٱللَّهَ بِقَلْبٍۢ سَلِيمٍۢ",
+            "translation": "kecuali orang yang menghadap Allah dengan hati yang bersih"
+          }
+        },
+        {
+          "arabic": "تَتَقَلَّبُ",
+          "transliteration": "tataqollabu",
+          "type": "fi'l",
+          "pattern": "تَتَفَعَّلُ",
+          "meaning": "berguncang, berbolak-balik",
+          "branch": "Asal kedua: hati dan pandangan berbolak-balik karena takut.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "يَخَافُونَ يَوْمًۭا تَتَقَلَّبُ فِيهِ ٱلْقُلُوبُ وَٱلْأَبْصَٰرُ",
+            "translation": "mereka takut kepada hari ketika hati dan penglihatan menjadi guncang"
+          }
+        },
+        {
+          "arabic": "مُنْقَلَب",
+          "transliteration": "munqolab",
+          "type": "ism",
+          "pattern": "مُنْفَعَل",
+          "meaning": "tempat kembali",
+          "branch": "Tempat seseorang dibalikkan dan dikembalikan.",
+          "example": {
+            "surah": 26,
+            "ayah": 227,
+            "arabic": "وَسَيَعْلَمُ ٱلَّذِينَ ظَلَمُوٓا۟ أَىَّ مُنقَلَبٍۢ يَنقَلِبُونَ",
+            "translation": "Dan orang-orang yang zalim kelak akan tahu ke tempat mana mereka akan kembali"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق م ر",
+      "asl": "Putih pada sesuatu.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan warna putih pada sesuatu, lalu bercabang. Bulan disebut qamar karena putihnya, dan keledai yang putih disebut aqmar. Ar-Raghib menjelaskan bahwa qamar disebut ketika bulan sudah penuh, yaitu setelah malam ketiga. Ia juga menyebut pendapat bahwa bulan dinamai demikian karena ia \"mengalahkan\" cahaya bintang-bintang.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والميم والراء أصل صحيح يدل على بياض في شيء، ثم يفرع منه. من ذلك القمر: قمر السماء، سمي قمرا لبياضه.",
+          "translation": "Qaf, mim dan ra adalah asal yang sahih yang menunjukkan warna putih pada sesuatu, lalu bercabang darinya. Di antaranya al-qamar, bulan di langit, dinamai demikian karena putihnya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "القمر: قمر السماء. يقال عند الامتلاء وذلك بعد الثالثة",
+          "translation": "Al-qamar adalah bulan di langit. Disebut demikian ketika ia penuh, yaitu setelah malam ketiga."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "قَمَر",
+          "transliteration": "qomar",
+          "type": "ism",
+          "pattern": "فَعَل",
+          "meaning": "bulan",
+          "branch": "Benda langit yang putih bercahaya.",
+          "example": {
+            "surah": 6,
+            "ayah": 77,
+            "arabic": "فَلَمَّا رَءَا ٱلْقَمَرَ بَازِغًۭا",
+            "translation": "Lalu ketika dia melihat bulan terbit"
+          }
+        },
+        {
+          "arabic": "وَالْقَمَرَ نُورًا",
+          "transliteration": "wal-qomaro nuuron",
+          "type": "ism",
+          "meaning": "dan bulan bercahaya",
+          "branch": "Cahaya putih yang dipantulkan.",
+          "example": {
+            "surah": 10,
+            "ayah": 5,
+            "arabic": "ٱلَّذِى جَعَلَ ٱلشَّمْسَ ضِيَآءًۭ وَٱلْقَمَرَ نُورًۭا",
+            "translation": "Dialah yang menjadikan matahari bersinar dan bulan bercahaya"
+          }
+        },
+        {
+          "arabic": "انْشَقَّ الْقَمَرُ",
+          "transliteration": "insyaqqol-qomar",
+          "type": "ism",
+          "meaning": "bulan terbelah",
+          "branch": "Salah satu tanda kenabian.",
+          "example": {
+            "surah": 54,
+            "ayah": 1,
+            "arabic": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ",
+            "translation": "Telah dekat (datangnya) hari kiamat dan telah terbelah bulan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق و ل",
+      "asl": "Ucapan yang keluar dari lisan.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang sahih dengan sedikit kata, yaitu qaul sebagai ucapan. Miqwal adalah lisan, dan orang yang banyak bicara disebut qawwaal. Ar-Raghib menjelaskan bahwa qaul dan qiil maknanya satu, dan qaul dipakai dalam beberapa cara: yang paling jelas adalah susunan huruf yang diucapkan, tetapi juga untuk apa yang tergambar di jiwa sebelum diucapkan, untuk keyakinan, dan untuk ilham.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والواو واللام أصل واحد صحيح يقل كلمه، وهو القول من النطق.",
+          "translation": "Qaf, waw dan lam adalah satu asal yang sahih yang sedikit kata-katanya, yaitu ucapan dari lisan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "القول والقيل واحد.",
+          "translation": "Al-qaul dan al-qiil maknanya satu."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "قَوْل",
+          "transliteration": "qoul",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "ucapan",
+          "branch": "Makna dasar: perkataan, di sini kalimat tauhid yang teguh.",
+          "example": {
+            "surah": 14,
+            "ayah": 27,
+            "arabic": "يُثَبِّتُ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ بِٱلْقَوْلِ ٱلثَّابِتِ فِى ٱلْحَيَوٰةِ ٱلدُّنْيَا",
+            "translation": "Allah meneguhkan (iman) orang-orang yang beriman dengan ucapan yang teguh dalam kehidupan di dunia"
+          }
+        },
+        {
+          "arabic": "قَالَ",
+          "transliteration": "qoola",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "berkata, berfirman",
+          "branch": "Mengucapkan sesuatu.",
+          "example": {
+            "surah": 2,
+            "ayah": 30,
+            "arabic": "وَإِذْ قَالَ رَبُّكَ لِلْمَلَٰٓئِكَةِ إِنِّى جَاعِلٌۭ",
+            "translation": "Dan (ingatlah) ketika Tuhanmu berfirman kepada para malaikat, \"Aku hendak menjadikan"
+          }
+        },
+        {
+          "arabic": "قِيل",
+          "transliteration": "qiil",
+          "type": "ism",
+          "pattern": "فِعْل",
+          "meaning": "perkataan",
+          "branch": "Semakna dengan qaul.",
+          "example": {
+            "surah": 4,
+            "ayah": 122,
+            "arabic": "وَمَنْ أَصْدَقُ مِنَ ٱللَّهِ قِيلًۭا",
+            "translation": "Dan siapakah yang lebih benar perkataannya daripada Allah?"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ق و م",
+      "asl": "Sekelompok orang; juga berdiri tegak.",
+      "explanation": "Ibnu Faris menyebut dua asal yang sahih: sekelompok manusia, dan berdiri tegak atau tekad. Qaum pada asalnya untuk kaum laki-laki. Dari asal kedua lahir qiyaam (berdiri), iqaamah (menegakkan) dan istiqaamah (lurus). Ar-Raghib menjelaskan bahwa qiyaam ada beberapa macam: berdiri dengan badan, berdiri karena terpaksa atau dengan kehendak, dan menjaga dan mengurus sesuatu. Menegakkan shalat berarti melaksanakannya dengan sempurna.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "القاف والواو والميم أصلان صحيحان، يدل أحدهما على جماعة ناس، وربما استعير في غيرهم. والآخر على انتصاب أو عزم.",
+          "translation": "Qaf, waw dan mim memiliki dua asal yang sahih: yang satu menunjukkan sekelompok manusia, dan terkadang dipinjam untuk selain mereka; yang lain menunjukkan berdiri tegak atau tekad."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "يقال: قام يقوم قياما، فهو قائم، وجمعه: قيام، وأقامه غيره.",
+          "translation": "Dikatakan: qaama yaquumu qiyaaman, maka ia qaa'im, jamaknya qiyaam; dan orang lain aqaamahu (menegakkannya)."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "قِيَام",
+          "transliteration": "qiyaam",
+          "type": "ism",
+          "pattern": "فِعَال",
+          "meaning": "berdiri",
+          "branch": "Asal kedua: tegak dengan badan.",
+          "example": {
+            "surah": 3,
+            "ayah": 191,
+            "arabic": "ٱلَّذِينَ يَذْكُرُونَ ٱللَّهَ قِيَٰمًۭا وَقُعُودًۭا",
+            "translation": "(yaitu) orang-orang yang mengingat Allah sambil berdiri, duduk"
+          }
+        },
+        {
+          "arabic": "إِقَام",
+          "transliteration": "iqoom",
+          "type": "ism",
+          "pattern": "إِفْعَال",
+          "meaning": "mendirikan",
+          "branch": "Menegakkan sesuatu dengan sempurna.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ",
+            "translation": "mendirikan shalat dan menunaikan zakat"
+          }
+        },
+        {
+          "arabic": "قَوَّامُون",
+          "transliteration": "qowwaamuun",
+          "type": "ism",
+          "pattern": "فَعَّالُون",
+          "meaning": "pemimpin, pengurus",
+          "branch": "Yang terus-menerus berdiri mengurus orang lain.",
+          "example": {
+            "surah": 4,
+            "ayah": 34,
+            "arabic": "ٱلرِّجَالُ قَوَّٰمُونَ عَلَى ٱلنِّسَآءِ",
+            "translation": "Laki-laki adalah pemimpin bagi perempuan"
+          }
+        },
+        {
+          "arabic": "مُسْتَقِيم",
+          "transliteration": "mustaqiim",
+          "type": "ism",
+          "pattern": "مُسْتَفْعِل",
+          "meaning": "lurus",
+          "branch": "Tegak lurus tanpa bengkok.",
+          "example": {
+            "surah": 1,
+            "ayah": 6,
+            "arabic": "ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ",
+            "translation": "Tunjukilah kami jalan yang lurus"
+          }
+        },
+        {
+          "arabic": "قَوْم",
+          "transliteration": "qoum",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "kaum",
+          "branch": "Asal pertama: sekelompok manusia.",
+          "example": {
+            "surah": 6,
+            "ayah": 77,
+            "arabic": "لَأَكُونَنَّ مِنَ ٱلْقَوْمِ ٱلضَّآلِّينَ",
+            "translation": "pastilah aku termasuk kaum yang sesat"
+          }
+        }
+      ]
+    }
+  ]
+}

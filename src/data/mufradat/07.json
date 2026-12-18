@@ -1,0 +1,698 @@
+{
+  "entries": [
+    {
+      "root": "خ ب ث",
+      "asl": "Lawan dari yang baik (thayyib): sesuatu yang dibenci karena buruk dan rendah.",
+      "explanation": "Ibnu Faris mendefinisikan akar ini sebagai lawan dari thayyib. Ar-Raghib menjelaskan asal gambarannya: khabats adalah kerak besi, kotoran yang terpisah ketika besi dilebur di tungku. Dari benda kasatmata itu maknanya meluas ke yang maknawi: keyakinan yang batil, ucapan yang dusta, dan perbuatan yang buruk semuanya disebut khabits.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء والباء والثاء أصل واحد يدل على خلاف الطيب.",
+          "translation": "Kha, ba dan tsa adalah satu asal yang menunjukkan lawan dari yang baik."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الخبث والخبيث: ما يكره رداءة وخساسة، محسوسا كان أو معقولا",
+          "translation": "Al-khubts dan al-khabits adalah sesuatu yang dibenci karena buruk dan rendah, baik yang dapat diindra maupun yang hanya dapat dipahami akal."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "خَبِيث",
+          "transliteration": "khobiits",
+          "type": "ism",
+          "pattern": "فَعِيل",
+          "meaning": "buruk, keji",
+          "branch": "Sifat dari sesuatu yang buruk, baik benda maupun ucapan.",
+          "example": {
+            "surah": 14,
+            "ayah": 26,
+            "arabic": "وَمَثَلُ كَلِمَةٍ خَبِيثَةٍۢ كَشَجَرَةٍ خَبِيثَةٍ",
+            "translation": "Dan perumpamaan kalimat yang buruk seperti pohon yang buruk"
+          }
+        },
+        {
+          "arabic": "خَبَائِث",
+          "transliteration": "khobaa-its",
+          "type": "ism",
+          "pattern": "فَعَائِل",
+          "meaning": "hal-hal yang buruk (jamak khabitsah)",
+          "branch": "Segala yang buruk untuk dimakan atau dilakukan, lawan dari thayyibat.",
+          "example": {
+            "surah": 7,
+            "ayah": 157,
+            "arabic": "وَيُحِلُّ لَهُمُ ٱلطَّيِّبَٰتِ وَيُحَرِّمُ عَلَيْهِمُ ٱلْخَبَٰٓئِثَ",
+            "translation": "dan menghalalkan bagi mereka yang baik-baik dan mengharamkan bagi mereka yang buruk-buruk"
+          }
+        },
+        {
+          "arabic": "خَبُثَ",
+          "transliteration": "khobutsa",
+          "type": "fi'l",
+          "pattern": "فَعُلَ",
+          "meaning": "menjadi buruk",
+          "branch": "Keadaan sesuatu yang buruk sifatnya, seperti tanah yang tidak subur.",
+          "example": {
+            "surah": 7,
+            "ayah": 58,
+            "arabic": "وَٱلَّذِى خَبُثَ لَا يَخْرُجُ إِلَّا نَكِدًۭا",
+            "translation": "dan tanah yang buruk, tanamannya tumbuh merana"
+          }
+        },
+        {
+          "arabic": "خَبِيثَات",
+          "transliteration": "khobiitsaat",
+          "type": "ism",
+          "meaning": "perempuan-perempuan yang keji (jamak khabitsah)",
+          "branch": "Sifat buruk yang dipakai untuk akhlak manusia.",
+          "example": {
+            "surah": 24,
+            "ayah": 26,
+            "arabic": "ٱلْخَبِيثَٰتُ لِلْخَبِيثِينَ",
+            "translation": "Perempuan-perempuan yang keji untuk laki-laki yang keji"
+          }
+        }
+      ]
+    },
+    {
+      "root": "خ ر ج",
+      "asl": "Keluar menembus dari sesuatu.",
+      "explanation": "Ibnu Faris menyebut dua asal yang sebenarnya bisa disatukan: keluar menembus dari sesuatu, dan perbedaan dua warna. Ar-Raghib menjelaskan khuruj sebagai tampil keluar dari tempat atau keadaannya, baik tempatnya rumah, negeri, atau pakaian, dan baik keadaannya pada dirinya sendiri maupun pada sebab-sebab di luarnya. Kharaaj (upah, pajak) adalah sesuatu yang dikeluarkan dari harta.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء والراء والجيم أصلان، وقد يمكن الجمع بينهما، إلا أنا سلكنا الطريق الواضح. فالأول: النفاذ عن الشيء. والثاني: اختلاف لونين.",
+          "translation": "Kha, ra dan jim memiliki dua asal yang mungkin bisa disatukan, tetapi kami menempuh jalan yang jelas. Pertama: keluar menembus dari sesuatu. Kedua: perbedaan dua warna."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "خرج خروجا: برز من مقره أو حاله",
+          "translation": "Kharaja khuruujan: tampil keluar dari tempat atau keadaannya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "خَرَجَ",
+          "transliteration": "khoroja",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "keluar",
+          "branch": "Makna dasar: keluar dari suatu tempat.",
+          "example": {
+            "surah": 28,
+            "ayah": 21,
+            "arabic": "فَخَرَجَ مِنْهَا خَآئِفًۭا يَتَرَقَّبُ",
+            "translation": "Maka keluarlah dia dari kota itu dengan rasa takut, menunggu-nunggu"
+          }
+        },
+        {
+          "arabic": "أَخْرَجَ",
+          "transliteration": "akhroja",
+          "type": "fi'l",
+          "pattern": "أَفْعَلَ",
+          "meaning": "mengeluarkan",
+          "branch": "Membuat sesuatu keluar, seperti buah dari tanah.",
+          "example": {
+            "surah": 2,
+            "ayah": 22,
+            "arabic": "فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًۭا",
+            "translation": "lalu dengan (hujan) itu Dia menghasilkan buah-buahan sebagai rezeki untuk kalian"
+          }
+        },
+        {
+          "arabic": "تُخْرَجُونَ",
+          "transliteration": "tukhrojuuna",
+          "type": "fi'l",
+          "pattern": "تُفْعَلُونَ",
+          "meaning": "kalian akan dikeluarkan",
+          "branch": "Dikeluarkan dari kubur pada hari kebangkitan.",
+          "example": {
+            "surah": 43,
+            "ayah": 11,
+            "arabic": "كَذَٰلِكَ تُخْرَجُونَ",
+            "translation": "Seperti itulah kalian akan dikeluarkan (dari kubur)"
+          }
+        },
+        {
+          "arabic": "خُرُوج",
+          "transliteration": "khuruuj",
+          "type": "ism",
+          "pattern": "فُعُول",
+          "meaning": "keluar (dari kubur)",
+          "branch": "Masdar: hari manusia keluar dari kuburnya.",
+          "example": {
+            "surah": 50,
+            "ayah": 42,
+            "arabic": "ذَٰلِكَ يَوْمُ ٱلْخُرُوجِ",
+            "translation": "itulah hari keluar (dari kubur)"
+          }
+        },
+        {
+          "arabic": "خَرَاج",
+          "transliteration": "khorooj",
+          "type": "ism",
+          "pattern": "فَعَال",
+          "meaning": "upah, imbalan",
+          "branch": "Sesuatu yang dikeluarkan dari harta sebagai bayaran.",
+          "example": {
+            "surah": 23,
+            "ayah": 72,
+            "arabic": "أَمْ تَسْـَٔلُهُمْ خَرْجًۭا فَخَرَاجُ رَبِّكَ خَيْرٌۭ",
+            "translation": "Atau engkau meminta imbalan kepada mereka? Padahal imbalan dari Tuhanmu lebih baik"
+          }
+        }
+      ]
+    },
+    {
+      "root": "خ ط أ",
+      "asl": "Melampaui sesuatu dan menyimpang darinya.",
+      "explanation": "Ibnu Faris menggabungkan bentuk berhamzah (khatha'a) dan berhuruf 'illah (khathaa) dalam satu bab yang menunjukkan melampaui sesuatu dan pergi darinya. Khuthwah (langkah) adalah jarak yang dilampaui kaki. Ar-Raghib mendefinisikan khatha' sebagai menyimpang dari arah. Ia membaginya: menghendaki yang tidak baik lalu melakukannya (inilah dosa yang sempurna), menghendaki yang baik tetapi yang terjadi berbeda, dan seterusnya. Karena itu khathii'ah adalah kesalahan yang disengaja, sedangkan khatha' bisa tidak disengaja.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء والطاء والحرف المعتل والمهموز، يدل على تعدي الشيء، والذهاب عنه.",
+          "translation": "Kha, tha dan huruf 'illah atau hamzah menunjukkan melampaui sesuatu dan pergi darinya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الخطأ: العدول عن الجهة",
+          "translation": "Al-khatha' adalah menyimpang dari arah."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "خَطِيئَة",
+          "transliteration": "khothii-ah",
+          "type": "ism",
+          "pattern": "فَعِيلَة",
+          "meaning": "kesalahan, dosa",
+          "branch": "Penyimpangan yang disengaja dari jalan yang benar.",
+          "example": {
+            "surah": 26,
+            "ayah": 82,
+            "arabic": "أَن يَغْفِرَ لِى خَطِيٓـَٔتِى يَوْمَ ٱلدِّينِ",
+            "translation": "agar Dia mengampuni kesalahanku pada hari pembalasan"
+          }
+        },
+        {
+          "arabic": "خَطَأ",
+          "transliteration": "khotho'",
+          "type": "ism",
+          "pattern": "فَعَل",
+          "meaning": "tidak sengaja",
+          "branch": "Menyimpang dari arah yang dimaksud tanpa sengaja.",
+          "example": {
+            "surah": 4,
+            "ayah": 92,
+            "arabic": "أَن يَقْتُلَ مُؤْمِنًا إِلَّا خَطَـًۭٔا",
+            "translation": "membunuh seorang mukmin, kecuali karena tidak sengaja"
+          }
+        },
+        {
+          "arabic": "أَخْطَأْنَا",
+          "transliteration": "akhtho'naa",
+          "type": "fi'l",
+          "pattern": "أَفْعَلْنَا",
+          "meaning": "kami tersalah",
+          "branch": "Melakukan kekeliruan.",
+          "example": {
+            "surah": 2,
+            "ayah": 286,
+            "arabic": "إِن نَّسِينَآ أَوْ أَخْطَأْنَا",
+            "translation": "jika kami lupa atau kami tersalah"
+          }
+        },
+        {
+          "arabic": "خَاطِئِين",
+          "transliteration": "khoothi-iin",
+          "type": "ism",
+          "pattern": "فَاعِلِين",
+          "meaning": "orang-orang yang bersalah",
+          "branch": "Pelaku kesalahan yang disengaja.",
+          "example": {
+            "surah": 12,
+            "ayah": 97,
+            "arabic": "إِنَّا كُنَّا خَٰطِـِٔينَ",
+            "translation": "sungguh, kami adalah orang-orang yang bersalah"
+          }
+        },
+        {
+          "arabic": "خُطُوَات",
+          "transliteration": "khuthuwaat",
+          "type": "ism",
+          "pattern": "فُعُلَات",
+          "meaning": "langkah-langkah",
+          "branch": "Bentuk berhuruf 'illah: jarak yang dilampaui kaki, langkah demi langkah menjauh.",
+          "example": {
+            "surah": 2,
+            "ayah": 168,
+            "arabic": "وَلَا تَتَّبِعُوا۟ خُطُوَٰتِ ٱلشَّيْطَٰنِ",
+            "translation": "dan janganlah kalian mengikuti langkah-langkah setan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "خ ل ط",
+      "asl": "Mencampur sesuatu dengan yang lain.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang berlawanan dengan akar sebelumnya (kh-l-sh, murni): khalatha berarti mencampur sesuatu dengan yang lain. Ar-Raghib menjelaskan khalth sebagai menyatukan bagian-bagian dua hal atau lebih, cair maupun padat, dan menyebutnya lebih umum dari mazj (mencampur cairan). Dari sini khulathaa' adalah orang-orang yang hartanya atau urusannya bercampur.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء واللام والطاء أصل واحد مخالف للباب الذي قبله، بل هو مضاد له. تقول: خلطت الشيء بغيره فاختلط.",
+          "translation": "Kha, lam dan tha adalah satu asal yang berbeda dari bab sebelumnya, bahkan berlawanan dengannya. Engkau berkata: aku mencampur sesuatu dengan yang lain, lalu ia bercampur."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الخلط: هو الجمع بين أجزاء الشيئين فصاعدا",
+          "translation": "Al-khalth adalah menyatukan bagian-bagian dua hal atau lebih."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "اخْتَلَطَ",
+          "transliteration": "ikhtalatho",
+          "type": "fi'l",
+          "pattern": "اِفْتَعَلَ",
+          "meaning": "bercampur",
+          "branch": "Air hujan bercampur dengan tanah sehingga tumbuhan menjadi subur dan rapat.",
+          "example": {
+            "surah": 18,
+            "ayah": 45,
+            "arabic": "فَٱخْتَلَطَ بِهِۦ نَبَاتُ ٱلْأَرْضِ",
+            "translation": "lalu karena air itu tumbuh-tumbuhan di bumi menjadi subur (bercampur)"
+          }
+        },
+        {
+          "arabic": "خَلَطُوا",
+          "transliteration": "kholathuu",
+          "type": "fi'l",
+          "pattern": "فَعَلُوا",
+          "meaning": "mereka mencampur",
+          "branch": "Mencampur amal baik dengan amal buruk.",
+          "example": {
+            "surah": 9,
+            "ayah": 102,
+            "arabic": "خَلَطُوا۟ عَمَلًۭا صَٰلِحًۭا وَءَاخَرَ سَيِّئًا",
+            "translation": "mereka mencampuradukkan amal yang baik dengan amal yang buruk"
+          }
+        },
+        {
+          "arabic": "تُخَالِطُوهُمْ",
+          "transliteration": "tukhoolithuuhum",
+          "type": "fi'l",
+          "pattern": "تُفَاعِلُوا",
+          "meaning": "kalian bergaul (mencampurkan urusan) dengan mereka",
+          "branch": "Mencampurkan harta dan urusan dengan anak yatim.",
+          "example": {
+            "surah": 2,
+            "ayah": 220,
+            "arabic": "وَإِن تُخَالِطُوهُمْ فَإِخْوَٰنُكُمْ",
+            "translation": "dan jika kalian mempergauli mereka, maka mereka adalah saudara-saudara kalian"
+          }
+        },
+        {
+          "arabic": "خُلَطَاء",
+          "transliteration": "khulathoo'",
+          "type": "ism",
+          "pattern": "فُعَلَاء",
+          "meaning": "orang-orang yang berserikat",
+          "branch": "Orang-orang yang hartanya bercampur.",
+          "example": {
+            "surah": 38,
+            "ayah": 24,
+            "arabic": "وَإِنَّ كَثِيرًۭا مِّنَ ٱلْخُلَطَآءِ لَيَبْغِى بَعْضُهُمْ عَلَىٰ بَعْضٍ",
+            "translation": "Dan sesungguhnya kebanyakan orang yang berserikat itu sebagian mereka berbuat zalim kepada yang lain"
+          }
+        }
+      ]
+    },
+    {
+      "root": "خ ل ف",
+      "asl": "Datangnya sesuatu sesudah sesuatu yang lain dan menempati kedudukannya.",
+      "explanation": "Ibnu Faris menyebut tiga asal: sesuatu datang sesudah yang lain dan menggantikan tempatnya, belakang sebagai lawan depan, dan berubah. Khaliifah adalah yang datang menggantikan. Ikhtilaaf al-lail wan-nahaar adalah malam dan siang yang datang silih berganti. Ikhtalafa juga berarti berselisih, karena masing-masing mengambil jalan yang berbeda, dan akhlafa al-wa'd adalah menyalahi janji. Ar-Raghib memulai entri dengan makna belakang, lawan dari depan.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء واللام والفاء أصول ثلاثة: أحدها أن يجيء شيء بعد شيء يقوم مقامه، والثاني خلاف قدام، والثالث التغير.",
+          "translation": "Kha, lam dan fa memiliki tiga asal: pertama, datangnya sesuatu sesudah sesuatu dan menempati kedudukannya; kedua, lawan dari depan; ketiga, berubah."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "خلف: ضد القدام",
+          "translation": "Khalf adalah lawan dari depan."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "خَلِيفَة",
+          "transliteration": "kholiifah",
+          "type": "ism",
+          "pattern": "فَعِيلَة",
+          "meaning": "khalifah, pengganti",
+          "branch": "Yang datang sesudah dan menempati kedudukan yang lain.",
+          "example": {
+            "surah": 2,
+            "ayah": 30,
+            "arabic": "إِنِّى جَاعِلٌۭ فِى ٱلْأَرْضِ خَلِيفَةًۭ",
+            "translation": "Aku hendak menjadikan khalifah di bumi"
+          }
+        },
+        {
+          "arabic": "اخْتِلَاف",
+          "transliteration": "ikhtilaaf",
+          "type": "ism",
+          "pattern": "اِفْتِعَال",
+          "meaning": "pergantian, perbedaan",
+          "branch": "Malam dan siang saling datang menggantikan.",
+          "example": {
+            "surah": 3,
+            "ayah": 190,
+            "arabic": "وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ",
+            "translation": "dan pergantian malam dan siang"
+          }
+        },
+        {
+          "arabic": "خَلْف",
+          "transliteration": "kholf",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "belakang",
+          "branch": "Asal kedua: lawan dari depan.",
+          "example": {
+            "surah": 2,
+            "ayah": 255,
+            "arabic": "مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ",
+            "translation": "apa yang di hadapan mereka dan apa yang di belakang mereka"
+          }
+        },
+        {
+          "arabic": "خَلَفَ ... خَلْفٌ",
+          "transliteration": "kholafa ... kholf",
+          "type": "fi'l",
+          "meaning": "datang sesudah mereka generasi pengganti",
+          "branch": "Generasi yang datang belakangan menggantikan yang terdahulu.",
+          "example": {
+            "surah": 19,
+            "ayah": 59,
+            "arabic": "فَخَلَفَ مِنۢ بَعْدِهِمْ خَلْفٌ أَضَاعُوا۟",
+            "translation": "Kemudian datanglah sesudah mereka pengganti yang menyia-nyiakan (shalat)"
+          }
+        },
+        {
+          "arabic": "اخْتَلَفُوا",
+          "transliteration": "ikhtalafuu",
+          "type": "fi'l",
+          "pattern": "اِفْتَعَلُوا",
+          "meaning": "mereka berselisih",
+          "branch": "Masing-masing mengambil jalan yang berbeda.",
+          "example": {
+            "surah": 3,
+            "ayah": 105,
+            "arabic": "وَلَا تَكُونُوا۟ كَٱلَّذِينَ تَفَرَّقُوا۟ وَٱخْتَلَفُوا۟",
+            "translation": "Dan janganlah kalian menjadi seperti orang-orang yang bercerai-berai dan berselisih"
+          }
+        },
+        {
+          "arabic": "يُخْلِفُ",
+          "transliteration": "yukhlifu",
+          "type": "fi'l",
+          "pattern": "يُفْعِلُ",
+          "meaning": "menyalahi (janji)",
+          "branch": "Melakukan sesuatu yang berbeda dari yang dijanjikan.",
+          "example": {
+            "surah": 3,
+            "ayah": 9,
+            "arabic": "إِنَّ ٱللَّهَ لَا يُخْلِفُ ٱلْمِيعَادَ",
+            "translation": "Sesungguhnya Allah tidak menyalahi janji"
+          }
+        }
+      ]
+    },
+    {
+      "root": "خ ل ق",
+      "asl": "Menakar dan menentukan ukuran sesuatu.",
+      "explanation": "Ibnu Faris menyebut dua asal: menakar sesuatu, dan licinnya sesuatu. Dari asal pertama, khalaqa al-adiim berarti menakar kulit sebelum dipotong menjadi wadah air. Ar-Raghib menjelaskan bahwa asal khalq adalah penakaran yang lurus, lalu dipakai untuk menciptakan sesuatu tanpa bahan dan tanpa contoh sebelumnya. Khuluq (akhlak) juga dari sini, karena tabiat seseorang seakan telah ditakar baginya. Ikhtilaq, mengada-adakan dusta, adalah \"menciptakan\" berita yang tidak ada.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء واللام والقاف أصلان: أحدهما تقدير الشيء، والآخر ملاسة الشيء.",
+          "translation": "Kha, lam dan qaf memiliki dua asal: pertama, menakar sesuatu; kedua, licinnya sesuatu."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الخلق أصله: التقدير المستقيم، ويستعمل في إبداع الشيء من غير أصل ولا احتذاء",
+          "translation": "Al-khalq asalnya adalah penakaran yang lurus, dan dipakai untuk menciptakan sesuatu tanpa bahan asal dan tanpa meniru contoh."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "خَلَقَ",
+          "transliteration": "kholaqo",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "menciptakan",
+          "branch": "Mengadakan sesuatu dengan ukuran yang tepat.",
+          "example": {
+            "surah": 26,
+            "ayah": 78,
+            "arabic": "ٱلَّذِى خَلَقَنِى فَهُوَ يَهْدِينِ",
+            "translation": "(Yaitu) Yang telah menciptakan aku, maka Dialah yang memberi petunjuk kepadaku"
+          }
+        },
+        {
+          "arabic": "خَلْق",
+          "transliteration": "kholq",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "penciptaan",
+          "branch": "Masdar: perbuatan menciptakan.",
+          "example": {
+            "surah": 3,
+            "ayah": 190,
+            "arabic": "فِى خَلْقِ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+            "translation": "dalam penciptaan langit dan bumi"
+          }
+        },
+        {
+          "arabic": "خَالِق",
+          "transliteration": "khooliq",
+          "type": "ism",
+          "pattern": "فَاعِل",
+          "meaning": "Yang Menciptakan",
+          "branch": "Yang menakar dan mengadakan segala sesuatu.",
+          "example": {
+            "surah": 59,
+            "ayah": 24,
+            "arabic": "هُوَ ٱللَّهُ ٱلْخَٰلِقُ ٱلْبَارِئُ ٱلْمُصَوِّرُ",
+            "translation": "Dialah Allah Yang Menciptakan, Yang Mengadakan, Yang Membentuk rupa"
+          }
+        },
+        {
+          "arabic": "خُلُق",
+          "transliteration": "khuluq",
+          "type": "ism",
+          "pattern": "فُعُل",
+          "meaning": "akhlak, budi pekerti",
+          "branch": "Tabiat yang seakan telah ditakar bagi seseorang.",
+          "example": {
+            "surah": 68,
+            "ayah": 4,
+            "arabic": "وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍۢ",
+            "translation": "Dan sesungguhnya engkau benar-benar berbudi pekerti yang agung"
+          }
+        },
+        {
+          "arabic": "اخْتِلَاق",
+          "transliteration": "ikhtilaaq",
+          "type": "ism",
+          "pattern": "اِفْتِعَال",
+          "meaning": "kebohongan yang diada-adakan",
+          "branch": "\"Menciptakan\" berita yang sebenarnya tidak ada.",
+          "example": {
+            "surah": 38,
+            "ayah": 7,
+            "arabic": "إِنْ هَٰذَآ إِلَّا ٱخْتِلَٰقٌ",
+            "translation": "ini tidak lain hanyalah kebohongan yang diada-adakan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "خ و ف",
+      "asl": "Takut dan gentar.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang menunjukkan rasa takut dan gentar. Ar-Raghib mendefinisikan khauf sebagai menduga akan datangnya sesuatu yang tidak disukai berdasarkan tanda yang diduga atau diketahui, sebagaimana raja' dan thama' adalah menduga datangnya sesuatu yang disukai. Lawan dari khauf adalah amn (rasa aman). Khauf kepada Allah bukan sekadar gentar, tetapi menahan diri dari dosa dan bersegera kepada ketaatan.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء والواو والفاء أصل واحد يدل على الذعر والفزع.",
+          "translation": "Kha, waw dan fa adalah satu asal yang menunjukkan rasa kaget dan takut."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الخوف: توقع مكروه عن أمارة مظنونة، أو معلومة",
+          "translation": "Al-khauf adalah menduga datangnya sesuatu yang tidak disukai berdasarkan tanda yang diduga atau diketahui."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "خَافَ",
+          "transliteration": "khoofa",
+          "type": "fi'l",
+          "pattern": "فَعِلَ",
+          "meaning": "takut",
+          "branch": "Makna dasar: menduga datangnya yang ditakuti.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "يَخَافُونَ يَوْمًۭا",
+            "translation": "mereka takut kepada suatu hari"
+          }
+        },
+        {
+          "arabic": "خَوْف",
+          "transliteration": "khouf",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "rasa takut",
+          "branch": "Masdar: keadaan takut, lawan dari rasa aman.",
+          "example": {
+            "surah": 2,
+            "ayah": 38,
+            "arabic": "فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+            "translation": "maka tidak ada rasa takut pada mereka dan mereka tidak bersedih hati"
+          }
+        },
+        {
+          "arabic": "خِيفَة",
+          "transliteration": "khiifah",
+          "type": "ism",
+          "pattern": "فِعْلَة",
+          "meaning": "rasa takut",
+          "branch": "Keadaan takut yang meliputi diri.",
+          "example": {
+            "surah": 7,
+            "ayah": 205,
+            "arabic": "تَضَرُّعًۭا وَخِيفَةًۭ",
+            "translation": "dengan rendah hati dan rasa takut"
+          }
+        },
+        {
+          "arabic": "يُخَوِّفُ",
+          "transliteration": "yukhowwifu",
+          "type": "fi'l",
+          "pattern": "يُفَعِّلُ",
+          "meaning": "menakut-nakuti",
+          "branch": "Membuat orang lain merasa takut.",
+          "example": {
+            "surah": 3,
+            "ayah": 175,
+            "arabic": "إِنَّمَا ذَٰلِكُمُ ٱلشَّيْطَٰنُ يُخَوِّفُ أَوْلِيَآءَهُۥ",
+            "translation": "Sesungguhnya itu hanyalah setan yang menakut-nakuti (kalian) dengan kawan-kawannya"
+          }
+        },
+        {
+          "arabic": "خَائِف",
+          "transliteration": "khoo-if",
+          "type": "ism",
+          "pattern": "فَاعِل",
+          "meaning": "dalam keadaan takut",
+          "branch": "Orang yang sedang takut.",
+          "example": {
+            "surah": 28,
+            "ayah": 21,
+            "arabic": "فَخَرَجَ مِنْهَا خَآئِفًۭا يَتَرَقَّبُ",
+            "translation": "Maka keluarlah dia dari kota itu dengan rasa takut, menunggu-nunggu"
+          }
+        }
+      ]
+    },
+    {
+      "root": "خ ي ر",
+      "asl": "Condong dan cenderung kepada sesuatu.",
+      "explanation": "Ibnu Faris menyebut asal akar ini adalah condong dan cenderung, lalu dibawa ke makna lain. Khair (kebaikan) adalah lawan dari syarr, karena setiap orang condong kepadanya. Ikhtiyar dan istikharah berarti mencari yang paling baik dari dua pilihan. Ar-Raghib mendefinisikan khair sebagai sesuatu yang diinginkan semua orang, seperti akal, keadilan, keutamaan dan segala yang bermanfaat. Harta pun disebut khair karena orang condong kepadanya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الخاء والياء والراء أصله العطف والميل، ثم يحمل عليه. فالخير: خلاف الشر ; لأن كل أحد يميل إليه",
+          "translation": "Kha, ya dan ra asalnya adalah condong dan cenderung, lalu makna lain dibawa kepadanya. Al-khair adalah lawan dari keburukan, karena setiap orang condong kepadanya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الخير: ما يرغب فيه الكل، كالعقل مثلا، والعدل، والفضل، والشيء النافع",
+          "translation": "Al-khair adalah sesuatu yang diinginkan semua orang, seperti akal, keadilan, keutamaan dan sesuatu yang bermanfaat."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "خَيْر",
+          "transliteration": "khoir",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "baik, lebih baik",
+          "branch": "Sesuatu yang membuat semua orang condong kepadanya.",
+          "example": {
+            "surah": 18,
+            "ayah": 46,
+            "arabic": "وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًۭا",
+            "translation": "dan amal kebajikan yang kekal lebih baik pahalanya di sisi Tuhanmu"
+          }
+        },
+        {
+          "arabic": "خَيْرًا",
+          "transliteration": "khoiron",
+          "type": "ism",
+          "meaning": "harta",
+          "branch": "Harta disebut khair karena orang condong kepadanya.",
+          "example": {
+            "surah": 2,
+            "ayah": 180,
+            "arabic": "إِن تَرَكَ خَيْرًا ٱلْوَصِيَّةُ",
+            "translation": "jika ia meninggalkan harta, (diwajibkan) berwasiat"
+          }
+        },
+        {
+          "arabic": "خَيْرَات",
+          "transliteration": "khoiroot",
+          "type": "ism",
+          "meaning": "kebaikan-kebaikan",
+          "branch": "Bentuk jamak: berbagai amal baik.",
+          "example": {
+            "surah": 2,
+            "ayah": 148,
+            "arabic": "فَٱسْتَبِقُوا۟ ٱلْخَيْرَٰتِ",
+            "translation": "maka berlomba-lombalah dalam kebaikan"
+          }
+        },
+        {
+          "arabic": "اخْتَارَ",
+          "transliteration": "ikhtaaro",
+          "type": "fi'l",
+          "pattern": "اِفْتَعَلَ",
+          "meaning": "memilih",
+          "branch": "Mencari yang paling baik dari beberapa pilihan.",
+          "example": {
+            "surah": 7,
+            "ayah": 155,
+            "arabic": "وَٱخْتَارَ مُوسَىٰ قَوْمَهُۥ سَبْعِينَ رَجُلًۭا",
+            "translation": "Dan Musa memilih tujuh puluh orang dari kaumnya"
+          }
+        },
+        {
+          "arabic": "خِيَرَة",
+          "transliteration": "khiyaroh",
+          "type": "ism",
+          "pattern": "فِعَلَة",
+          "meaning": "pilihan",
+          "branch": "Hak untuk memilih yang terbaik.",
+          "example": {
+            "surah": 33,
+            "ayah": 36,
+            "arabic": "أَن يَكُونَ لَهُمُ ٱلْخِيَرَةُ مِنْ أَمْرِهِمْ",
+            "translation": "ada pilihan (yang lain) bagi mereka tentang urusan mereka"
+          }
+        }
+      ]
+    }
+  ]
+}

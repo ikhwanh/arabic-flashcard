@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import { setLastOpened } from './lib/last-opened'
 
-export type NavTab = 'breakdown' | 'reading' | 'dzikir' | 'prayer' | 'calendar'
+export type NavTab = 'breakdown' | 'mufradat' | 'reading' | 'dzikir' | 'prayer' | 'calendar'
 
 declare module 'vue-router' {
   interface RouteMeta {
@@ -17,6 +17,20 @@ if (/^#[a-z]/.test(window.location.hash)) {
   history.replaceState(null, '', import.meta.env.BASE_URL + window.location.hash.slice(1))
 }
 
+// Pages load their data after mounting, so a saved offset is restored only
+// once the page has grown tall enough to scroll there (or after a second).
+function whenScrollable(top: number): Promise<void> {
+  const start = performance.now()
+  return new Promise(resolve => {
+    const check = () => {
+      const room = document.documentElement.scrollHeight - window.innerHeight
+      if (room >= top || performance.now() - start > 1000) resolve()
+      else requestAnimationFrame(check)
+    }
+    check()
+  })
+}
+
 export const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   scrollBehavior(to, from, savedPosition) {
@@ -26,7 +40,8 @@ export const router = createRouter({
       ? document.getElementById(`qs-card-${String(from.params.id)}`)
       : null
     if (card) return { el: card, top: Math.max(0, (window.innerHeight - card.offsetHeight) / 2) }
-    return savedPosition ?? { top: 0 }
+    if (savedPosition) return whenScrollable(savedPosition.top).then(() => savedPosition)
+    return { top: 0 }
   },
   routes: [
     { path: '/', redirect: '/qs' },
@@ -41,6 +56,8 @@ export const router = createRouter({
         ayah: route.params.ayah ? Number(route.params.ayah) : undefined,
       }),
     },
+    { path: '/mufradat', component: () => import('./pages/MufradatIndex.vue'), meta: { tab: 'mufradat', header: true } },
+    { path: '/mufradat/:root', component: () => import('./pages/MufradatPage.vue'), props: true },
     { path: '/read', component: () => import('./pages/ReadingTab.vue'), meta: { tab: 'reading', header: true } },
     { path: '/read/:id', component: () => import('./pages/ReadingPage.vue'), props: true },
     { path: '/dzikir', component: () => import('./pages/DzikirIndex.vue'), meta: { tab: 'dzikir', header: true } },

@@ -6,6 +6,7 @@ import ReloadPrompt from './components/ReloadPrompt.vue'
 
 const TABS: { tab: NavTab; label: string; path: string }[] = [
   { tab: 'breakdown', label: 'Bedah Surah', path: '/qs' },
+  { tab: 'mufradat', label: 'Mufradat', path: '/mufradat' },
   { tab: 'reading', label: 'Yasin', path: '/read' },
   { tab: 'dzikir', label: 'Dzikir', path: '/dzikir' },
   { tab: 'prayer', label: 'Jadwal Shalat', path: '/prayer-times' },

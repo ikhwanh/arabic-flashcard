@@ -1,0 +1,427 @@
+{
+  "entries": [
+    {
+      "root": "ج ب ل",
+      "asl": "Berkumpulnya sesuatu dalam ketinggian.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang berlaku luas dan bisa dikiaskan: berkumpulnya sesuatu dalam ketinggian. Gunung adalah contoh yang paling jelas. Dari makna berkumpul ini, jibill berarti kumpulan manusia yang sangat banyak. Jibillah (tabiat) dipahami sebagai sesuatu yang tertanam kokoh pada diri manusia seperti gunung.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الجيم والباء واللام أصل يطرد ويقاس، وهو تجمع الشيء في ارتفاع. فالجبل معروف، والجبل: الجماعة العظيمة الكثيرة.",
+          "translation": "Jim, ba dan lam adalah asal yang berlaku luas dan dapat dikiaskan, yaitu berkumpulnya sesuatu dalam ketinggian. Jabal (gunung) sudah dikenal, dan jibill adalah kumpulan besar yang banyak."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الجبل جمعه: أجبال وجبال",
+          "translation": "Al-jabal jamaknya ajbaal dan jibaal."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "جِبَال",
+          "transliteration": "jibaal",
+          "type": "ism",
+          "pattern": "فِعَال",
+          "meaning": "gunung-gunung",
+          "branch": "Makna dasar: tanah yang berkumpul dan menjulang.",
+          "example": {
+            "surah": 33,
+            "ayah": 72,
+            "arabic": "ٱلْأَمَانَةَ عَلَى ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ وَٱلْجِبَالِ",
+            "translation": "amanah kepada langit, bumi dan gunung-gunung"
+          }
+        },
+        {
+          "arabic": "جِبِلّ",
+          "transliteration": "jibill",
+          "type": "ism",
+          "pattern": "فِعِلّ",
+          "meaning": "kumpulan manusia yang banyak",
+          "branch": "Makna berkumpul: orang banyak yang bergerombol seperti gunung.",
+          "example": {
+            "surah": 36,
+            "ayah": 62,
+            "arabic": "وَلَقَدْ أَضَلَّ مِنكُمْ جِبِلًّۭا كَثِيرًا",
+            "translation": "Dan sungguh, ia (setan) telah menyesatkan sebagian besar di antara kalian"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ج ث ث",
+      "asl": "Terkumpulnya sesuatu menjadi satu sosok yang menonjol.",
+      "explanation": "Ibnu Faris menyebut akar ini menunjukkan berkumpulnya sesuatu: juttsah adalah tubuh manusia ketika duduk atau berbaring, dan jats adalah gundukan tanah yang meninggi. Ar-Raghib menjelaskan bahwa juttsah sesuatu adalah sosoknya yang menonjol. Ijtatstsa berarti mencabut sosok itu seluruhnya, sehingga pohon yang \"ujtutstsat\" adalah pohon yang tercabut dengan akarnya dan tidak tersisa apa pun.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الجيم والثاء يدل على تجمع الشيء. وهو قياس صحيح.",
+          "translation": "Jim dan tsa menunjukkan terkumpulnya sesuatu, dan itu kias yang sahih."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "اجتثت من فوق الأرض [إبراهيم/ 26] ، أي: اقتلعت جثتها",
+          "translation": "\"Dicabut dari permukaan bumi\" (Ibrahim: 26), yaitu sosoknya dicabut seluruhnya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "اجْتُثَّ",
+          "transliteration": "ujtutstsa",
+          "type": "fi'l",
+          "pattern": "اُفْتُعِلَ",
+          "meaning": "dicabut sampai ke akarnya",
+          "branch": "Seluruh sosok pohon diangkat dari tanah sehingga tidak tersisa.",
+          "example": {
+            "surah": 14,
+            "ayah": 26,
+            "arabic": "ٱجْتُثَّتْ مِن فَوْقِ ٱلْأَرْضِ",
+            "translation": "yang telah dicabut dari permukaan bumi"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ج ز ي",
+      "asl": "Sesuatu menempati kedudukan sesuatu yang lain dan mengimbanginya.",
+      "explanation": "Ibnu Faris menjelaskan akar ini sebagai berdirinya sesuatu di tempat yang lain dan menjadi imbangannya. Jazaa' (balasan) mengimbangi amal: baik dibalas baik, buruk dibalas buruk. Ar-Raghib menjelaskan bahwa jazaa' juga berarti mencukupi, sehingga \"seseorang tidak dapat menjazi orang lain\" berarti tidak dapat menggantikan atau mencukupinya. Jizyah adalah pembayaran yang menggantikan kewajiban lain.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الجيم والزاء والياء: قيام الشيء مقام غيره ومكافأته إياه.",
+          "translation": "Jim, zai dan ya: berdirinya sesuatu di tempat yang lain dan mengimbanginya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الجزاء: الغناء والكفاية",
+          "translation": "Al-jazaa' adalah mencukupi dan memadai."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "جَزَىٰ",
+          "transliteration": "jazaa",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "membalas",
+          "branch": "Memberi sesuatu yang sepadan dengan amal.",
+          "example": {
+            "surah": 24,
+            "ayah": 38,
+            "arabic": "لِيَجْزِيَهُمُ ٱللَّهُ أَحْسَنَ مَا عَمِلُوا۟",
+            "translation": "agar Allah memberi balasan kepada mereka yang lebih baik dari apa yang telah mereka kerjakan"
+          }
+        },
+        {
+          "arabic": "جَزَاء",
+          "transliteration": "jazaa'",
+          "type": "ism",
+          "pattern": "فَعَال",
+          "meaning": "balasan",
+          "branch": "Imbangan bagi amal.",
+          "example": {
+            "surah": 55,
+            "ayah": 60,
+            "arabic": "هَلْ جَزَآءُ ٱلْإِحْسَٰنِ إِلَّا ٱلْإِحْسَٰنُ",
+            "translation": "Tidak ada balasan untuk kebaikan selain kebaikan pula"
+          }
+        },
+        {
+          "arabic": "لَا تَجْزِي",
+          "transliteration": "laa tajzii",
+          "type": "fi'l",
+          "meaning": "tidak dapat menggantikan",
+          "branch": "Makna mencukupi: tidak ada jiwa yang bisa menempati posisi jiwa lain.",
+          "example": {
+            "surah": 2,
+            "ayah": 48,
+            "arabic": "وَٱتَّقُوا۟ يَوْمًۭا لَّا تَجْزِى نَفْسٌ عَن نَّفْسٍۢ شَيْـًۭٔا",
+            "translation": "Dan takutlah kalian pada hari ketika seseorang tidak dapat menggantikan orang lain sedikit pun"
+          }
+        },
+        {
+          "arabic": "جِزْيَة",
+          "transliteration": "jizyah",
+          "type": "ism",
+          "pattern": "فِعْلَة",
+          "meaning": "jizyah",
+          "branch": "Pembayaran yang menempati kedudukan kewajiban lain.",
+          "example": {
+            "surah": 9,
+            "ayah": 29,
+            "arabic": "حَتَّىٰ يُعْطُوا۟ ٱلْجِزْيَةَ عَن يَدٍۢ",
+            "translation": "sampai mereka membayar jizyah dengan patuh"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ج ع ل",
+      "asl": "Berbuat dan menjadikan, dalam arti yang paling umum.",
+      "explanation": "Ibnu Faris menyebut kata-kata dari akar ini tidak dapat dikiaskan satu sama lain. Ar-Raghib menjelaskan bahwa ja'ala adalah kata yang paling umum untuk segala perbuatan, lebih umum dari fa'ala dan shana'a. Ia menyebut lima pemakaian: memulai, mengadakan, menjadikan sesuatu dari sesuatu, mengubah sesuatu dari satu keadaan ke keadaan lain, dan menetapkan hukum atas sesuatu.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الجيم والعين واللام كلمات غير منقاسة، لا يشبه بعضها بعضا.",
+          "translation": "Jim, 'ain dan lam adalah kata-kata yang tidak dapat dikiaskan, tidak serupa satu sama lain."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "جعل: لفظ عام في الأفعال كلها، وهو أعم من فعل وصنع وسائر أخواتها، ويتصرف على خمسة أوجه",
+          "translation": "Ja'ala adalah kata umum untuk semua perbuatan, lebih umum dari fa'ala, shana'a dan saudara-saudaranya, dan dipakai dalam lima cara."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "جَعَلَ",
+          "transliteration": "ja'ala",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "mengadakan",
+          "branch": "Pemakaian kedua: mengadakan sesuatu.",
+          "example": {
+            "surah": 6,
+            "ayah": 1,
+            "arabic": "خَلَقَ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضَ وَجَعَلَ ٱلظُّلُمَٰتِ وَٱلنُّورَ",
+            "translation": "yang menciptakan langit dan bumi dan mengadakan gelap dan terang"
+          }
+        },
+        {
+          "arabic": "جَعَلَ لَكُمْ",
+          "transliteration": "ja'ala lakum",
+          "type": "fi'l",
+          "meaning": "menjadikan untuk kalian",
+          "branch": "Pemakaian ketiga: menjadikan sesuatu dari sesuatu yang lain.",
+          "example": {
+            "surah": 43,
+            "ayah": 12,
+            "arabic": "وَجَعَلَ لَكُم مِّنَ ٱلْفُلْكِ وَٱلْأَنْعَٰمِ",
+            "translation": "dan menjadikan untuk kalian kapal dan hewan ternak"
+          }
+        },
+        {
+          "arabic": "جَعَلَ ... فِرَاشًا",
+          "transliteration": "ja'ala ... firoosyan",
+          "type": "fi'l",
+          "meaning": "menjadikan sebagai hamparan",
+          "branch": "Pemakaian keempat: mengubah sesuatu menjadi keadaan tertentu.",
+          "example": {
+            "surah": 2,
+            "ayah": 22,
+            "arabic": "ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ فِرَٰشًۭا",
+            "translation": "Dialah yang menjadikan bumi sebagai hamparan bagi kalian"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ج ن ب",
+      "asl": "Sisi sesuatu; juga jauh.",
+      "explanation": "Ibnu Faris menyebut dua asal yang berdekatan: sisi, dan jauh. Ar-Raghib menyebut asal janb adalah anggota tubuh, yaitu lambung, lalu dipakai untuk sisi dari segala sesuatu. Ijtanaba berarti menjadikan sesuatu di sisi lain, yaitu menjauhinya. Al-jaar al-junub adalah tetangga yang jauh, dan junub adalah orang yang dijauhkan dari shalat sampai ia bersuci.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الجيم والنون والباء أصلان متقاربان أحدهما: الناحية، والآخر البعد.",
+          "translation": "Jim, nun dan ba adalah dua asal yang berdekatan: pertama, sisi; kedua, jauh."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "أصل الجنب: الجارحة، وجمعه: جنوب",
+          "translation": "Asal makna al-janb adalah anggota tubuh (lambung), jamaknya junuub."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "جُنُوب",
+          "transliteration": "junuub",
+          "type": "ism",
+          "pattern": "فُعُول",
+          "meaning": "lambung-lambung",
+          "branch": "Makna dasar: sisi tubuh.",
+          "example": {
+            "surah": 3,
+            "ayah": 191,
+            "arabic": "قِيَٰمًۭا وَقُعُودًۭا وَعَلَىٰ جُنُوبِهِمْ",
+            "translation": "sambil berdiri, duduk atau berbaring di atas lambung mereka"
+          }
+        },
+        {
+          "arabic": "اجْتَنِبُوا",
+          "transliteration": "ijtanibuu",
+          "type": "fi'l",
+          "pattern": "اِفْتَعِلُوا",
+          "meaning": "jauhilah",
+          "branch": "Menjadikan sesuatu di sisi lain dan tidak mendekatinya.",
+          "example": {
+            "surah": 5,
+            "ayah": 90,
+            "arabic": "فَٱجْتَنِبُوهُ لَعَلَّكُمْ تُفْلِحُونَ",
+            "translation": "maka jauhilah ia agar kalian beruntung"
+          }
+        },
+        {
+          "arabic": "اجْنُبْنِي",
+          "transliteration": "ujnubnii",
+          "type": "fi'l",
+          "meaning": "jauhkanlah aku",
+          "branch": "Memohon agar dijauhkan.",
+          "example": {
+            "surah": 14,
+            "ayah": 35,
+            "arabic": "وَٱجْنُبْنِى وَبَنِىَّ أَن نَّعْبُدَ ٱلْأَصْنَامَ",
+            "translation": "dan jauhkanlah aku dan anak cucuku dari menyembah berhala"
+          }
+        },
+        {
+          "arabic": "جُنُب",
+          "transliteration": "junub",
+          "type": "ism",
+          "pattern": "فُعُل",
+          "meaning": "yang jauh",
+          "branch": "Asal kedua: tetangga yang jauh.",
+          "example": {
+            "surah": 4,
+            "ayah": 36,
+            "arabic": "وَٱلْجَارِ ٱلْجُنُبِ وَٱلصَّاحِبِ بِٱلْجَنۢبِ",
+            "translation": "tetangga yang jauh dan teman sejawat"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ج ن ن",
+      "asl": "Tertutup dan tersembunyi.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal, yaitu menutup dan tertutup. Surga disebut jannah karena pahalanya masih tertutup dari kita sekarang, dan kebun disebut jannah karena pepohonannya menutupi tanah. Ar-Raghib menjelaskan asal jinn adalah menutupi sesuatu dari indra: malam \"janna\" berarti malam menutupinya. Jin tersembunyi dari pandangan, janin tertutup di dalam perut, dan junnah adalah perisai yang menutupi.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الجيم والنون أصل واحد، وهو [الستر و] التستر. فالجنة ما يصير إليه المسلمون في الآخرة، وهو ثواب مستور عنهم اليوم.",
+          "translation": "Jim dan nun adalah satu asal, yaitu menutup dan tertutup. Jannah adalah tempat kembali kaum muslimin di akhirat, yaitu pahala yang hari ini tertutup dari mereka."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "أصل الجن: ستر الشيء عن الحاسة",
+          "translation": "Asal makna al-jann adalah tertutupnya sesuatu dari indra."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "جَنَّ",
+          "transliteration": "janna",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "menutupi (menjadi gelap)",
+          "branch": "Makna dasar: malam menutupi segala sesuatu dari pandangan.",
+          "example": {
+            "surah": 6,
+            "ayah": 76,
+            "arabic": "فَلَمَّا جَنَّ عَلَيْهِ ٱلَّيْلُ",
+            "translation": "Ketika malam telah menjadi gelap"
+          }
+        },
+        {
+          "arabic": "جَنَّة",
+          "transliteration": "jannah",
+          "type": "ism",
+          "pattern": "فَعْلَة",
+          "meaning": "surga, kebun",
+          "branch": "Kebun yang tanahnya tertutup oleh pepohonan; surga yang pahalanya kini tersembunyi.",
+          "example": {
+            "surah": 2,
+            "ayah": 35,
+            "arabic": "ٱسْكُنْ أَنتَ وَزَوْجُكَ ٱلْجَنَّةَ",
+            "translation": "tinggallah engkau dan istrimu di surga"
+          }
+        },
+        {
+          "arabic": "جِنّ",
+          "transliteration": "jinn",
+          "type": "ism",
+          "pattern": "فِعْل",
+          "meaning": "jin",
+          "branch": "Makhluk yang tersembunyi dari pandangan manusia.",
+          "example": {
+            "surah": 51,
+            "ayah": 56,
+            "arabic": "وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ",
+            "translation": "Dan Aku tidak menciptakan jin dan manusia melainkan agar mereka beribadah kepada-Ku"
+          }
+        },
+        {
+          "arabic": "جُنَّة",
+          "transliteration": "junnah",
+          "type": "ism",
+          "pattern": "فُعْلَة",
+          "meaning": "perisai",
+          "branch": "Sesuatu yang menutupi dan melindungi.",
+          "example": {
+            "surah": 63,
+            "ayah": 2,
+            "arabic": "ٱتَّخَذُوٓا۟ أَيْمَٰنَهُمْ جُنَّةًۭ",
+            "translation": "Mereka menjadikan sumpah-sumpah mereka sebagai perisai"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ج ه ل",
+      "asl": "Tidak memiliki ilmu; juga sikap gegabah yang tidak tenang.",
+      "explanation": "Ibnu Faris menyebut dua asal: lawan dari ilmu, dan sikap ringan yang tidak tenang. Ar-Raghib membagi jahl menjadi tiga: jiwa yang kosong dari ilmu (ini asalnya), meyakini sesuatu berbeda dari kenyataannya, dan berbuat tidak sebagaimana mestinya. Dalam Al-Qur'an, al-jaahiluun yang menyapa hamba-hamba Allah adalah orang yang bersikap kasar dan gegabah, sesuai asal kedua.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الجيم والهاء واللام أصلان: أحدهما خلاف العلم، والآخر الخفة وخلاف الطمأنينة.",
+          "translation": "Jim, ha dan lam memiliki dua asal: pertama, lawan dari ilmu; kedua, sikap ringan dan lawan dari ketenangan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الجهل على ثلاثة أضرب: - الأول: وهو خلو النفس من العلم، هذا هو الأصل",
+          "translation": "Kejahilan ada tiga macam. Yang pertama adalah kosongnya jiwa dari ilmu, dan inilah asalnya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "جَهُول",
+          "transliteration": "jahuul",
+          "type": "ism",
+          "pattern": "فَعُول",
+          "meaning": "sangat bodoh",
+          "branch": "Bentuk sangat: tidak menyadari beratnya beban yang dipikul.",
+          "example": {
+            "surah": 33,
+            "ayah": 72,
+            "arabic": "إِنَّهُۥ كَانَ ظَلُومًۭا جَهُولًۭا",
+            "translation": "sungguh, manusia itu sangat zalim dan sangat bodoh"
+          }
+        },
+        {
+          "arabic": "جَاهِلُون",
+          "transliteration": "jaahiluun",
+          "type": "ism",
+          "pattern": "فَاعِلُون",
+          "meaning": "orang-orang yang bersikap kasar dan bodoh",
+          "branch": "Asal kedua: gegabah dan tidak tenang.",
+          "example": {
+            "surah": 25,
+            "ayah": 63,
+            "arabic": "وَإِذَا خَاطَبَهُمُ ٱلْجَٰهِلُونَ قَالُوا۟ سَلَٰمًۭا",
+            "translation": "dan apabila orang-orang jahil menyapa mereka, mereka mengucapkan kata-kata yang baik"
+          }
+        },
+        {
+          "arabic": "جَاهِلِيَّة",
+          "transliteration": "jaahiliyyah",
+          "type": "ism",
+          "pattern": "فَاعِلِيَّة",
+          "meaning": "masa jahiliah",
+          "branch": "Masa ketika manusia hidup tanpa ilmu wahyu.",
+          "example": {
+            "surah": 33,
+            "ayah": 33,
+            "arabic": "وَلَا تَبَرَّجْنَ تَبَرُّجَ ٱلْجَٰهِلِيَّةِ ٱلْأُولَىٰ",
+            "translation": "dan janganlah kalian berhias seperti orang-orang jahiliah dahulu"
+          }
+        }
+      ]
+    }
+  ]
+}

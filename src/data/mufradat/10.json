@@ -1,0 +1,604 @@
+{
+  "entries": [
+    {
+      "root": "ر أ ي",
+      "asl": "Melihat, dengan mata atau dengan mata hati.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang menunjukkan melihat dan memandang, dengan mata atau dengan bashirah (mata hati). Ra'y (pendapat) adalah apa yang \"dilihat\" seseorang dalam suatu urusan. Ar-Raghib menjelaskan bahwa ru'yah adalah menangkap sesuatu yang terlihat, dan bertingkat sesuai daya jiwa: dengan indra, dengan khayal, dengan pikiran, dan dengan akal. Karena itu \"alam tara\" (tidakkah engkau melihat) sering berarti \"tidakkah engkau perhatikan dan pahami\".",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والهمزة والياء أصل يدل على نظر وإبصار بعين أو بصيرة.",
+          "translation": "Ra, hamzah dan ya adalah asal yang menunjukkan memandang dan melihat, dengan mata atau dengan mata hati."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "والرؤية: إدراك المرئي، وذلك أضرب بحسب قوى النفس",
+          "translation": "Ar-ru'yah adalah menangkap sesuatu yang terlihat, dan ia bermacam-macam sesuai daya-daya jiwa."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "رَأَىٰ",
+          "transliteration": "ro-aa",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "melihat",
+          "branch": "Makna dasar: melihat dengan mata.",
+          "example": {
+            "surah": 6,
+            "ayah": 76,
+            "arabic": "فَلَمَّا جَنَّ عَلَيْهِ ٱلَّيْلُ رَءَا كَوْكَبًۭا",
+            "translation": "Ketika malam telah gelap, dia melihat sebuah bintang"
+          }
+        },
+        {
+          "arabic": "أَلَمْ تَرَ",
+          "transliteration": "alam taro",
+          "type": "fi'l",
+          "meaning": "tidakkah engkau perhatikan",
+          "branch": "Melihat dengan mata hati: memperhatikan dan memahami.",
+          "example": {
+            "surah": 14,
+            "ayah": 24,
+            "arabic": "أَلَمْ تَرَ كَيْفَ ضَرَبَ ٱللَّهُ مَثَلًۭا",
+            "translation": "Tidakkah engkau perhatikan bagaimana Allah telah membuat perumpamaan"
+          }
+        },
+        {
+          "arabic": "أَرِنِي",
+          "transliteration": "arinii",
+          "type": "fi'l",
+          "pattern": "أَفْعِلْ",
+          "meaning": "perlihatkanlah kepadaku",
+          "branch": "Membuat orang lain melihat.",
+          "example": {
+            "surah": 2,
+            "ayah": 260,
+            "arabic": "وَإِذْ قَالَ إِبْرَٰهِۦمُ رَبِّ أَرِنِى كَيْفَ تُحْىِ ٱلْمَوْتَىٰ",
+            "translation": "Dan (ingatlah) ketika Ibrahim berkata, \"Ya Tuhanku, perlihatkanlah kepadaku bagaimana Engkau menghidupkan orang mati\""
+          }
+        }
+      ]
+    },
+    {
+      "root": "ر ب ب",
+      "asl": "Memperbaiki dan mengurus sesuatu.",
+      "explanation": "Ibnu Faris menyebut beberapa asal untuk akar ini, yang pertama adalah memperbaiki sesuatu dan mengurusnya. Rabb adalah pemilik, pencipta, dan yang memperbaiki: rabba dhai'atahu berarti mengurus tanahnya dengan baik. Asal lainnya, menetapi sesuatu, ia sebut sesuai dengan asal pertama. Ar-Raghib menjelaskan bahwa asal rabb adalah tarbiyah: menumbuhkan sesuatu tahap demi tahap sampai batas sempurnanya. Rabaa'ib adalah anak tiri yang diasuh dalam pangkuan.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والباء يدل على أصول. فالأول إصلاح الشيء والقيام عليه. فالرب: المالك، والخالق، والصاحب. والرب: المصلح للشيء.",
+          "translation": "Ra dan ba menunjukkan beberapa asal. Yang pertama adalah memperbaiki sesuatu dan mengurusnya. Ar-rabb adalah pemilik, pencipta dan pemilik kuasa. Ar-rabb juga yang memperbaiki sesuatu."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الرب في الأصل: التربية، وهو إنشاء الشيء حالا فحالا إلى حد التمام",
+          "translation": "Ar-rabb pada asalnya adalah tarbiyah, yaitu menumbuhkan sesuatu tahap demi tahap sampai batas sempurnanya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "رَبّ",
+          "transliteration": "robb",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "Tuhan, Pemelihara",
+          "branch": "Yang mengurus dan menumbuhkan seluruh alam.",
+          "example": {
+            "surah": 1,
+            "ayah": 2,
+            "arabic": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+            "translation": "Segala puji bagi Allah, Tuhan seluruh alam"
+          }
+        },
+        {
+          "arabic": "رَبِّهَا",
+          "transliteration": "robbihaa",
+          "type": "ism",
+          "meaning": "Tuhannya",
+          "branch": "Pohon yang berbuah atas izin Yang memeliharanya.",
+          "example": {
+            "surah": 14,
+            "ayah": 25,
+            "arabic": "كُلَّ حِينٍۭ بِإِذْنِ رَبِّهَا",
+            "translation": "setiap waktu dengan izin Tuhannya"
+          }
+        },
+        {
+          "arabic": "رَبَّيَانِي",
+          "transliteration": "robbayaanii",
+          "type": "fi'l",
+          "pattern": "فَعَّلَا",
+          "meaning": "keduanya mendidikku",
+          "branch": "Bentuk yang berhuruf 'illah (rabbaa) dengan makna tarbiyah: mengasuh tahap demi tahap.",
+          "example": {
+            "surah": 17,
+            "ayah": 24,
+            "arabic": "وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+            "translation": "dan ucapkanlah, \"Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil\""
+          }
+        },
+        {
+          "arabic": "رَبَائِب",
+          "transliteration": "robaa-ib",
+          "type": "ism",
+          "meaning": "anak-anak tiri",
+          "branch": "Anak yang diasuh dan diurus dalam pangkuan.",
+          "example": {
+            "surah": 4,
+            "ayah": 23,
+            "arabic": "وَرَبَٰٓئِبُكُمُ ٱلَّٰتِى فِى حُجُورِكُم",
+            "translation": "anak-anak perempuan dari istri kalian yang dalam pemeliharaan kalian"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ر ج ل",
+      "asl": "Kaki.",
+      "explanation": "Ibnu Faris menyebut sebagian besar bab ini menunjukkan anggota tubuh, yaitu kaki setiap makhluk yang berkaki, lalu ada beberapa kata yang menyimpang darinya. Dari kaki lahir raajil (pejalan kaki) dan rijaal dalam arti berjalan kaki. Ar-Raghib menjelaskan bahwa rajul khusus untuk laki-laki dari kalangan manusia. Dalam Al-Qur'an, rijaal sering dipakai untuk menyebut laki-laki yang memiliki sifat mulia.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والجيم واللام معظم بابه يدل على العضو الذي هو رجل كل ذي رجل.",
+          "translation": "Ra, jim dan lam, sebagian besar babnya menunjukkan anggota tubuh, yaitu kaki setiap yang berkaki."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الرجل: مختص بالذكر من الناس",
+          "translation": "Ar-rajul khusus untuk laki-laki dari kalangan manusia."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "رِجَال",
+          "transliteration": "rijaal",
+          "type": "ism",
+          "meaning": "laki-laki (jamak)",
+          "branch": "Jamak rajul: laki-laki dewasa.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "رِجَالٌۭ لَّا تُلْهِيهِمْ تِجَٰرَةٌۭ وَلَا بَيْعٌ",
+            "translation": "orang-orang (laki-laki) yang tidak dilalaikan oleh perniagaan dan jual beli"
+          }
+        },
+        {
+          "arabic": "أَرْجُل",
+          "transliteration": "arjul",
+          "type": "ism",
+          "meaning": "kaki-kaki",
+          "branch": "Makna dasar: anggota tubuh untuk berjalan.",
+          "example": {
+            "surah": 5,
+            "ayah": 6,
+            "arabic": "وَٱمْسَحُوا۟ بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى ٱلْكَعْبَيْنِ",
+            "translation": "dan usaplah kepala kalian dan (basuh) kaki kalian sampai kedua mata kaki"
+          }
+        },
+        {
+          "arabic": "رِجَالًا",
+          "transliteration": "rijaalan",
+          "type": "ism",
+          "meaning": "sambil berjalan kaki",
+          "branch": "Jamak raajil: orang yang berjalan dengan kakinya.",
+          "example": {
+            "surah": 2,
+            "ayah": 239,
+            "arabic": "فَإِنْ خِفْتُمْ فَرِجَالًا أَوْ رُكْبَانًۭا",
+            "translation": "Jika kalian dalam keadaan takut, (shalatlah) sambil berjalan kaki atau berkendaraan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ر ح م",
+      "asl": "Kelembutan hati, kasih dan belas kasihan.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang menunjukkan kelembutan, kasih dan belas kasihan. Rahim (kandungan) juga dari sini, lalu dipakai untuk kerabat. Ar-Raghib memulai dari rahim: kerabat disebut rahim karena mereka keluar dari satu kandungan. Ia mendefinisikan rahmah sebagai kelembutan hati yang mendorong berbuat baik kepada yang dikasihi. Ketika dipakai untuk Allah, yang dimaksud adalah kebaikan-Nya, bukan perasaan lembut.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والحاء والميم أصل واحد يدل على الرقة والعطف والرأفة.",
+          "translation": "Ra, ha dan mim adalah satu asal yang menunjukkan kelembutan, kasih dan belas kasihan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "والرحمة رقة تقتضي الإحسان إلى المرحوم",
+          "translation": "Ar-rahmah adalah kelembutan hati yang mendorong berbuat baik kepada yang dikasihi."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "رَحِيم",
+          "transliteration": "rohiim",
+          "type": "ism",
+          "pattern": "فَعِيل",
+          "meaning": "Maha Penyayang",
+          "branch": "Kasih sayang yang tetap dan terus-menerus.",
+          "example": {
+            "surah": 33,
+            "ayah": 73,
+            "arabic": "وَكَانَ ٱللَّهُ غَفُورًۭا رَّحِيمًۢا",
+            "translation": "Dan Allah Maha Pengampun, Maha Penyayang"
+          }
+        },
+        {
+          "arabic": "رَحْمٰن",
+          "transliteration": "rohmaan",
+          "type": "ism",
+          "pattern": "فَعْلَان",
+          "meaning": "Maha Pengasih",
+          "branch": "Bentuk sangat: rahmat yang meliputi segalanya.",
+          "example": {
+            "surah": 1,
+            "ayah": 1,
+            "arabic": "﻿بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
+            "translation": "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang"
+          }
+        },
+        {
+          "arabic": "رَحْمَة",
+          "transliteration": "rohmah",
+          "type": "ism",
+          "pattern": "فَعْلَة",
+          "meaning": "rahmat",
+          "branch": "Kebaikan yang lahir dari kasih.",
+          "example": {
+            "surah": 7,
+            "ayah": 156,
+            "arabic": "وَرَحْمَتِى وَسِعَتْ كُلَّ شَىْءٍۢ",
+            "translation": "dan rahmat-Ku meliputi segala sesuatu"
+          }
+        },
+        {
+          "arabic": "ارْحَمْهُمَا",
+          "transliteration": "irhamhumaa",
+          "type": "fi'l",
+          "pattern": "اِفْعَلْ",
+          "meaning": "sayangilah keduanya",
+          "branch": "Memohon kasih sayang untuk orang tua.",
+          "example": {
+            "surah": 17,
+            "ayah": 24,
+            "arabic": "وَقُل رَّبِّ ٱرْحَمْهُمَا كَمَا رَبَّيَانِى صَغِيرًۭا",
+            "translation": "dan ucapkanlah, \"Wahai Tuhanku, sayangilah keduanya sebagaimana mereka berdua telah mendidik aku pada waktu kecil\""
+          }
+        },
+        {
+          "arabic": "أَرْحَام",
+          "transliteration": "arhaam",
+          "type": "ism",
+          "meaning": "hubungan kerabat",
+          "branch": "Jamak rahim: kerabat yang lahir dari satu kandungan.",
+          "example": {
+            "surah": 4,
+            "ayah": 1,
+            "arabic": "ٱللَّهَ ٱلَّذِى تَسَآءَلُونَ بِهِۦ وَٱلْأَرْحَامَ",
+            "translation": "Allah yang dengan nama-Nya kalian saling meminta, dan (peliharalah) hubungan kekeluargaan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ر ز ق",
+      "asl": "Pemberian pada waktunya.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal kecil yang menunjukkan pemberian untuk waktu tertentu, lalu dibawa juga kepada pemberian yang tidak berwaktu. Rizq adalah pemberian Allah. Ar-Raghib menjelaskan bahwa rizq dipakai untuk pemberian yang terus mengalir, baik duniawi maupun ukhrawi, untuk bagian (nashib), dan untuk makanan yang masuk ke perut, seperti gaji yang diberikan penguasa kepada tentaranya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والزاء والقاف أصيل واحد يدل على عطاء لوقت، ثم يحمل عليه غير الموقوت. فالرزق: عطاء الله جل ثناؤه.",
+          "translation": "Ra, zai dan qaf adalah satu asal kecil yang menunjukkan pemberian untuk suatu waktu, lalu yang tidak berwaktu dibawa kepadanya. Ar-rizq adalah pemberian Allah."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الرزق يقال للعطاء الجاري تارة، دنيويا كان أم أخرويا، وللنصيب تارة، ولما يصل إلى الجوف ويتغذى به تارة",
+          "translation": "Ar-rizq terkadang dipakai untuk pemberian yang terus mengalir, duniawi maupun ukhrawi, terkadang untuk bagian, dan terkadang untuk apa yang masuk ke perut dan menjadi makanan."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "يَرْزُقُ",
+          "transliteration": "yarzuqu",
+          "type": "fi'l",
+          "pattern": "يَفْعُلُ",
+          "meaning": "memberi rezeki",
+          "branch": "Makna dasar: memberi pemberian yang terus mengalir.",
+          "example": {
+            "surah": 24,
+            "ayah": 38,
+            "arabic": "وَٱللَّهُ يَرْزُقُ مَن يَشَآءُ بِغَيْرِ حِسَابٍۢ",
+            "translation": "Dan Allah memberi rezeki kepada siapa yang Dia kehendaki tanpa batas"
+          }
+        },
+        {
+          "arabic": "رَزَقْنَاهُمْ",
+          "transliteration": "rozaqnaahum",
+          "type": "fi'l",
+          "pattern": "فَعَلْنَا",
+          "meaning": "Kami beri rezeki kepada mereka",
+          "branch": "Rezeki sebagai bagian yang diberikan, sebagian diinfakkan kembali.",
+          "example": {
+            "surah": 2,
+            "ayah": 3,
+            "arabic": "وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+            "translation": "dan menginfakkan sebagian rezeki yang Kami berikan kepada mereka"
+          }
+        },
+        {
+          "arabic": "رِزْق",
+          "transliteration": "rizq",
+          "type": "ism",
+          "pattern": "فِعْل",
+          "meaning": "rezeki",
+          "branch": "Apa yang diberikan, termasuk makanan.",
+          "example": {
+            "surah": 2,
+            "ayah": 22,
+            "arabic": "فَأَخْرَجَ بِهِۦ مِنَ ٱلثَّمَرَٰتِ رِزْقًۭا",
+            "translation": "lalu dengan (hujan) itu Dia menghasilkan buah-buahan sebagai rezeki untuk kalian"
+          }
+        },
+        {
+          "arabic": "رَزَّاق",
+          "transliteration": "rozzaaq",
+          "type": "ism",
+          "pattern": "فَعَّال",
+          "meaning": "Maha Pemberi rezeki",
+          "branch": "Bentuk sangat: Yang terus-menerus memberi.",
+          "example": {
+            "surah": 51,
+            "ayah": 58,
+            "arabic": "إِنَّ ٱللَّهَ هُوَ ٱلرَّزَّاقُ ذُو ٱلْقُوَّةِ ٱلْمَتِينُ",
+            "translation": "Sesungguhnya Allah, Dialah Maha Pemberi rezeki, Yang mempunyai kekuatan lagi sangat kokoh"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ر ف ع",
+      "asl": "Mengangkat; lawan dari meletakkan.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang menunjukkan lawan dari meletakkan: rafa'tu asy-syai' berarti aku mengangkatnya, lawan dari merendahkan. Ar-Raghib menjelaskan bahwa raf' dipakai untuk benda yang diangkat dari tempatnya, untuk bangunan yang ditinggikan, untuk sebutan yang dimuliakan, dan untuk kedudukan yang diangkat. Rumah-rumah Allah yang \"diangkat\" berarti dimuliakan dan dibangun.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والفاء والعين أصل واحد، يدل على خلاف الوضع.",
+          "translation": "Ra, fa dan 'ain adalah satu asal yang menunjukkan lawan dari meletakkan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الرفع يقال تارة في الأجسام الموضوعة إذا أعليتها عن مقرها",
+          "translation": "Ar-raf' terkadang dipakai untuk benda-benda yang diletakkan, jika engkau mengangkatnya dari tempatnya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "يَرْفَعُ",
+          "transliteration": "yarfa'u",
+          "type": "fi'l",
+          "pattern": "يَفْعَلُ",
+          "meaning": "meninggikan (bangunan)",
+          "branch": "Makna dasar: mengangkat sesuatu ke atas.",
+          "example": {
+            "surah": 2,
+            "ayah": 127,
+            "arabic": "وَإِذْ يَرْفَعُ إِبْرَٰهِۦمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ",
+            "translation": "Dan (ingatlah) ketika Ibrahim meninggikan pondasi Baitullah"
+          }
+        },
+        {
+          "arabic": "تُرْفَعَ",
+          "transliteration": "turfa'a",
+          "type": "fi'l",
+          "pattern": "تُفْعَلَ",
+          "meaning": "dimuliakan",
+          "branch": "Rumah ibadah diangkat kedudukannya dan dibangun.",
+          "example": {
+            "surah": 24,
+            "ayah": 36,
+            "arabic": "بُيُوتٍ أَذِنَ ٱللَّهُ أَن تُرْفَعَ وَيُذْكَرَ فِيهَا ٱسْمُهُۥ",
+            "translation": "rumah-rumah yang Allah perintahkan untuk dimuliakan dan disebut nama-Nya di dalamnya"
+          }
+        },
+        {
+          "arabic": "يَرْفَعِ اللَّهُ",
+          "transliteration": "yarfa'illaah",
+          "type": "fi'l",
+          "meaning": "Allah mengangkat (derajat)",
+          "branch": "Mengangkat kedudukan, bukan tempat.",
+          "example": {
+            "surah": 58,
+            "ayah": 11,
+            "arabic": "يَرْفَعِ ٱللَّهُ ٱلَّذِينَ ءَامَنُوا۟ مِنكُمْ",
+            "translation": "niscaya Allah akan mengangkat (derajat) orang-orang yang beriman di antara kalian"
+          }
+        },
+        {
+          "arabic": "رُفِعَتْ",
+          "transliteration": "rufi'at",
+          "type": "fi'l",
+          "pattern": "فُعِلَتْ",
+          "meaning": "ditinggikan",
+          "branch": "Langit yang diangkat tinggi.",
+          "example": {
+            "surah": 88,
+            "ayah": 18,
+            "arabic": "وَإِلَى ٱلسَّمَآءِ كَيْفَ رُفِعَتْ",
+            "translation": "dan langit, bagaimana ia ditinggikan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ر ك ب",
+      "asl": "Sesuatu berada di atas sesuatu yang lain.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang berlaku luas dan dapat dikiaskan, yaitu sesuatu berada di atas sesuatu. Rikaab adalah hewan tunggangan. Ar-Raghib menjelaskan bahwa asal rukuub adalah manusia berada di atas punggung hewan, lalu dipakai juga untuk kapal. Dari makna berada di atas, \"menaiki tingkat demi tingkat\" berarti melewati keadaan demi keadaan.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والكاف والباء أصل واحد مطرد منقاس، وهو علو شيء شيئا.",
+          "translation": "Ra, kaf dan ba adalah satu asal yang berlaku luas dan dapat dikiaskan, yaitu sesuatu berada di atas sesuatu."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الركوب في الأصل: كون الإنسان على ظهر حيوان، وقد يستعمل في السفينة",
+          "translation": "Ar-rukuub pada asalnya adalah manusia berada di atas punggung hewan, dan terkadang dipakai untuk kapal."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "تَرْكَبُونَ",
+          "transliteration": "tarkabuuna",
+          "type": "fi'l",
+          "pattern": "تَفْعَلُونَ",
+          "meaning": "kalian tunggangi",
+          "branch": "Makna dasar: berada di atas kapal dan hewan.",
+          "example": {
+            "surah": 43,
+            "ayah": 12,
+            "arabic": "مِّنَ ٱلْفُلْكِ وَٱلْأَنْعَٰمِ مَا تَرْكَبُونَ",
+            "translation": "kapal dan hewan ternak yang kalian tunggangi"
+          }
+        },
+        {
+          "arabic": "لِتَرْكَبُوهَا",
+          "transliteration": "litarkabuuhaa",
+          "type": "fi'l",
+          "meaning": "agar kalian menungganginya",
+          "branch": "Hewan diciptakan untuk dinaiki.",
+          "example": {
+            "surah": 16,
+            "ayah": 8,
+            "arabic": "وَٱلْخَيْلَ وَٱلْبِغَالَ وَٱلْحَمِيرَ لِتَرْكَبُوهَا وَزِينَةًۭ",
+            "translation": "dan (Dia telah menciptakan) kuda, bagal dan keledai untuk kalian tunggangi dan (menjadi) perhiasan"
+          }
+        },
+        {
+          "arabic": "ارْكَبْ",
+          "transliteration": "irkab",
+          "type": "fi'l",
+          "pattern": "اِفْعَلْ",
+          "meaning": "naiklah",
+          "branch": "Perintah naik ke atas kapal.",
+          "example": {
+            "surah": 11,
+            "ayah": 42,
+            "arabic": "يَٰبُنَىَّ ٱرْكَب مَّعَنَا",
+            "translation": "Wahai anakku, naiklah (ke kapal) bersama kami"
+          }
+        },
+        {
+          "arabic": "لَتَرْكَبُنَّ",
+          "transliteration": "latarkabunna",
+          "type": "fi'l",
+          "meaning": "sungguh kalian akan melalui",
+          "branch": "Berada di atas satu keadaan lalu keadaan berikutnya.",
+          "example": {
+            "surah": 84,
+            "ayah": 19,
+            "arabic": "لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍۢ",
+            "translation": "sungguh, akan kalian jalani tingkat demi tingkat (dalam kehidupan)"
+          }
+        },
+        {
+          "arabic": "رُكْبَان",
+          "transliteration": "rukbaan",
+          "type": "ism",
+          "meaning": "orang-orang yang berkendaraan",
+          "branch": "Jamak raakib: yang berada di atas tunggangan.",
+          "example": {
+            "surah": 2,
+            "ayah": 239,
+            "arabic": "فَإِنْ خِفْتُمْ فَرِجَالًا أَوْ رُكْبَانًۭا",
+            "translation": "Jika kalian dalam keadaan takut, (shalatlah) sambil berjalan kaki atau berkendaraan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ر و ح",
+      "asl": "Lapang, luas dan bergerak terus, seperti angin.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang besar dan berlaku luas, yang menunjukkan kelapangan dan gerak yang terus-menerus, dan asal semuanya adalah angin (riih). Ruh manusia, katanya, juga diambil dari riih. Rauh adalah hembusan angin yang menyegarkan, sehingga berarti kelapangan dan rahmat. Ar-Raghib menjelaskan bahwa ruuh dan rauh asalnya satu, lalu ruuh dijadikan nama bagi jiwa. Ia juga mencatat bahwa ketika Allah menyebut angin dalam bentuk tunggal (riih), umumnya itu azab, dan dalam bentuk jamak (riyaah), itu rahmat.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الراء والواو والحاء أصل كبير مطرد، يدل على سعة وفسحة واطراد. وأصل [ذلك] كله الريح.",
+          "translation": "Ra, waw dan ha adalah asal yang besar dan berlaku luas, yang menunjukkan keluasan, kelapangan dan gerak terus-menerus. Asal semua itu adalah angin."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الروح والروح في الأصل واحد، وجعل الروح اسما للنفس",
+          "translation": "Ar-rauh dan ar-ruuh pada asalnya satu, lalu ar-ruuh dijadikan nama bagi jiwa."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "رِيَاح",
+          "transliteration": "riyaah",
+          "type": "ism",
+          "meaning": "angin (jamak)",
+          "branch": "Makna dasar: udara yang bergerak; bentuk jamak umumnya untuk rahmat.",
+          "example": {
+            "surah": 7,
+            "ayah": 57,
+            "arabic": "وَهُوَ ٱلَّذِى يُرْسِلُ ٱلرِّيَٰحَ بُشْرًۢا بَيْنَ يَدَىْ رَحْمَتِهِۦ",
+            "translation": "Dan Dialah yang meniupkan angin sebagai pembawa kabar gembira sebelum kedatangan rahmat-Nya"
+          }
+        },
+        {
+          "arabic": "تَذْرُوهُ الرِّيَاحُ",
+          "transliteration": "tadzruuhur-riyaah",
+          "type": "ism",
+          "meaning": "diterbangkan angin",
+          "branch": "Angin yang menyebarkan rumput kering.",
+          "example": {
+            "surah": 18,
+            "ayah": 45,
+            "arabic": "هَشِيمًۭا تَذْرُوهُ ٱلرِّيَٰحُ",
+            "translation": "menjadi kering yang diterbangkan oleh angin"
+          }
+        },
+        {
+          "arabic": "رُوح",
+          "transliteration": "ruuh",
+          "type": "ism",
+          "pattern": "فُعْل",
+          "meaning": "ruh",
+          "branch": "Jiwa yang menghidupkan badan, seperti angin yang bergerak.",
+          "example": {
+            "surah": 17,
+            "ayah": 85,
+            "arabic": "وَيَسْـَٔلُونَكَ عَنِ ٱلرُّوحِ ۖ قُلِ ٱلرُّوحُ مِنْ",
+            "translation": "Dan mereka bertanya kepadamu tentang ruh. Katakanlah, \"Ruh itu termasuk urusan Tuhanku\""
+          }
+        },
+        {
+          "arabic": "رَوْح",
+          "transliteration": "rouh",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "rahmat, kelapangan",
+          "branch": "Hembusan angin yang menyegarkan, lalu rahmat yang melapangkan.",
+          "example": {
+            "surah": 12,
+            "ayah": 87,
+            "arabic": "وَلَا تَا۟يْـَٔسُوا۟ مِن رَّوْحِ ٱللَّهِ",
+            "translation": "dan jangan kalian berputus asa dari rahmat Allah"
+          }
+        },
+        {
+          "arabic": "رَوْحٌ وَرَيْحَان",
+          "transliteration": "rouhun wa roihaan",
+          "type": "ism",
+          "meaning": "ketenteraman dan rezeki yang harum",
+          "branch": "Kelapangan dan kesegaran bagi orang yang didekatkan kepada Allah.",
+          "example": {
+            "surah": 56,
+            "ayah": 89,
+            "arabic": "فَرَوْحٌۭ وَرَيْحَانٌۭ وَجَنَّتُ نَعِيمٍۢ",
+            "translation": "maka dia memperoleh ketenteraman dan rezeki serta surga kenikmatan"
+          }
+        }
+      ]
+    }
+  ]
+}

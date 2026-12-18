@@ -1,0 +1,241 @@
+{
+  "entries": [
+    {
+      "root": "ص ب ح",
+      "asl": "Warna kemerahan, seperti fajar.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang berlaku luas, yaitu salah satu warna, dan para ahli bahasa berkata asalnya adalah merah. Shubh (pagi) disebut demikian karena kemerahannya, sebagaimana mishbaah (pelita) disebut demikian karena nyala merahnya. Ar-Raghib menjelaskan shubh dan shabaah sebagai awal siang, saat ufuk memerah oleh tepi matahari. Ashbaha pada asalnya berarti masuk waktu pagi, lalu dipakai untuk \"menjadi\" atau berubah ke keadaan baru.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الصاد والباء والحاء أصل واحد مطرد. وهو لون من الألوان قالوا: أصله الحمرة. قالوا: وسمي الصبح صبحا لحمرته، كما سمي المصباح مصباحا لحمرته.",
+          "translation": "Shad, ba dan ha adalah satu asal yang berlaku luas, yaitu salah satu warna. Mereka berkata: asalnya adalah merah. Pagi disebut shubh karena merahnya, sebagaimana pelita disebut mishbaah karena merahnya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الصبح والصباح، أول النهار، وهو وقت ما احمر الأفق بحاجب الشمس.",
+          "translation": "Ash-shubh dan ash-shabaah adalah awal siang, yaitu saat ufuk memerah oleh tepi matahari."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "صُبْح",
+          "transliteration": "shubh",
+          "type": "ism",
+          "pattern": "فُعْل",
+          "meaning": "pagi, subuh",
+          "branch": "Makna dasar: waktu ufuk memerah.",
+          "example": {
+            "surah": 11,
+            "ayah": 81,
+            "arabic": "إِنَّ مَوْعِدَهُمُ ٱلصُّبْحُ ۚ أَلَيْسَ ٱلصُّبْحُ بِقَرِيبٍۢ",
+            "translation": "Sesungguhnya saat (azab) mereka itu pada waktu subuh. Bukankah subuh itu sudah dekat?"
+          }
+        },
+        {
+          "arabic": "وَالصُّبْحِ",
+          "transliteration": "wash-shubhi",
+          "type": "ism",
+          "meaning": "demi waktu subuh",
+          "branch": "Cahaya pagi yang mulai merekah.",
+          "example": {
+            "surah": 81,
+            "ayah": 18,
+            "arabic": "وَٱلصُّبْحِ إِذَا تَنَفَّسَ",
+            "translation": "dan demi subuh apabila fajarnya mulai menyingsing"
+          }
+        },
+        {
+          "arabic": "مِصْبَاح",
+          "transliteration": "mishbaah",
+          "type": "ism",
+          "pattern": "مِفْعَال",
+          "meaning": "pelita",
+          "branch": "Alat yang nyalanya merah seperti fajar.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "مَثَلُ نُورِهِۦ كَمِشْكَوٰةٍۢ فِيهَا مِصْبَاحٌ",
+            "translation": "Perumpamaan cahaya-Nya seperti sebuah ceruk yang di dalamnya ada pelita"
+          }
+        },
+        {
+          "arabic": "أَصْبَحَ",
+          "transliteration": "ashbaha",
+          "type": "fi'l",
+          "pattern": "أَفْعَلَ",
+          "meaning": "menjadi",
+          "branch": "Asalnya masuk waktu pagi, lalu berarti berubah menjadi keadaan baru.",
+          "example": {
+            "surah": 18,
+            "ayah": 45,
+            "arabic": "فَأَصْبَحَ هَشِيمًۭا تَذْرُوهُ ٱلرِّيَٰحُ",
+            "translation": "kemudian (tumbuhan itu) menjadi kering yang diterbangkan oleh angin"
+          }
+        },
+        {
+          "arabic": "فَأَصْبَحْتُمْ",
+          "transliteration": "fa-ashbahtum",
+          "type": "fi'l",
+          "meaning": "lalu kalian menjadi",
+          "branch": "Berubah keadaan berkat nikmat Allah.",
+          "example": {
+            "surah": 3,
+            "ayah": 103,
+            "arabic": "فَأَلَّفَ بَيْنَ قُلُوبِكُمْ فَأَصْبَحْتُم بِنِعْمَتِهِۦٓ إِخْوَٰنًۭا",
+            "translation": "lalu Allah mempersatukan hati kalian, sehingga dengan karunia-Nya kalian menjadi bersaudara"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ص ل ح",
+      "asl": "Baik dan layak; lawan dari rusak.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang menunjukkan lawan dari rusak (fasaad). Ar-Raghib menambahkan bahwa shalaah dan fasaad dalam kebanyakan pemakaian khusus untuk perbuatan. Al-Qur'an terkadang mempertentangkannya dengan fasaad dan terkadang dengan sayyi'ah (keburukan). Ishlaah adalah membuat sesuatu menjadi baik: memperbaiki bumi, memperbaiki hubungan sesama, dan memperbaiki diri.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الصاد واللام والحاء أصل واحد يدل على خلاف الفساد.",
+          "translation": "Shad, lam dan ha adalah satu asal yang menunjukkan lawan dari kerusakan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الصلاح: ضد الفساد، وهما مختصان في أكثر الاستعمال بالأفعال",
+          "translation": "Ash-shalaah adalah lawan dari kerusakan, dan keduanya dalam kebanyakan pemakaian khusus untuk perbuatan."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "صَالِحَات",
+          "transliteration": "shoolihaat",
+          "type": "ism",
+          "pattern": "فَاعِلَات",
+          "meaning": "amal-amal saleh",
+          "branch": "Perbuatan yang baik dan layak.",
+          "example": {
+            "surah": 18,
+            "ayah": 46,
+            "arabic": "وَٱلْبَٰقِيَٰتُ ٱلصَّٰلِحَٰتُ خَيْرٌ عِندَ رَبِّكَ ثَوَابًۭا",
+            "translation": "dan amal kebajikan yang kekal lebih baik pahalanya di sisi Tuhanmu"
+          }
+        },
+        {
+          "arabic": "إِصْلَاح",
+          "transliteration": "ishlaah",
+          "type": "ism",
+          "pattern": "إِفْعَال",
+          "meaning": "perbaikan",
+          "branch": "Membuat sesuatu menjadi baik.",
+          "example": {
+            "surah": 7,
+            "ayah": 56,
+            "arabic": "وَلَا تُفْسِدُوا۟ فِى ٱلْأَرْضِ بَعْدَ إِصْلَٰحِهَا",
+            "translation": "Dan janganlah kalian berbuat kerusakan di bumi setelah (diciptakan) dengan baik"
+          }
+        },
+        {
+          "arabic": "أَصْلِحُوا",
+          "transliteration": "ashlihuu",
+          "type": "fi'l",
+          "pattern": "أَفْعِلُوا",
+          "meaning": "damaikanlah",
+          "branch": "Memperbaiki hubungan yang rusak.",
+          "example": {
+            "surah": 49,
+            "ayah": 10,
+            "arabic": "إِنَّمَا ٱلْمُؤْمِنُونَ إِخْوَةٌۭ فَأَصْلِحُوا۟ بَيْنَ أَخَوَيْكُمْ",
+            "translation": "Sesungguhnya orang-orang mukmin itu bersaudara, karena itu damaikanlah antara kedua saudara kalian"
+          }
+        },
+        {
+          "arabic": "مُصْلِحُون",
+          "transliteration": "mushlihuun",
+          "type": "ism",
+          "pattern": "مُفْعِلُون",
+          "meaning": "orang-orang yang mengadakan perbaikan",
+          "branch": "Pengakuan sebagai pelaku perbaikan, padahal merusak.",
+          "example": {
+            "surah": 2,
+            "ayah": 11,
+            "arabic": "قَالُوٓا۟ إِنَّمَا نَحْنُ مُصْلِحُونَ",
+            "translation": "mereka menjawab, \"Sesungguhnya kami justru orang-orang yang melakukan perbaikan\""
+          }
+        }
+      ]
+    },
+    {
+      "root": "ص ل و",
+      "asl": "Api dan panasnya; juga doa sebagai ibadah.",
+      "explanation": "Ibnu Faris menyebut dua asal: api dan yang serupa dengannya seperti demam, dan sejenis ibadah. Asal kedua adalah shalaah yang berarti doa. Shalat dalam syariat adalah ibadah dengan rukuk, sujud dan rukun-rukunnya, dan shalawat dari Allah berarti rahmat. Ar-Raghib menjelaskan bahwa asal shaly adalah menyalakan api: shaliya bin-naar berarti tertimpa api. Ia juga menyebut bahwa asal ibadah shalat adalah doa, dinamai dengan salah satu bagiannya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الصاد واللام والحرف المعتل أصلان: أحدهما النار وما أشبهها من الحمى، والآخر جنس من العبادة.",
+          "translation": "Shad, lam dan huruf 'illah memiliki dua asal: pertama, api dan yang serupa dengannya seperti demam; kedua, sejenis ibadah."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "والصلاة التي هي العبادة المخصوصة، أصلها: الدعاء، وسميت هذه العبادة بها كتسمية الشيء باسم بعض ما يتضمنه",
+          "translation": "Shalat yang merupakan ibadah tertentu asalnya adalah doa. Ibadah ini dinamai demikian seperti menamai sesuatu dengan salah satu bagian yang dikandungnya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "صَلَاة",
+          "transliteration": "sholaah",
+          "type": "ism",
+          "pattern": "فَعَلَة",
+          "meaning": "shalat",
+          "branch": "Asal kedua: doa, lalu ibadah yang mengandung doa.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "وَإِقَامِ ٱلصَّلَوٰةِ وَإِيتَآءِ ٱلزَّكَوٰةِ",
+            "translation": "mendirikan shalat dan menunaikan zakat"
+          }
+        },
+        {
+          "arabic": "يُصَلُّونَ",
+          "transliteration": "yushalluuna",
+          "type": "fi'l",
+          "pattern": "يُفَعِّلُونَ",
+          "meaning": "bershalawat",
+          "branch": "Dari Allah: rahmat; dari malaikat: doa.",
+          "example": {
+            "surah": 33,
+            "ayah": 56,
+            "arabic": "إِنَّ ٱللَّهَ وَمَلَٰٓئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِىِّ",
+            "translation": "Sesungguhnya Allah dan para malaikat-Nya bershalawat untuk Nabi"
+          }
+        },
+        {
+          "arabic": "تَصْلَىٰ",
+          "transliteration": "tashlaa",
+          "type": "fi'l",
+          "pattern": "تَفْعَلُ",
+          "meaning": "memasuki (api)",
+          "branch": "Asal pertama: tertimpa panasnya api.",
+          "example": {
+            "surah": 88,
+            "ayah": 4,
+            "arabic": "تَصْلَىٰ نَارًا حَامِيَةًۭ",
+            "translation": "mereka memasuki api yang sangat panas"
+          }
+        },
+        {
+          "arabic": "نُصْلِيهِمْ",
+          "transliteration": "nushliihim",
+          "type": "fi'l",
+          "pattern": "نُفْعِلُ",
+          "meaning": "Kami masukkan mereka (ke api)",
+          "branch": "Membuat orang lain merasakan api.",
+          "example": {
+            "surah": 4,
+            "ayah": 56,
+            "arabic": "سَوْفَ نُصْلِيهِمْ نَارًۭا",
+            "translation": "kelak akan Kami masukkan mereka ke dalam neraka"
+          }
+        }
+      ]
+    }
+  ]
+}

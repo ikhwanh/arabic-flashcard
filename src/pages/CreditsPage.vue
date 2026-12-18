@@ -26,6 +26,26 @@ import { RECITER } from '../lib/ayah-audio'
     </section>
 
     <section class="settings-section">
+      <h3 class="settings-heading">Mufradat sources</h3>
+      <dl class="credits-list">
+        <dt>Dictionaries</dt>
+        <dd>Ibn Faris (d. 395 H), Maqayis al-Lughah · Ar-Raghib al-Isfahani (d. 502 H), Al-Mufradat fi Gharib al-Qur'an</dd>
+        <dt>Text</dt>
+        <dd>
+          Arabic quotes from the
+          <a href="https://github.com/OpenITI/RELEASE" target="_blank" rel="noopener noreferrer">OpenITI corpus</a>
+          (Open Islamicate Texts Initiative)
+        </dd>
+        <dt>Quran text</dt>
+        <dd>Uthmani script via <a href="https://alquran.cloud/" target="_blank" rel="noopener noreferrer">AlQuran Cloud</a></dd>
+      </dl>
+      <p class="settings-hint">
+        The Indonesian explanations and translations are written for this app. They are a learning aid,
+        not a translation of either book.
+      </p>
+    </section>
+
+    <section class="settings-section">
       <h3 class="settings-heading">Prayer times</h3>
       <dl class="credits-list">
         <dt>Library</dt>

@@ -1,0 +1,515 @@
+{
+  "entries": [
+    {
+      "root": "ن ب ت",
+      "asl": "Tumbuhnya tanaman.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang menunjukkan tumbuhnya tanaman, lalu dipinjam untuk yang lain. Ar-Raghib menjelaskan nabt dan nabaat sebagai segala yang tumbuh dari tanah, baik yang berbatang seperti pohon maupun yang tidak berbatang seperti rumput, tetapi dalam pemakaian sehari-hari khusus untuk yang tidak berbatang. Al-Qur'an meminjam makna ini untuk manusia: Allah \"menumbuhkan\" manusia dari tanah.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والباء والتاء أصل واحد يدل على نماء في مزروع، ثم يستعار.",
+          "translation": "Nun, ba dan ta adalah satu asal yang menunjukkan tumbuhnya tanaman, lalu dipinjam (untuk yang lain)."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "النبت والنبات: ما يخرج من الأرض من الناميات، سواء كان له ساق كالشجر، أو لم يكن له ساق كالنجم",
+          "translation": "An-nabt dan an-nabaat adalah segala yang tumbuh dari tanah, baik yang berbatang seperti pohon, maupun yang tidak berbatang seperti rumput."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "نَبَات",
+          "transliteration": "nabaat",
+          "type": "ism",
+          "pattern": "فَعَال",
+          "meaning": "tumbuh-tumbuhan",
+          "branch": "Makna dasar: yang tumbuh dari tanah.",
+          "example": {
+            "surah": 18,
+            "ayah": 45,
+            "arabic": "فَٱخْتَلَطَ بِهِۦ نَبَاتُ ٱلْأَرْضِ",
+            "translation": "lalu karena air itu tumbuh-tumbuhan di bumi menjadi subur"
+          }
+        },
+        {
+          "arabic": "أَنْبَتَتْ",
+          "transliteration": "ambatat",
+          "type": "fi'l",
+          "pattern": "أَفْعَلَتْ",
+          "meaning": "menumbuhkan",
+          "branch": "Membuat sesuatu tumbuh.",
+          "example": {
+            "surah": 2,
+            "ayah": 261,
+            "arabic": "كَمَثَلِ حَبَّةٍ أَنۢبَتَتْ سَبْعَ سَنَابِلَ",
+            "translation": "seperti sebutir biji yang menumbuhkan tujuh tangkai"
+          }
+        },
+        {
+          "arabic": "أَنْبَتَكُمْ",
+          "transliteration": "ambatakum",
+          "type": "fi'l",
+          "meaning": "menumbuhkan kalian",
+          "branch": "Dipinjam untuk penciptaan manusia dari tanah.",
+          "example": {
+            "surah": 71,
+            "ayah": 17,
+            "arabic": "وَٱللَّهُ أَنۢبَتَكُم مِّنَ ٱلْأَرْضِ نَبَاتًۭا",
+            "translation": "Dan Allah menumbuhkan kalian dari tanah, tumbuh (berangsur-angsur)"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ن ز ل",
+      "asl": "Turunnya sesuatu dan jatuhnya.",
+      "explanation": "Ibnu Faris menyebut akar ini kata yang sahih yang menunjukkan turunnya sesuatu dan jatuhnya. Ar-Raghib menjelaskan bahwa nuzuul pada asalnya adalah turun dari tempat yang tinggi, seperti turun dari kendaraan. Nazala fii makaan berarti singgah di suatu tempat dan menurunkan barang bawaan. Inzaal adalah menurunkan, dipakai untuk hujan dari langit dan wahyu dari Allah. Manzil adalah tempat singgah.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والزاء واللام كلمة صحيحة تدل على هبوط شيء ووقوعه.",
+          "translation": "Nun, zai dan lam adalah kata yang sahih yang menunjukkan turunnya sesuatu dan jatuhnya."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "النزول في الأصل هو انحطاط من علو.",
+          "translation": "An-nuzuul pada asalnya adalah turun dari tempat yang tinggi."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "أَنْزَلْنَاهُ",
+          "transliteration": "anzalnaahu",
+          "type": "fi'l",
+          "pattern": "أَفْعَلْنَا",
+          "meaning": "Kami menurunkannya",
+          "branch": "Menurunkan sesuatu dari atas, di sini air hujan.",
+          "example": {
+            "surah": 18,
+            "ayah": 45,
+            "arabic": "كَمَآءٍ أَنزَلْنَٰهُ مِنَ ٱلسَّمَآءِ",
+            "translation": "ibarat air (hujan) yang Kami turunkan dari langit"
+          }
+        },
+        {
+          "arabic": "أَنْزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ",
+          "transliteration": "anzalnaahu fii lailatil-qodr",
+          "type": "fi'l",
+          "meaning": "Kami menurunkannya pada malam qadar",
+          "branch": "Menurunkan wahyu dari Allah.",
+          "example": {
+            "surah": 97,
+            "ayah": 1,
+            "arabic": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+            "translation": "Sesungguhnya Kami telah menurunkannya (Al-Qur'an) pada malam qadar"
+          }
+        },
+        {
+          "arabic": "نَزَلَ",
+          "transliteration": "nazala",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "turun membawa",
+          "branch": "Turun dari atas.",
+          "example": {
+            "surah": 26,
+            "ayah": 193,
+            "arabic": "نَزَلَ بِهِ ٱلرُّوحُ ٱلْأَمِينُ",
+            "translation": "Yang dibawa turun oleh Ar-Ruh Al-Amin (Jibril)"
+          }
+        },
+        {
+          "arabic": "مُنْزَل",
+          "transliteration": "munzal",
+          "type": "ism",
+          "pattern": "مُفْعَل",
+          "meaning": "tempat turun, tempat singgah",
+          "branch": "Tempat seseorang singgah dan menurunkan bawaannya.",
+          "example": {
+            "surah": 23,
+            "ayah": 29,
+            "arabic": "وَقُل رَّبِّ أَنزِلْنِى مُنزَلًۭا مُّبَارَكًۭا وَأَنتَ خَيْرُ ٱلْمُنزِلِينَ",
+            "translation": "Dan berdoalah, \"Ya Tuhanku, tempatkanlah aku pada tempat yang diberkahi, dan Engkau adalah sebaik-baik pemberi tempat\""
+          }
+        }
+      ]
+    },
+    {
+      "root": "ن ش ر",
+      "asl": "Membuka sesuatu dan menyebarkannya.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan membuka sesuatu dan membuatnya bercabang. Nasyara al-khasyabah bil-minsyaar berarti menggergaji kayu. Ar-Raghib menjelaskan nasyr sebagai membentangkan, untuk pakaian, lembaran, awan, nikmat dan berita. Dari makna membentangkan lahir nusyuur, kebangkitan: Allah membentangkan kembali makhluk yang mati, seperti bumi kering yang hidup kembali setelah hujan.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والشين والراء أصل صحيح يدل على فتح شيء وتشعبه.",
+          "translation": "Nun, syin dan ra adalah asal yang sahih yang menunjukkan membuka sesuatu dan membuatnya bercabang."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "النشر، نشر الثوب، والصحيفة، والسحاب، والنعمة، والحديث: بسطها.",
+          "translation": "An-nasyr, yaitu nasyr pakaian, lembaran, awan, nikmat dan berita, adalah membentangkannya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "أَنْشَرْنَا",
+          "transliteration": "ansyarnaa",
+          "type": "fi'l",
+          "pattern": "أَفْعَلْنَا",
+          "meaning": "Kami hidupkan",
+          "branch": "Membentangkan kembali kehidupan pada bumi yang mati.",
+          "example": {
+            "surah": 43,
+            "ayah": 11,
+            "arabic": "مِنَ ٱلسَّمَآءِ مَآءًۢ بِقَدَرٍۢ فَأَنشَرْنَا بِهِۦ بَلْدَةًۭ مَّيْتًۭا",
+            "translation": "dari langit air (hujan) menurut ukuran, lalu dengan air itu Kami hidupkan negeri yang mati"
+          }
+        },
+        {
+          "arabic": "نُشِرَتْ",
+          "transliteration": "nusyirot",
+          "type": "fi'l",
+          "pattern": "فُعِلَتْ",
+          "meaning": "dibuka",
+          "branch": "Makna dasar: lembaran dibentangkan.",
+          "example": {
+            "surah": 81,
+            "ayah": 10,
+            "arabic": "وَإِذَا ٱلصُّحُفُ نُشِرَتْ",
+            "translation": "dan apabila lembaran-lembaran (catatan amal) dibuka"
+          }
+        },
+        {
+          "arabic": "نُشُور",
+          "transliteration": "nusyuur",
+          "type": "ism",
+          "pattern": "فُعُول",
+          "meaning": "kebangkitan",
+          "branch": "Makhluk dibentangkan kembali setelah mati.",
+          "example": {
+            "surah": 35,
+            "ayah": 9,
+            "arabic": "بَعْدَ مَوْتِهَا ۚ كَذَٰلِكَ ٱلنُّشُورُ",
+            "translation": "setelah matinya. Seperti itulah kebangkitan itu"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ن ع م",
+      "asl": "Hidup senang, nyaman dan baik.",
+      "explanation": "Ibnu Faris menyebut akar ini banyak cabangnya, tetapi menurutnya semuanya kembali kepada satu asal yang menunjukkan kemewahan, hidup senang dan baik. Ni'mah adalah karunia yang Allah berikan kepada hamba. Ar-Raghib menjelaskan ni'mah sebagai keadaan yang baik, dengan wazan yang menunjukkan keadaan seseorang. An'aam (hewan ternak) juga dari bab ini; banyak ulama mengaitkannya dengan nikmat yang ada pada ternak bagi pemiliknya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والعين والميم فروعه كثيرة، وعندنا أنها على كثرتها راجعة إلى أصل واحد يدل على ترفه وطيب عيش وصلاح.",
+          "translation": "Nun, 'ain dan mim memiliki banyak cabang. Menurut kami, meskipun banyak, semuanya kembali kepada satu asal yang menunjukkan kemewahan, hidup yang menyenangkan, dan kebaikan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "النعمة: الحالة الحسنة",
+          "translation": "An-ni'mah adalah keadaan yang baik."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "أَنْعَمْتَ",
+          "transliteration": "an'amta",
+          "type": "fi'l",
+          "pattern": "أَفْعَلْتَ",
+          "meaning": "Engkau beri nikmat",
+          "branch": "Memberi keadaan yang baik.",
+          "example": {
+            "surah": 1,
+            "ayah": 7,
+            "arabic": "صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ",
+            "translation": "(yaitu) jalan orang-orang yang telah Engkau beri nikmat"
+          }
+        },
+        {
+          "arabic": "نِعْمَة",
+          "transliteration": "ni'mah",
+          "type": "ism",
+          "pattern": "فِعْلَة",
+          "meaning": "nikmat",
+          "branch": "Makna dasar: keadaan yang baik dan menyenangkan.",
+          "example": {
+            "surah": 14,
+            "ayah": 34,
+            "arabic": "وَإِن تَعُدُّوا۟ نِعْمَتَ ٱللَّهِ لَا تُحْصُوهَآ",
+            "translation": "Dan jika kalian menghitung nikmat Allah, niscaya kalian tidak akan mampu menghitungnya"
+          }
+        },
+        {
+          "arabic": "نَعِيم",
+          "transliteration": "na'iim",
+          "type": "ism",
+          "pattern": "فَعِيل",
+          "meaning": "kenikmatan",
+          "branch": "Kesenangan hidup yang akan ditanyakan.",
+          "example": {
+            "surah": 102,
+            "ayah": 8,
+            "arabic": "ثُمَّ لَتُسْـَٔلُنَّ يَوْمَئِذٍ عَنِ ٱلنَّعِيمِ",
+            "translation": "kemudian kalian benar-benar akan ditanya pada hari itu tentang kenikmatan (yang kalian megahkan)"
+          }
+        },
+        {
+          "arabic": "أَنْعَام",
+          "transliteration": "an'aam",
+          "type": "ism",
+          "meaning": "binatang ternak",
+          "branch": "Hewan yang membawa nikmat bagi pemiliknya.",
+          "example": {
+            "surah": 43,
+            "ayah": 12,
+            "arabic": "وَجَعَلَ لَكُم مِّنَ ٱلْفُلْكِ وَٱلْأَنْعَٰمِ مَا تَرْكَبُونَ",
+            "translation": "dan menjadikan untuk kalian kapal dan hewan ternak yang kalian tunggangi"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ن ف ق",
+      "asl": "Habis dan pergi; juga tersembunyi.",
+      "explanation": "Ibnu Faris menyebut dua asal yang sahih: terputusnya sesuatu dan perginya, serta menyembunyikan sesuatu; ia menambahkan bahwa jika diteliti keduanya berdekatan. Infaaq berasal dari makna pertama: harta yang dibelanjakan pergi dan habis. Nafaq adalah lubang di tanah yang memiliki jalan keluar. Nafiqaa' adalah lubang rahasia di sarang tikus gurun untuk melarikan diri. Dari situ lahir nifaaq: orang munafik menyembunyikan kebalikan dari yang ia tampakkan, seakan keluar dari iman secara diam-diam. Ar-Raghib menjelaskan nifaaq sebagai masuk ke dalam agama dari satu pintu dan keluar darinya dari pintu yang lain.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والفاء والقاف أصلان صحيحان، يدل أحدهما على انقطاع شيء وذهابه، والآخر على إخفاء شيء وإغماضه. ومتى حصل الكلام فيهما تقاربا.",
+          "translation": "Nun, fa dan qaf memiliki dua asal yang sahih: yang satu menunjukkan terputusnya sesuatu dan perginya, dan yang lain menyembunyikan sesuatu dan menutupinya. Jika keduanya diteliti, keduanya berdekatan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "النفاق، وهو الدخول في الشرع من باب والخروج عنه من باب",
+          "translation": "An-nifaaq adalah masuk ke dalam syariat dari satu pintu dan keluar darinya dari pintu yang lain."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "يُنْفِقُونَ",
+          "transliteration": "yunfiquuna",
+          "type": "fi'l",
+          "pattern": "يُفْعِلُونَ",
+          "meaning": "mereka menginfakkan",
+          "branch": "Asal pertama: membelanjakan harta sehingga ia pergi.",
+          "example": {
+            "surah": 2,
+            "ayah": 3,
+            "arabic": "وَمِمَّا رَزَقْنَٰهُمْ يُنفِقُونَ",
+            "translation": "dan menginfakkan sebagian rezeki yang Kami berikan kepada mereka"
+          }
+        },
+        {
+          "arabic": "تُنْفِقُوا",
+          "transliteration": "tunfiquu",
+          "type": "fi'l",
+          "meaning": "kalian menginfakkan",
+          "branch": "Mengeluarkan harta yang dicintai.",
+          "example": {
+            "surah": 3,
+            "ayah": 92,
+            "arabic": "لَن تَنَالُوا۟ ٱلْبِرَّ حَتَّىٰ تُنفِقُوا۟ مِمَّا تُحِبُّونَ",
+            "translation": "Kalian tidak akan memperoleh kebajikan sebelum kalian menginfakkan sebagian harta yang kalian cintai"
+          }
+        },
+        {
+          "arabic": "نَفَق",
+          "transliteration": "nafaq",
+          "type": "ism",
+          "pattern": "فَعَل",
+          "meaning": "lubang di bumi",
+          "branch": "Lorong di tanah yang punya jalan keluar.",
+          "example": {
+            "surah": 6,
+            "ayah": 35,
+            "arabic": "فَإِنِ ٱسْتَطَعْتَ أَن تَبْتَغِىَ نَفَقًۭا فِى ٱلْأَرْضِ",
+            "translation": "maka jika engkau dapat membuat lubang di bumi"
+          }
+        },
+        {
+          "arabic": "مُنَافِقِين",
+          "transliteration": "munaafiqiin",
+          "type": "ism",
+          "pattern": "مُفَاعِلِين",
+          "meaning": "orang-orang munafik",
+          "branch": "Yang masuk Islam dari satu pintu dan keluar diam-diam dari pintu lain.",
+          "example": {
+            "surah": 33,
+            "ayah": 73,
+            "arabic": "لِّيُعَذِّبَ ٱللَّهُ ٱلْمُنَٰفِقِينَ وَٱلْمُنَٰفِقَٰتِ",
+            "translation": "sehingga Allah akan mengazab orang-orang munafik laki-laki dan perempuan"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ن ه ر",
+      "asl": "Terbuka dan membuka sesuatu.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan terbukanya sesuatu atau membukanya. Nahr (sungai) disebut demikian karena ia membelah tanah. Nahaar (siang) adalah terbukanya kegelapan menjadi terang, dari terbit fajar sampai terbenam matahari. Ar-Raghib menjelaskan nahr sebagai saluran air yang melimpah, dan nahaar sebagai waktu ketika cahaya menyebar.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والهاء والراء أصل صحيح يدل على تفتح شيء أو فتحه.",
+          "translation": "Nun, ha dan ra adalah asal yang sahih yang menunjukkan terbukanya sesuatu atau membukanya."
+        },
+        {
+          "book": "maqayis",
+          "arabic": "ومنه النهار: انفتاح الظلمة عن الضياء ما بين طلوع الفجر إلى غروب الشمس.",
+          "translation": "Di antaranya an-nahaar: terbukanya kegelapan menjadi terang, antara terbit fajar sampai terbenam matahari."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "النهر: مجرى الماء الفائض، وجمعه: أنهار",
+          "translation": "An-nahr adalah saluran air yang melimpah, jamaknya anhaar."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "نَهَار",
+          "transliteration": "nahaar",
+          "type": "ism",
+          "pattern": "فَعَال",
+          "meaning": "siang",
+          "branch": "Kegelapan yang terbuka menjadi terang.",
+          "example": {
+            "surah": 3,
+            "ayah": 190,
+            "arabic": "وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ",
+            "translation": "dan pergantian malam dan siang"
+          }
+        },
+        {
+          "arabic": "أَنْهَار",
+          "transliteration": "anhaar",
+          "type": "ism",
+          "meaning": "sungai-sungai",
+          "branch": "Jamak nahr: aliran air yang membelah tanah.",
+          "example": {
+            "surah": 2,
+            "ayah": 25,
+            "arabic": "جَنَّٰتٍۢ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَٰرُ",
+            "translation": "surga-surga yang mengalir di bawahnya sungai-sungai"
+          }
+        },
+        {
+          "arabic": "وَأَنْهَارٌ مِنْ لَبَنٍ",
+          "transliteration": "wa anhaarun min laban",
+          "type": "ism",
+          "meaning": "dan sungai-sungai susu",
+          "branch": "Sungai di surga.",
+          "example": {
+            "surah": 47,
+            "ayah": 15,
+            "arabic": "وَأَنْهَٰرٌۭ مِّن لَّبَنٍۢ لَّمْ يَتَغَيَّرْ",
+            "translation": "dan sungai-sungai susu yang tidak berubah rasanya"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ن و ر",
+      "asl": "Bersinar, bergerak dan tidak tetap.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan bersinar, bergerak dan kurang tetap. Nuur (cahaya) dan naar (api) sama-sama dari sini: karena keduanya bersinar, dan karena nyalanya selalu bergerak dan cepat berubah. Ar-Raghib menjelaskan nuur sebagai cahaya yang memancar dan membantu penglihatan, dan membaginya menjadi cahaya duniawi dan ukhrawi. Cahaya duniawi ada yang ditangkap mata hati, seperti cahaya akal dan Al-Qur'an, dan ada yang ditangkap mata kepala.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والواو والراء أصل صحيح يدل على إضاءة واضطراب وقلة ثبات. منه النور والنار",
+          "translation": "Nun, waw dan ra adalah asal yang sahih yang menunjukkan bersinar, bergerak dan kurang tetap. Di antaranya an-nuur dan an-naar."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "النور: الضوء المنتشر الذي يعين على الإبصار، وذلك ضربان دنيوي، وأخروي",
+          "translation": "An-nuur adalah cahaya yang memancar dan membantu penglihatan. Ia ada dua macam: duniawi dan ukhrawi."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "نُور",
+          "transliteration": "nuur",
+          "type": "ism",
+          "pattern": "فُعْل",
+          "meaning": "cahaya",
+          "branch": "Makna dasar: cahaya yang menerangi.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "ٱللَّهُ نُورُ ٱلسَّمَٰوَٰتِ وَٱلْأَرْضِ",
+            "translation": "Allah (pemberi) cahaya (kepada) langit dan bumi"
+          }
+        },
+        {
+          "arabic": "النُّورِ",
+          "transliteration": "an-nuur",
+          "type": "ism",
+          "meaning": "cahaya (iman)",
+          "branch": "Cahaya yang ditangkap mata hati: petunjuk.",
+          "example": {
+            "surah": 2,
+            "ayah": 257,
+            "arabic": "يُخْرِجُهُم مِّنَ ٱلظُّلُمَٰتِ إِلَى ٱلنُّورِ",
+            "translation": "Dia mengeluarkan mereka dari kegelapan kepada cahaya"
+          }
+        },
+        {
+          "arabic": "نُورًا",
+          "transliteration": "nuuron",
+          "type": "ism",
+          "meaning": "bercahaya",
+          "branch": "Cahaya bulan yang dipantulkan.",
+          "example": {
+            "surah": 10,
+            "ayah": 5,
+            "arabic": "جَعَلَ ٱلشَّمْسَ ضِيَآءًۭ وَٱلْقَمَرَ نُورًۭا",
+            "translation": "yang menjadikan matahari bersinar dan bulan bercahaya"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ن و س",
+      "asl": "Bergoyang dan berayun.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang menunjukkan goyang dan ayunan: naasa asy-syai' berarti sesuatu bergoyang ke sana kemari. Ar-Raghib menyebut tiga pendapat tentang asal kata naas (manusia): dari unaas yang hamzahnya dibuang, dari nasiya (lupa), atau dari naasa yanuusu (bergoyang). Jadi kaitan naas dengan bab ini hanya salah satu pendapat, bukan kepastian.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "النون والواو والسين أصل يدل على اضطراب وتذبذب.",
+          "translation": "Nun, waw dan sin adalah asal yang menunjukkan goyang dan ayunan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الناس قيل: أصله أناس، فحذف فاؤه لما أدخل عليه الألف واللام، وقيل: قلب من نسي، وأصله إنسيان على إفعلان، وقيل: أصله من: ناس ينوس: إذا اضطرب",
+          "translation": "An-naas, dikatakan asalnya unaas, lalu huruf pertamanya dibuang ketika diberi alif-lam. Dikatakan pula ia dibalik dari nasiya (lupa), asalnya insiyaan dengan wazan if'ilaan. Dikatakan pula asalnya dari naasa yanuusu, yaitu bergoyang."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "نَاس",
+          "transliteration": "naas",
+          "type": "ism",
+          "meaning": "manusia",
+          "branch": "Menurut salah satu pendapat: makhluk yang selalu bergerak dan berubah keadaannya.",
+          "example": {
+            "surah": 14,
+            "ayah": 25,
+            "arabic": "وَيَضْرِبُ ٱللَّهُ ٱلْأَمْثَالَ لِلنَّاسِ لَعَلَّهُمْ يَتَذَكَّرُونَ",
+            "translation": "Dan Allah membuat perumpamaan itu untuk manusia agar mereka selalu ingat"
+          }
+        },
+        {
+          "arabic": "رَبِّ النَّاسِ",
+          "transliteration": "robbin-naas",
+          "type": "ism",
+          "meaning": "Tuhan manusia",
+          "branch": "Seluruh umat manusia.",
+          "example": {
+            "surah": 114,
+            "ayah": 1,
+            "arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+            "translation": "Katakanlah, \"Aku berlindung kepada Tuhannya manusia\""
+          }
+        }
+      ]
+    }
+  ]
+}

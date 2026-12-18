@@ -1,0 +1,151 @@
+{
+  "entries": [
+    {
+      "root": "ت ج ر",
+      "asl": "Berniaga: memutar modal untuk mencari keuntungan.",
+      "explanation": "Ibnu Faris hanya menyebut bahwa tijarah sudah dikenal maknanya, dan mencatat bahwa hampir tidak ada kata Arab yang huruf ta-nya diikuti jim selain ini. Ar-Raghib mendefinisikan tijarah sebagai mengelola modal untuk mencari keuntungan. Al-Qur'an memakai gambaran perniagaan untuk amal: iman dan jihad adalah \"perniagaan\" yang menyelamatkan, sedangkan menukar petunjuk dengan kesesatan adalah perniagaan yang rugi.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "التاء والجيم والراء، التجارة معروفة.",
+          "translation": "Ta, jim dan ra: tijarah (perniagaan) sudah dikenal."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "التجارة: التصرف في رأس المال طلبا للربح",
+          "translation": "At-tijaarah adalah mengelola modal untuk mencari keuntungan."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "تِجَارَة",
+          "transliteration": "tijaaroh",
+          "type": "ism",
+          "pattern": "فِعَالَة",
+          "meaning": "perniagaan",
+          "branch": "Makna dasar: kegiatan memutar modal.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "رِجَالٌۭ لَّا تُلْهِيهِمْ تِجَٰرَةٌۭ وَلَا بَيْعٌ",
+            "translation": "orang-orang yang tidak dilalaikan oleh perniagaan dan jual beli"
+          }
+        },
+        {
+          "arabic": "تِجَارَةٍ تُنْجِيكُمْ",
+          "transliteration": "tijaarotin tunjiikum",
+          "type": "ism",
+          "meaning": "perniagaan yang menyelamatkan",
+          "branch": "Amal saleh digambarkan sebagai perniagaan yang untungnya keselamatan.",
+          "example": {
+            "surah": 61,
+            "ayah": 10,
+            "arabic": "هَلْ أَدُلُّكُمْ عَلَىٰ تِجَٰرَةٍۢ تُنجِيكُم مِّنْ عَذَابٍ أَلِيمٍۢ",
+            "translation": "maukah Aku tunjukkan suatu perniagaan yang dapat menyelamatkan kalian dari azab yang pedih?"
+          }
+        },
+        {
+          "arabic": "تِجَارَتُهُمْ",
+          "transliteration": "tijaarotuhum",
+          "type": "ism",
+          "meaning": "perniagaan mereka",
+          "branch": "Pilihan hidup yang salah digambarkan sebagai perniagaan yang tidak menghasilkan untung.",
+          "example": {
+            "surah": 2,
+            "ayah": 16,
+            "arabic": "فَمَا رَبِحَت تِّجَٰرَتُهُمْ وَمَا كَانُوا۟ مُهْتَدِينَ",
+            "translation": "maka perniagaan mereka tidak beruntung dan mereka tidak mendapat petunjuk"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ت و ب",
+      "asl": "Kembali.",
+      "explanation": "Ibnu Faris menyebut akar ini satu kata yang menunjukkan kembali: taaba min dzanbihi berarti kembali dari dosanya. Ar-Raghib mendefinisikan taubat sebagai meninggalkan dosa dengan cara yang paling baik, dan menyebutnya bentuk permintaan maaf yang paling sempurna. Ketika dipakai untuk Allah, taaba 'alaihi berarti Allah kembali kepada hamba-Nya dengan rahmat dan menerima taubatnya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "التاء والواو والباء كلمة واحدة تدل على الرجوع.",
+          "translation": "Ta, waw dan ba adalah satu kata yang menunjukkan kembali."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "التوب: ترك الذنب على أجمل الوجوه، وهو أبلغ وجوه الاعتذار",
+          "translation": "At-taub adalah meninggalkan dosa dengan cara yang paling baik, dan itu bentuk permintaan maaf yang paling sempurna."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "تُوبُوا",
+          "transliteration": "tuubuu",
+          "type": "fi'l",
+          "pattern": "فُعُوا",
+          "meaning": "bertaubatlah",
+          "branch": "Perintah kembali kepada Allah dari dosa.",
+          "example": {
+            "surah": 66,
+            "ayah": 8,
+            "arabic": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةًۭ نَّصُوحًا",
+            "translation": "Wahai orang-orang yang beriman, bertaubatlah kepada Allah dengan taubat yang semurni-murninya"
+          }
+        },
+        {
+          "arabic": "تَوْبَة",
+          "transliteration": "taubah",
+          "type": "ism",
+          "pattern": "فَعْلَة",
+          "meaning": "taubat",
+          "branch": "Masdar: perbuatan kembali.",
+          "example": {
+            "surah": 66,
+            "ayah": 8,
+            "arabic": "تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةًۭ نَّصُوحًا",
+            "translation": "bertaubatlah kepada Allah dengan taubat yang semurni-murninya"
+          }
+        },
+        {
+          "arabic": "تَابَ عَلَيْهِ",
+          "transliteration": "taaba 'alaihi",
+          "type": "fi'l",
+          "meaning": "(Allah) menerima taubatnya",
+          "branch": "Allah kembali kepada hamba dengan ampunan dan rahmat.",
+          "example": {
+            "surah": 2,
+            "ayah": 37,
+            "arabic": "فَتَابَ عَلَيْهِ",
+            "translation": "maka Dia menerima taubatnya"
+          }
+        },
+        {
+          "arabic": "يَتُوبُ",
+          "transliteration": "yatuubu",
+          "type": "fi'l",
+          "pattern": "يَفْعُلُ",
+          "meaning": "menerima taubat",
+          "branch": "Bentuk sekarang: Allah terus kembali kepada hamba-hamba-Nya.",
+          "example": {
+            "surah": 33,
+            "ayah": 73,
+            "arabic": "وَيَتُوبَ ٱللَّهُ عَلَى ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَٰتِ",
+            "translation": "dan Allah menerima taubat orang-orang mukmin laki-laki dan perempuan"
+          }
+        },
+        {
+          "arabic": "تَوَّابِين",
+          "transliteration": "tawwaabiin",
+          "type": "ism",
+          "pattern": "فَعَّالِين",
+          "meaning": "orang-orang yang banyak bertaubat",
+          "branch": "Bentuk sangat: yang berulang kali kembali.",
+          "example": {
+            "surah": 2,
+            "ayah": 222,
+            "arabic": "إِنَّ ٱللَّهَ يُحِبُّ ٱلتَّوَّٰبِينَ",
+            "translation": "Sesungguhnya Allah menyukai orang-orang yang bertaubat"
+          }
+        }
+      ]
+    }
+  ]
+}

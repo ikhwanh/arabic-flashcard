@@ -1,0 +1,214 @@
+{
+  "entries": [
+    {
+      "root": "د ر ر",
+      "asl": "Lahirnya sesuatu dari sesuatu yang lain, seperti susu yang mengalir; juga berkilaunya sesuatu.",
+      "explanation": "Ibnu Faris menyebut dua asal untuk akar ganda ini: lahirnya sesuatu dari sesuatu, dan goncangan pada sesuatu. Dari asal pertama, darr adalah air susu yang mengalir, dan awan yang banyak hujannya disebut midraar. Dari asal kedua, durr adalah mutiara yang besar, dinamai demikian karena kilaunya tampak bergoyang seperti air. Kawkab durriy adalah bintang yang terang berkilau, diserupakan dengan mutiara karena putihnya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الدال والراء في المضاعف يدل على أصلين: أحدهما تولد شيء عن شيء، والثاني اضطراب في شيء.",
+          "translation": "Dal dan ra dalam bentuk ganda menunjukkan dua asal: pertama, lahirnya sesuatu dari sesuatu; kedua, goncangan pada sesuatu."
+        },
+        {
+          "book": "maqayis",
+          "arabic": "والكوكب الدري: الثاقب المضيء. شبه بالدر ونسب إليه لبياضه.",
+          "translation": "Al-kawkab ad-durriy adalah bintang yang cahayanya menembus dan terang, diserupakan dan dinisbatkan kepada mutiara karena putihnya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "دُرِّيّ",
+          "transliteration": "durriyy",
+          "type": "ism",
+          "pattern": "فُعْلِيّ",
+          "meaning": "berkilau seperti mutiara",
+          "branch": "Asal kedua: kilau mutiara yang tampak bergoyang.",
+          "example": {
+            "surah": 24,
+            "ayah": 35,
+            "arabic": "ٱلزُّجَاجَةُ كَأَنَّهَا كَوْكَبٌۭ دُرِّىٌّۭ",
+            "translation": "kaca itu seakan-akan bintang yang berkilau seperti mutiara"
+          }
+        },
+        {
+          "arabic": "مِدْرَار",
+          "transliteration": "midroor",
+          "type": "ism",
+          "pattern": "مِفْعَال",
+          "meaning": "yang lebat (hujannya)",
+          "branch": "Asal pertama: awan yang terus mengalirkan air seperti susu yang mengalir.",
+          "example": {
+            "surah": 71,
+            "ayah": 11,
+            "arabic": "يُرْسِلِ ٱلسَّمَآءَ عَلَيْكُم مِّدْرَارًۭا",
+            "translation": "niscaya Dia akan menurunkan hujan yang lebat dari langit kepada kalian"
+          }
+        }
+      ]
+    },
+    {
+      "root": "د ن و",
+      "asl": "Dekat.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal yang saling dikiaskan, yaitu berdekatan. Dunya (dunia) dinamai demikian karena dekatnya, lawan dari akhirat yang datang kemudian. Ar-Raghib menjelaskan bahwa dunuw adalah dekat secara zat atau secara hukum, dan dipakai untuk tempat, waktu dan kedudukan. Dari dekat kedudukan lahir adnaa dalam arti lebih rendah, lawan dari yang lebih tinggi.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الدال والنون والحرف المعتل أصل واحد يقاس بعضه على بعض، وهو المقاربة.",
+          "translation": "Dal, nun dan huruf 'illah adalah satu asal yang sebagiannya dikiaskan kepada sebagian yang lain, yaitu berdekatan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "الدنو: القرب بالذات، أو بالحكم، ويستعمل في المكان والزمان والمنزلة.",
+          "translation": "Ad-dunuw adalah dekat secara zat atau secara hukum, dan dipakai untuk tempat, waktu dan kedudukan."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "دُنْيَا",
+          "transliteration": "dunyaa",
+          "type": "ism",
+          "pattern": "فُعْلَى",
+          "meaning": "dunia",
+          "branch": "Kehidupan yang paling dekat, sebelum akhirat.",
+          "example": {
+            "surah": 18,
+            "ayah": 46,
+            "arabic": "ٱلْمَالُ وَٱلْبَنُونَ زِينَةُ ٱلْحَيَوٰةِ ٱلدُّنْيَا",
+            "translation": "Harta dan anak-anak adalah perhiasan kehidupan dunia"
+          }
+        },
+        {
+          "arabic": "دَنَا",
+          "transliteration": "danaa",
+          "type": "fi'l",
+          "pattern": "فَعَلَ",
+          "meaning": "mendekat",
+          "branch": "Makna dasar: menjadi dekat.",
+          "example": {
+            "surah": 53,
+            "ayah": 8,
+            "arabic": "ثُمَّ دَنَا فَتَدَلَّىٰ",
+            "translation": "Kemudian dia mendekat, lalu bertambah dekat"
+          }
+        },
+        {
+          "arabic": "دَانِيَة",
+          "transliteration": "daaniyah",
+          "type": "ism",
+          "pattern": "فَاعِلَة",
+          "meaning": "dekat",
+          "branch": "Buah-buahan yang dekat dan mudah dipetik.",
+          "example": {
+            "surah": 69,
+            "ayah": 23,
+            "arabic": "قُطُوفُهَا دَانِيَةٌۭ",
+            "translation": "buah-buahannya dekat"
+          }
+        },
+        {
+          "arabic": "يُدْنِينَ",
+          "transliteration": "yudniina",
+          "type": "fi'l",
+          "pattern": "يُفْعِلْنَ",
+          "meaning": "mereka (perempuan) mendekatkan, mengulurkan",
+          "branch": "Membuat sesuatu menjadi dekat kepada tubuh.",
+          "example": {
+            "surah": 33,
+            "ayah": 59,
+            "arabic": "يُدْنِينَ عَلَيْهِنَّ مِن جَلَٰبِيبِهِنَّ",
+            "translation": "hendaklah mereka mengulurkan jilbabnya ke seluruh tubuh mereka"
+          }
+        },
+        {
+          "arabic": "أَدْنَىٰ",
+          "transliteration": "adnaa",
+          "type": "ism",
+          "pattern": "أَفْعَل",
+          "meaning": "lebih dekat; lebih rendah",
+          "branch": "Bentuk perbandingan: lebih dekat, atau lebih rendah kedudukannya.",
+          "example": {
+            "surah": 33,
+            "ayah": 59,
+            "arabic": "ذَٰلِكَ أَدْنَىٰٓ أَن يُعْرَفْنَ",
+            "translation": "yang demikian itu lebih mudah (dekat) untuk dikenali"
+          }
+        }
+      ]
+    },
+    {
+      "root": "د ي ن",
+      "asl": "Tunduk dan patuh.",
+      "explanation": "Ibnu Faris menyebut akar ini satu asal tempat kembali semua cabangnya, yaitu sejenis ketundukan dan kerendahan. Diin adalah ketaatan. Yaum ad-diin adalah hari pembalasan dan perhitungan, dan apa pun maknanya, itu adalah urusan yang semua orang tunduk kepadanya. Dain (utang) juga termasuk kias bab ini, karena orang yang berutang merasakan kerendahan: \"utang adalah kehinaan di siang hari dan kegelisahan di malam hari\". Ar-Raghib menyebut diin dipakai untuk ketaatan dan balasan, lalu dipinjam untuk syariat.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "الدال والياء والنون أصل واحد إليه يرجع فروعه كلها. وهو جنس من الانقياد، والذل. فالدين: الطاعة",
+          "translation": "Dal, ya dan nun adalah satu asal tempat kembali semua cabangnya, yaitu sejenis ketundukan dan kerendahan. Ad-diin adalah ketaatan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "والدين يقال للطاعة والجزاء، واستعير للشريعة",
+          "translation": "Ad-diin dipakai untuk ketaatan dan balasan, lalu dipinjam untuk syariat."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "دِين",
+          "transliteration": "diin",
+          "type": "ism",
+          "pattern": "فِعْل",
+          "meaning": "agama",
+          "branch": "Ketaatan dan ketundukan kepada Allah, lalu dipakai untuk syariat.",
+          "example": {
+            "surah": 3,
+            "ayah": 19,
+            "arabic": "إِنَّ ٱلدِّينَ عِندَ ٱللَّهِ ٱلْإِسْلَٰمُ",
+            "translation": "Sesungguhnya agama di sisi Allah ialah Islam"
+          }
+        },
+        {
+          "arabic": "يَوْمِ الدِّينِ",
+          "transliteration": "yaumid-diin",
+          "type": "ism",
+          "meaning": "hari pembalasan",
+          "branch": "Hari ketika semua tunduk kepada perhitungan dan balasan.",
+          "example": {
+            "surah": 1,
+            "ayah": 4,
+            "arabic": "مَٰلِكِ يَوْمِ ٱلدِّينِ",
+            "translation": "Pemilik hari pembalasan"
+          }
+        },
+        {
+          "arabic": "مَدِينِين",
+          "transliteration": "madiiniin",
+          "type": "ism",
+          "pattern": "مَفْعُولِين",
+          "meaning": "orang-orang yang dibalas (diperhitungkan)",
+          "branch": "Yang tunduk kepada perhitungan dan balasan.",
+          "example": {
+            "surah": 56,
+            "ayah": 86,
+            "arabic": "فَلَوْلَآ إِن كُنتُمْ غَيْرَ مَدِينِينَ",
+            "translation": "Maka mengapa jika kalian memang tidak akan dibalas (diperhitungkan)"
+          }
+        },
+        {
+          "arabic": "دَيْن",
+          "transliteration": "dain",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "utang",
+          "branch": "Kewajiban yang membuat orang yang berutang merasa rendah.",
+          "example": {
+            "surah": 2,
+            "ayah": 282,
+            "arabic": "إِذَا تَدَايَنتُم بِدَيْنٍ إِلَىٰٓ أَجَلٍۢ مُّسَمًّۭى",
+            "translation": "apabila kalian bermuamalah tidak secara tunai untuk waktu yang ditentukan"
+          }
+        }
+      ]
+    }
+  ]
+}

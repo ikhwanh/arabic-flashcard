@@ -1,0 +1,157 @@
+{
+  "entries": [
+    {
+      "root": "ل ب ب",
+      "asl": "Menetap dan tetap; juga murni dan terbaik.",
+      "explanation": "Ibnu Faris menyebut akar ini asal yang sahih yang menunjukkan menetap dan tetap, serta murni dan bermutu. Dari makna menetap lahir labbaika (aku tetap memenuhi panggilan-Mu). Dari makna murni lahir lubb, inti sesuatu. Ar-Raghib menjelaskan lubb sebagai akal yang murni dari campuran, dinamai demikian karena ia bagian paling murni dalam diri manusia, seperti inti buah. Ia menambahkan: setiap lubb adalah akal, tetapi tidak setiap akal adalah lubb.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "اللام والباء. أصل صحيح يدل على لزوم وثبات، وعلى خلوص وجودة.",
+          "translation": "Lam dan ba adalah asal yang sahih yang menunjukkan menetap dan tetap, serta murni dan bermutu."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "اللب: العقل الخالص من الشوائب، وسمي بذلك لكونه خالص ما في الإنسان من معانيه",
+          "translation": "Al-lubb adalah akal yang murni dari campuran. Ia dinamai demikian karena ia bagian paling murni dari apa yang ada dalam diri manusia."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "أَلْبَاب",
+          "transliteration": "albaab",
+          "type": "ism",
+          "meaning": "akal (yang murni)",
+          "branch": "Jamak lubb: inti dan bagian termurni dari manusia.",
+          "example": {
+            "surah": 3,
+            "ayah": 190,
+            "arabic": "وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ لَءَايَٰتٍۢ لِّأُو۟لِى ٱلْأَلْبَٰبِ",
+            "translation": "dan pergantian malam dan siang terdapat tanda-tanda (kebesaran Allah) bagi orang yang berakal"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ل ه و",
+      "asl": "Sibuk dengan sesuatu hingga lalai dari yang lain.",
+      "explanation": "Ibnu Faris menyebut dua asal yang sahih: sibuk dengan sesuatu sehingga lalai dari yang lain, dan melemparkan sesuatu dari tangan. Lahw adalah segala yang menyibukkanmu dari sesuatu, dan lahiitu 'an asy-syai' berarti aku meninggalkannya karena yang lain. Ar-Raghib menjelaskan lahw sebagai apa yang menyibukkan manusia dari hal yang penting baginya.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "اللام والهاء والحرف المعتل أصلان صحيحان: أحدهما يدل على شغل عن شيء بشيء، والآخر على نبذ شيء من اليد.",
+          "translation": "Lam, ha dan huruf 'illah memiliki dua asal yang sahih: pertama, menunjukkan sibuk dari sesuatu karena sesuatu yang lain; kedua, melemparkan sesuatu dari tangan."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "اللهو: ما يشغل الإنسان عما يعنيه ويهمه.",
+          "translation": "Al-lahw adalah apa yang menyibukkan manusia dari apa yang penting dan menjadi urusannya."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "تُلْهِيهِمْ",
+          "transliteration": "tulhiihim",
+          "type": "fi'l",
+          "pattern": "تُفْعِلُ",
+          "meaning": "melalaikan mereka",
+          "branch": "Menyibukkan hingga lalai dari yang penting.",
+          "example": {
+            "surah": 24,
+            "ayah": 37,
+            "arabic": "رِجَالٌۭ لَّا تُلْهِيهِمْ تِجَٰرَةٌۭ وَلَا بَيْعٌ",
+            "translation": "orang-orang yang tidak dilalaikan oleh perniagaan dan jual beli"
+          }
+        },
+        {
+          "arabic": "أَلْهَاكُمُ",
+          "transliteration": "alhaakum",
+          "type": "fi'l",
+          "pattern": "أَفْعَلَ",
+          "meaning": "telah melalaikan kalian",
+          "branch": "Membuat lalai.",
+          "example": {
+            "surah": 102,
+            "ayah": 1,
+            "arabic": "أَلْهَىٰكُمُ ٱلتَّكَاثُرُ",
+            "translation": "Bermegah-megahan telah melalaikan kalian"
+          }
+        },
+        {
+          "arabic": "لَهْو",
+          "transliteration": "lahw",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "senda gurau",
+          "branch": "Hal yang menyibukkan dari yang penting.",
+          "example": {
+            "surah": 6,
+            "ayah": 32,
+            "arabic": "وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا لَعِبٌۭ وَلَهْوٌۭ ۖ وَلَلدَّارُ ٱلْءَاخِرَةُ خَيْرٌۭ",
+            "translation": "Dan kehidupan dunia ini hanyalah permainan dan senda gurau, sedangkan negeri akhirat itu lebih baik"
+          }
+        }
+      ]
+    },
+    {
+      "root": "ل ي ل",
+      "asl": "Malam, lawan dari siang.",
+      "explanation": "Ibnu Faris menyebut akar ini satu kata, yaitu lail, lawan dari siang (nahaar). Ar-Raghib menjelaskan bentuk-bentuknya: lail dan lailah, dengan jamak layaalin, layaa'il dan lailaat. Dalam Al-Qur'an, malam sering disebut berpasangan dengan siang sebagai tanda kekuasaan Allah, dan juga sebagai waktu yang mulia, seperti Lailatul Qadr.",
+      "quotes": [
+        {
+          "book": "maqayis",
+          "arabic": "اللام والياء واللام كلمة، وهي الليل: خلاف النهار.",
+          "translation": "Lam, ya dan lam adalah satu kata, yaitu al-lail: lawan dari siang."
+        },
+        {
+          "book": "mufradat",
+          "arabic": "يقال: ليل وليلة، وجمعها: ليال وليائل وليلات",
+          "translation": "Dikatakan lail dan lailah, dan jamaknya layaalin, layaa'il dan lailaat."
+        }
+      ],
+      "derivatives": [
+        {
+          "arabic": "لَيْل",
+          "transliteration": "lail",
+          "type": "ism",
+          "pattern": "فَعْل",
+          "meaning": "malam",
+          "branch": "Makna dasar: waktu gelap setelah siang.",
+          "example": {
+            "surah": 3,
+            "ayah": 190,
+            "arabic": "وَٱخْتِلَٰفِ ٱلَّيْلِ وَٱلنَّهَارِ",
+            "translation": "dan pergantian malam dan siang"
+          }
+        },
+        {
+          "arabic": "لَيْلَة",
+          "transliteration": "lailah",
+          "type": "ism",
+          "pattern": "فَعْلَة",
+          "meaning": "satu malam",
+          "branch": "Satuan dari lail.",
+          "example": {
+            "surah": 97,
+            "ayah": 1,
+            "arabic": "إِنَّآ أَنزَلْنَٰهُ فِى لَيْلَةِ ٱلْقَدْرِ",
+            "translation": "Sesungguhnya Kami telah menurunkannya (Al-Qur'an) pada malam qadar"
+          }
+        },
+        {
+          "arabic": "اللَّيْلُ",
+          "transliteration": "al-lailu",
+          "type": "ism",
+          "meaning": "malam",
+          "branch": "Malam yang menutupi segala sesuatu.",
+          "example": {
+            "surah": 6,
+            "ayah": 76,
+            "arabic": "فَلَمَّا جَنَّ عَلَيْهِ ٱلَّيْلُ",
+            "translation": "Ketika malam telah menjadi gelap"
+          }
+        }
+      ]
+    }
+  ]
+}
