@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { useRouter } from 'vue-router'
+import { RouterLink, useRouter } from 'vue-router'
 import type { Question } from '../lib/quiz'
 import WordDetail from './WordDetail.vue'
 
@@ -13,7 +13,7 @@ const props = defineProps<{
   backTo: string
 }>()
 
-const emit = defineEmits<{ finish: [score: number, total: number]; retry: [] }>()
+const emit = defineEmits<{ answer: [question: Question, correct: boolean]; finish: [score: number, total: number]; retry: [] }>()
 
 const router = useRouter()
 
@@ -22,6 +22,7 @@ const score = ref(0)
 const chosen = ref<string | null>(null)
 const hintShown = ref(false)
 const done = ref(false)
+const missed = ref<Question[]>([])
 
 const q = computed(() => props.questions[index.value])
 const total = computed(() => props.questions.length)
@@ -31,7 +32,10 @@ const isLast = computed(() => index.value === total.value - 1)
 function choose(opt: string) {
   if (answered.value) return
   chosen.value = opt
-  if (opt === q.value.correct) score.value++
+  const correct = opt === q.value.correct
+  if (correct) score.value++
+  else missed.value.push(q.value)
+  emit('answer', q.value, correct)
 }
 
 function optionClass(opt: string) {
@@ -50,7 +54,12 @@ function next() {
   }
 }
 
-const back = () => router.push(props.backTo)
+// Pop instead of push when the quiz was opened from its back page, or that
+// page's own Back (which goes back in history) would land in the quiz again.
+function back() {
+  if (window.history.state?.back === router.resolve(props.backTo).fullPath) router.back()
+  else router.push(props.backTo)
+}
 </script>
 
 <template>
@@ -78,14 +87,15 @@ const back = () => router.push(props.backTo)
           v-for="(opt, i) in q.options"
           :key="i"
           class="quiz-option"
-          :class="optionClass(opt)"
+          :class="[optionClass(opt), { 'quiz-option-arabic': q.arabicOptions }]"
           :disabled="answered"
           @click="choose(opt)"
         >{{ opt }}</button>
       </div>
 
-      <div v-if="answered && q.word" class="quiz-explain">
-        <WordDetail :word="q.word" />
+      <div v-if="answered && (q.word || q.note)" class="quiz-explain">
+        <WordDetail v-if="q.word" :word="q.word" />
+        <p v-else class="qs-detail-notes">{{ q.note }}</p>
       </div>
 
       <button v-if="answered" class="btn-quiz-next" style="display:block" @click="next">
@@ -100,6 +110,21 @@ const back = () => router.push(props.backTo)
         <button class="btn-quiz-retry" @click="emit('retry')">{{ retryLabel }}</button>
         <button class="btn-quiz-back" @click="back">← Back</button>
       </div>
+      <section v-if="missed.length" class="quiz-missed">
+        <h3 class="quiz-missed-title">To review</h3>
+        <!-- replace: Back from the linked page returns past the finished quiz, not into a new one -->
+        <component
+          :is="m.link ? RouterLink : 'div'"
+          v-for="(m, i) in missed"
+          :key="i"
+          class="quiz-missed-item"
+          :to="m.link"
+          :replace="m.link ? true : undefined"
+        >
+          <span class="quiz-missed-prompt" lang="ar">{{ m.prompt }}</span>
+          <span class="quiz-missed-answer" :class="{ 'quiz-missed-answer-arabic': m.arabicOptions }">{{ m.correct }}</span>
+        </component>
+      </section>
     </div>
   </div>
 </template>

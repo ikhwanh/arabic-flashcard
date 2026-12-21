@@ -1,10 +1,25 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import { useRouter } from 'vue-router'
 import { foldArabic, letterOf, mufradatMetas } from '../data/mufradat'
 import { rootKey } from '../data/mufradat/roots'
+import { countsLabel, readProgress } from '../lib/mufradat-progress'
 import type { MufradatMeta } from '../types'
 
+const router = useRouter()
 const query = ref('')
+const progress = readProgress()
+const totalWords = mufradatMetas.reduce((n, m) => n + m.words.length, 0)
+const overallLabel = countsLabel(mufradatMetas.reduce((sum, m) => {
+  const c = progress.counts(m.root, m.words)
+  return { learned: sum.learned + c.learned, learning: sum.learning + c.learning }
+}, { learned: 0, learning: 0 }))
+
+function countLabel(m: MufradatMeta): string {
+  const words = `${m.words.length} ${m.words.length === 1 ? 'word' : 'words'}`
+  const label = countsLabel(progress.counts(m.root, m.words))
+  return label ? `${words} · ${label}` : words
+}
 
 const searchText = new Map(mufradatMetas.map(m => [m.root, {
   arabic: [m.root, ...m.words].map(foldArabic),
@@ -40,14 +55,18 @@ function jumpTo(file: string) {
       Quranic words grouped by root. Each root opens with its core meaning (asl), after Ibn Faris and
       Ar-Raghib, then shows how each word branches from it.
     </p>
+    <p v-if="overallLabel" class="mfr-progress">{{ totalWords }} words · {{ overallLabel }}</p>
     <div v-if="mufradatMetas.length > 0" class="qs-index-toolbar">
       <input
         v-model="query"
         class="qs-search"
         type="search"
-        placeholder="Root, Arabic word or meaning"
+        placeholder="Root, word or meaning"
         aria-label="Search root, Arabic word or meaning"
       />
+      <button class="btn-qs-play" @click="router.push('/mufradat/quiz')">
+        Review quiz
+      </button>
     </div>
     <nav v-if="!query.trim() && groups.length > 1" class="mfr-letters" aria-label="Jump to letter">
       <button v-for="g in groups" :key="g.file" class="mfr-letter-jump" @click="jumpTo(g.file)">{{ g.letter }}</button>
@@ -62,7 +81,7 @@ function jumpTo(file: string) {
         <RouterLink v-for="m in g.metas" :key="m.root" class="mfr-card" :to="`/mufradat/${rootKey(m.root)}`">
           <span class="mfr-card-root">{{ m.root }}</span>
           <span class="mfr-card-asl">{{ m.asl }}</span>
-          <span class="mfr-card-count">{{ m.words.length }} {{ m.words.length === 1 ? 'word' : 'words' }}</span>
+          <span class="mfr-card-count">{{ countLabel(m) }}</span>
         </RouterLink>
       </div>
     </section>

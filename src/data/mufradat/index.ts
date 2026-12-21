@@ -33,6 +33,11 @@ interface MufradatFile {
 // Match letter files (e.g. "02.json"), not the manifest or root list
 const loaders = import.meta.glob<MufradatFile>('./[0-9]*.json', { eager: false, import: 'default' })
 
+export async function loadAllEntries(): Promise<MufradatEntry[]> {
+  const files = await Promise.all(Object.values(loaders).map(load => load()))
+  return files.flatMap(f => f.entries)
+}
+
 export async function loadEntry(root: string): Promise<MufradatEntry | null> {
   const meta = findMeta(root)
   const loader = meta && loaders[`./${meta.file}.json`]

@@ -36,6 +36,8 @@ There is no test runner or linter; `vue-tsc` (run as part of `build`) is the onl
 - `/qs/:id/game/:ayah?` → word-ordering game for the passage or one ayah (`QsGamePage.vue`)
 - `/mufradat` → **Mufradat** tab: root dictionary index grouped by letter, with search by root, Arabic word or Indonesian meaning (`MufradatIndex.vue`)
 - `/mufradat/:root` → one root entry; `:root` is the root's letters without spaces, hamza folded to ء (`MufradatPage.vue`)
+- `/mufradat/:root/quiz` → practice for one root: its asl, then the meaning of each word (`MufradatQuizPage.vue`)
+- `/mufradat/quiz` → review of 10 questions, weakest items first, mixing root, meaning and asl questions (same page)
 - `/read` → **Yasin** tab. It renders the first reading surah inline (`ReadingTab.vue` → `ReadingPage.vue` with `embedded`), falling back to an empty-state grid when there is no reading data
 - `/read/:id` → fluent Quran reader (`ReadingPage.vue`)
 - `/dzikir` → Prayer and Dzikir index (`DzikirIndex.vue`)
@@ -88,13 +90,15 @@ Shared code:
   - `ArabicLine` — waqaf-aware tappable word line, used by all three readers
   - `WordSheet` — bottom sheet with Escape/backdrop close
   - `WordDetail` — word meaning card; shows grammar fields when present
-  - `QuizRunner` — question/answer/result flow for the breakdown quiz
+  - `QuizRunner` — question/answer/result flow for the breakdown and Mufradat quizzes
   - `ConfirmDialog`, `ErrorPage`, `IndexCard`
 - [src/lib/](src/lib/):
   - `progress.ts` — every localStorage score key, plus reset
+  - `mufradat-progress.ts` — per-word Mufradat progress (localStorage `mufradat_progress`), Leitner boxes 0–5 with no due dates, so skipped days never build a backlog. Right moves up one box (at most once a day), wrong drops to box 1; box 4+ counts as learned. Ids keep the harakat, since they are often all that tells two words of a root apart. Opened root pages are recorded in `mufradat_opened`, so the review draws new words from them and only 2 from roots never opened
   - `bookmarks.ts` — bookmarked breakdown passages and the "Bookmarked only" filter (localStorage; not cleared by "Reset all progress")
   - `last-opened.ts` — the last opened breakdown passage, for the index's "Continue" link (localStorage `qs_last_opened`; not cleared by "Reset all progress")
-  - `quiz.ts` — breakdown quiz question building
+  - `quiz.ts` — breakdown quiz question building, and the `Question` shape `QuizRunner` renders
+  - `mufradat-quiz.ts` — Mufradat practice and review questions. A quiz never asks two questions about one word, because the card shown after an answer reveals both its meaning and its root. For the same reason a "which root?" question is the only question on its root; otherwise a root can have up to 3 questions in one review. Wrong options for "which root?" are built from the word's own letters, so spotting which option appears in the word gives nothing away. The review picks missed items first, then items being learned, then new ones, plus 2 learned ones
   - `qs-rounds.ts` — game rounds and `isVersePlayable`
   - `arabic.ts` — tokenizing a line into words, waqaf marks and ayah separators
   - `random.ts`

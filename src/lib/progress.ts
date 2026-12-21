@@ -1,4 +1,5 @@
 import { qsMetas } from '../data/qs-breakdown'
+import { clearMufradatProgress, hasMufradatProgress } from './mufradat-progress'
 
 export function getQsScore(id: string): string | null {
   return localStorage.getItem(`qs_score_${id}`)
@@ -17,8 +18,9 @@ export function resetAll() {
     localStorage.removeItem(`qs_score_${m.id}`)
     localStorage.removeItem(`qs_quiz_score_${m.id}`)
   })
+  clearMufradatProgress()
 }
 
 export function hasAnyProgress(): boolean {
-  return qsMetas.some(m => getQsScore(m.id) !== null || getQsQuizScore(m.id) !== null)
+  return qsMetas.some(m => getQsScore(m.id) !== null || getQsQuizScore(m.id) !== null) || hasMufradatProgress()
 }

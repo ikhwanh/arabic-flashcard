@@ -1,7 +1,9 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
 import { RouterLink, useRouter } from 'vue-router'
 import { loadEntry } from '../data/mufradat'
+import { rootKey } from '../data/mufradat/roots'
+import { countsLabel, markOpened, readProgress, wordId } from '../lib/mufradat-progress'
 import { qsMetas } from '../data/qs-breakdown'
 import ErrorPage from '../components/ErrorPage.vue'
 import type { MufradatBook, MufradatEntry, MufradatExample, WordType } from '../types'
@@ -17,7 +19,19 @@ const router = useRouter()
 
 const entry = ref<MufradatEntry | null>()
 
-loadEntry(props.root).then(e => { entry.value = e })
+loadEntry(props.root).then(e => {
+  entry.value = e
+  if (e) markOpened(e.root)
+})
+
+const progress = readProgress()
+const status = (d: { arabic: string }) => progress.status(wordId(entry.value!.root, d.arabic))
+const learnedLabel = computed(() => {
+  const e = entry.value
+  if (!e) return ''
+  return countsLabel(progress.counts(e.root, e.derivatives.map(d => d.arabic)))
+})
+const practice = () => router.push(`/mufradat/${rootKey(props.root)}/quiz`)
 
 // Readers link here, so Back returns to the word that was tapped.
 function back() {
@@ -40,7 +54,10 @@ function passageFor(ex: MufradatExample) {
   <div v-else class="qs-page">
     <div class="qs-header">
       <button class="btn-back" @click="back">← Back</button>
-      <RouterLink class="mfr-all-link" to="/mufradat">All roots</RouterLink>
+      <span class="qs-header-actions">
+        <button class="btn-qs-play" @click="practice">Practice</button>
+        <RouterLink class="mfr-all-link" to="/mufradat">All roots</RouterLink>
+      </span>
     </div>
 
     <section class="mfr-asl">
@@ -58,7 +75,9 @@ function passageFor(ex: MufradatExample) {
       </figure>
     </section>
 
-    <h3 class="mfr-section-title">Words from this root</h3>
+    <h3 class="mfr-section-title">
+      Words from this root<span v-if="learnedLabel" class="mfr-learned"> · {{ learnedLabel }}</span>
+    </h3>
     <ol class="mfr-tree">
       <li v-for="d in entry.derivatives" :key="d.arabic" class="mfr-branch">
         <div class="mfr-branch-head">
@@ -66,6 +85,9 @@ function passageFor(ex: MufradatExample) {
           <span class="qs-detail-translit">{{ d.transliteration }}</span>
           <span class="qs-type-badge" :class="typeClass(d.type)">{{ d.type }}</span>
           <span v-if="d.pattern" class="mfr-pattern" lang="ar">{{ d.pattern }}</span>
+          <span v-if="status(d) !== 'new'" class="mfr-status" :class="`mfr-status-${status(d)}`">
+            {{ status(d) === 'learned' ? 'Learned' : 'Learning' }}
+          </span>
         </div>
         <span class="qs-detail-meaning">{{ d.meaning }}</span>
         <p class="mfr-branch-text">{{ d.branch }}</p>
@@ -81,6 +103,8 @@ function passageFor(ex: MufradatExample) {
         </div>
       </li>
     </ol>
+
+    <button class="btn-qs-play mfr-practice-end" @click="practice">Practice this root →</button>
 
     <p class="qs-audio-credit">
       Quotes from the OpenITI corpus · <RouterLink to="/credits">Sources</RouterLink>

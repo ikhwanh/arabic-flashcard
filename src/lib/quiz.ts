@@ -9,8 +9,15 @@ export interface Question {
   ayatArabic?: string
   ayatRef?: string
   ayatTranslation?: string
+  arabicOptions?: boolean
   word?: QsWord
+  note?: string
+  trackId?: string         // progress item the answer counts toward
+  link?: string            // where the results screen sends a missed question
 }
+
+export const praise = (score: number, total: number) =>
+  score === total ? 'Perfect!' : score >= total * 0.7 ? 'Well done!' : 'Keep practicing!'
 
 // harf meanings ("dan", "di") are too generic to quiz. Candidates are deduped
 // by meaning so a distractor can never equal the correct answer.

@@ -96,6 +96,9 @@ body {
 /* Arabic script elements use a dedicated Naskh webfont */
 .quiz-word,
 .quiz-ayat-arabic,
+.quiz-option-arabic,
+.quiz-missed-prompt,
+.quiz-missed-answer-arabic,
 .qs-arabic,
 .qs-word,
 .qs-detail-arabic,
@@ -674,6 +677,13 @@ body {
   color: #fca5a5;
 }
 
+.quiz-option-arabic {
+  font-size: 1.35rem;
+  line-height: 1.6;
+  text-align: center;
+  direction: rtl;
+}
+
 .quiz-option:disabled {
   cursor: default;
 }
@@ -704,6 +714,18 @@ body {
 }
 
 /* ── Quiz result ── */
+.quiz-missed { width: 100%; max-width: 480px; margin-top: 1rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.quiz-missed-title { margin: 0; font-size: 0.85rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.quiz-missed-item {
+  display: flex; align-items: center; gap: 0.9rem; padding: 0.6rem 0.9rem;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+  color: var(--text); text-decoration: none;
+}
+a.quiz-missed-item:hover { border-color: var(--accent); }
+.quiz-missed-prompt { font-size: 1.3rem; direction: rtl; flex-shrink: 0; }
+.quiz-missed-answer { font-size: 0.9rem; color: var(--text-muted); line-height: 1.4; }
+.quiz-missed-answer-arabic { font-size: 1.15rem; direction: rtl; }
+
 .quiz-result {
   display: flex;
   flex-direction: column;
@@ -1197,7 +1219,8 @@ body {
 .btn-qs-filter { flex-shrink: 0; padding: 0.4rem 0.9rem; white-space: nowrap; }
 .btn-qs-filter:hover { color: var(--accent); border-color: var(--accent); }
 .btn-qs-filter.active { background: var(--accent); border-color: var(--accent); color: #fff; }
-.qs-header-actions { display: flex; gap: 0.5rem; }
+.qs-header-actions { display: flex; align-items: center; gap: 0.75rem; }
+.qs-index-toolbar .btn-qs-play { flex-shrink: 0; white-space: nowrap; }
 
 /* ── Surah Breakdown: continue where you left off ──────────────────────────── */
 .qs-continue {
@@ -1807,6 +1830,7 @@ body {
 
 .mfr-all-link { font-size: 0.9rem; font-weight: 600; color: var(--accent); text-decoration: none; }
 .mfr-all-link:hover { text-decoration: underline; }
+.mfr-practice-end { display: block; margin: 1.5rem auto 0; }
 
 .mfr-asl {
   display: flex;
@@ -1871,6 +1895,14 @@ body {
   border-top: 2px solid color-mix(in srgb, var(--accent) 40%, var(--border));
 }
 .mfr-branch-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem; }
+.mfr-status {
+  margin-left: auto; padding: 0.1rem 0.55rem; border-radius: 999px;
+  font-size: 0.75rem; font-weight: 600; border: 1px solid currentColor;
+}
+.mfr-status-learned { color: #16a34a; }
+.mfr-status-learning { color: #d97706; }
+.mfr-learned { font-weight: 400; font-size: 0.85rem; color: var(--text-muted); }
+.mfr-progress { margin: -0.5rem 0 1rem; font-size: 0.88rem; font-weight: 600; color: var(--accent); }
 .mfr-word { font-size: 1.7rem; line-height: 1.6; color: var(--text); direction: rtl; }
 .mfr-pattern {
   font-size: 1rem;

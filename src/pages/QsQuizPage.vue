@@ -3,7 +3,7 @@ import { ref } from 'vue'
 import { loadBreakdown } from '../data/qs-breakdown'
 import ErrorPage from '../components/ErrorPage.vue'
 import QuizRunner from '../components/QuizRunner.vue'
-import { buildQsQuestions, type Question } from '../lib/quiz'
+import { buildQsQuestions, praise, type Question } from '../lib/quiz'
 import { saveScore } from '../lib/progress'
 import type { QsBreakdown } from '../types'
 
@@ -22,9 +22,6 @@ loadBreakdown(props.id).then(b => {
   bd.value = b
   if (b) start()
 })
-
-const praise = (score: number, total: number) =>
-  score === total ? 'Perfect!' : score >= total * 0.7 ? 'Well done!' : 'Keep practicing!'
 </script>
 
 <template>
